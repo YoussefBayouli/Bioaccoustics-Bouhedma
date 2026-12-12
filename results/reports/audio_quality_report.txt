@@ -1,0 +1,40 @@
+BOUHEDMA BIOACOUSTICS AUDIO INSPECTION
+=======================================================
+Total WAV files found: 762
+Successfully inspected: 762
+Files with errors: 0
+Total audio duration: 12.28 hours
+Average duration: 58.00 seconds
+Minimum duration: 58.00 seconds
+Maximum duration: 58.00 seconds
+
+SAMPLE RATES:
+sample_rate_hz
+48000    762
+
+CHANNEL COUNTS:
+channels
+1    762
+
+AUDIO SUBTYPES:
+subtype
+PCM_16    762
+
+DURATION DISTRIBUTION:
+count    762.0
+mean      58.0
+std        0.0
+min       58.0
+25%       58.0
+50%       58.0
+75%       58.0
+max       58.0
+
+Files with samples at or above clipping threshold: 7
+Total samples at or above clipping threshold: 12
+Files containing nonfinite samples: 0
+
+IMPORTANT:
+Clipping indicators are preliminary screening measurements.
+RMS and peak levels are not calibrated signal to noise ratios.
+No original audio files were modified.

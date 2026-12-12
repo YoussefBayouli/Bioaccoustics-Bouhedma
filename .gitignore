@@ -1,0 +1,23 @@
+# Large audio datasets
+data/
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+*.log
+
+# Generated results
+results/figures/
+results/spectrograms/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
