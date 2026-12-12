@@ -1,0 +1,22 @@
+group,model,thr,minutes,max,labels,first,last
+Dog,bn24,0.3,253,0.9800000190734863,Dog,20260916_191202,20260917_075302
+Dog,bn30,0.3,217,0.9200000166893005,"Canis familiaris, Canis latrans",20260916_201602,20260917_075102
+Dog,perch,0.1,91,0.7400000095367432,Canis latrans,20260916_191602,20260917_075302
+Human voice,bn24,0.3,8,0.8899999856948853,Human vocal,20260917_065602,20260917_071602
+Human voice,bn30,0.3,8,0.6499999761581421,Homo sapiens,20260917_070102,20260917_070902
+Human voice,perch,0.1,0,,,,
+Vehicle/engine,bn24,0.3,1,0.7900000214576721,Engine,20260917_063802,20260917_063802
+Vehicle/engine,bn30,0.3,1,0.4699999988079071,"Engine, Motor vehicle",20260917_063802,20260917_063802
+Vehicle/engine,perch,0.1,1,0.27000001072883606,"Engine, Vehicle",20260917_063802,20260917_063802
+Gunshot/explosion,bn24,0.3,2,0.4099999964237213,"Fireworks, Gun",20260916_200102,20260917_071202
+Gunshot/explosion,bn30,0.3,1,0.3199999928474426,Gun,20260917_070502,20260917_070502
+Gunshot/explosion,perch,0.1,1,0.15000000596046448,Fireworks,20260917_042902,20260917_042902
+Chainsaw/sawing/tools,bn24,0.3,0,,,,
+Chainsaw/sawing/tools,bn30,0.3,0,,,,
+Chainsaw/sawing/tools,perch,0.1,0,,,,
+Livestock,bn24,0.3,0,,,,
+Livestock,bn30,0.3,0,,,,
+Livestock,perch,0.1,0,,,,
+Frogs (Pelophylax),bn24,0.3,0,,,,
+Frogs (Pelophylax),bn30,0.3,452,0.9300000071525574,"Pelophylax esculentus, Pelophylax lessonae, Pelophylax perezi, Pelophylax ridibu",20260916_192102,20260917_075202
+Frogs (Pelophylax),perch,0.1,390,0.8700000047683716,"Pelophylax lessonae, Pelophylax perezi, Pelophylax ridibundus",20260916_194002,20260917_075202

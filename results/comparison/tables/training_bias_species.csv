@@ -1,0 +1,147 @@
+key,name,eng,total,eu,na,tn,verdict,bn24,bn30,perch,share
+2490719,Turdus merula,Eurasian Blackbird,21937,20665,54,19,Confirmed,True,True,True,0.0024615945662579204
+2492462,Erithacus rubecula,European Robin,20185,20051,37,24,Possible,True,True,True,0.0018330443398563289
+2493091,Phylloscopus collybita,Common Chiffchaff,19847,19673,22,13,Unverified,True,True,True,0.0011084798710132514
+2494422,Fringilla coelebs,Common Chaffinch,19302,18686,121,58,Unverified,True,True,True,0.0062687804372603875
+5231190,Passer domesticus,House Sparrow,12381,5965,75,0,Probable,True,True,True,0.00605766900896535
+2482492,Corvus corax,Common Raven,9855,4600,22,9,Possible,True,True,True,0.002232369355657027
+5845582,Chloris chloris,European Greenfinch,7796,7572,22,14,Probable,True,True,True,0.0028219599794766545
+9809229,Sturnus vulgaris,European Starling,6836,4283,0,0,Unverified,True,True,True,0.0
+2493118,Acrocephalus scirpaceus,Eurasian Reed Warbler,4037,3915,8,5,Rejected,True,True,True,0.0019816695566014365
+9515886,Hirundo rustica,Barn Swallow,4002,2913,4,0,,True,True,True,0.0009995002498750624
+2495455,Columba palumbus,Common Wood-Pigeon,3850,3832,4,2,,True,True,True,0.001038961038961039
+2494200,Serinus serinus,European Serin,3746,3709,33,9,,True,True,True,0.008809396689802455
+5739317,Phoenicurus phoenicurus,Common Redstart,3691,3607,39,0,Possible,True,True,True,0.010566242210782985
+2474377,Fulica atra,Eurasian Coot,3622,3479,1,0,Unverified,True,True,True,0.0002760905577029266
+2492942,Sylvia borin,Garden Warbler,3621,3579,0,0,,True,True,True,0.0
+9701857,Motacilla flava,Western Yellow Wagtail,3531,3253,31,0,Unverified,True,True,True,0.008779382611158312
+2495696,Streptopelia decaocto,Eurasian Collared-Dove,3336,2464,29,7,Confirmed,True,True,True,0.00869304556354916
+8104397,Linaria cannabina,Eurasian Linnet,3327,3295,25,11,,True,True,True,0.007514277126540427
+2497266,Athene noctua,Little Owl,3227,3075,18,3,Probable,True,True,True,0.005577936163619461
+2474156,Coturnix coturnix,Common Quail,3123,3035,15,1,Possible,True,True,True,0.004803073967339097
+9761484,Anas platyrhynchos,Mallard,2999,2026,0,0,Rejected,True,True,True,0.0
+2481800,Actitis hypoleucos,Common Sandpiper,2798,2640,1,0,,True,True,True,0.00035739814152966406
+2490774,Turdus viscivorus,Mistle Thrush,2788,2761,9,5,Possible,True,True,True,0.0032281205164992827
+9687165,Motacilla alba,White Wagtail,2750,2378,20,1,Unverified,True,True,True,0.007272727272727273
+2481792,Numenius arquata,Eurasian Curlew,2644,2583,0,0,Possible,True,True,True,0.0
+2492576,Muscicapa striata,Spotted Flycatcher,2522,2453,6,1,Probable,True,True,True,0.0023790642347343376
+9797180,Ardea cinerea,Gray/Purple Heron,2521,2399,4,2,Possible,True,True,True,0.0015866719555731853
+5228676,Apus apus,Common Swift,2494,2470,1,0,,True,True,True,0.00040096230954290296
+2482048,Tachybaptus ruficollis,Little Grebe,2376,2082,5,0,Rejected,True,True,True,0.0021043771043771043
+6065824,Chroicocephalus ridibundus,Black-headed Gull,2267,2234,1,0,,True,True,True,0.0004411116012351125
+2481714,Tringa totanus,Common Redshank,2228,2077,4,0,,True,True,True,0.0017953321364452424
+2481728,Tringa ochropus,Green Sandpiper,2215,2107,4,0,Unverified,True,True,True,0.0018058690744920992
+9990095,Curruca melanocephala,Sardinian Warbler,2143,2081,57,29,Confirmed,True,True,True,0.026598226784881007
+7788295,Haematopus ostralegus,Eurasian Oystercatcher,2024,1989,2,0,,True,True,True,0.0009881422924901185
+2475443,Merops apiaster,European Bee-eater,1867,1744,22,0,Confirmed,True,True,True,0.011783610069630423
+2492822,Cisticola juncidis,Zitting Cisticola,1839,1430,48,4,Rejected,True,True,True,0.026101141924959218
+2481759,Calidris alpina,Dunlin,1751,1407,3,0,Possible,True,True,True,0.0017133066818960593
+2481726,Tringa nebularia,Common Greenshank,1742,1522,2,0,,True,True,True,0.001148105625717566
+9616058,Falco tinnunculus,Eurasian Kestrel,1643,1536,10,1,,True,True,True,0.006086427267194157
+2498415,Upupa epops,Eurasian Hoopoe,1641,1390,13,3,Rejected,True,True,True,0.007921998781230956
+2475532,Alcedo atthis,Common Kingfisher,1598,1415,4,3,,True,True,True,0.0025031289111389237
+2480726,Pandion haliaetus,Osprey,1570,127,2,0,,True,True,True,0.0012738853503184713
+8214667,Anas crecca,Green-winged Teal,1492,1355,2,1,Unverified,True,True,True,0.0013404825737265416
+2494441,Fringilla montifringilla,Brambling,1465,1416,1,0,,True,True,True,0.0006825938566552901
+9367409,Sterna hirundo,Common Tern,1427,1029,0,0,,True,True,True,0.0
+9566659,Charadrius hiaticula,Common Ringed Plover,1419,1381,0,0,,True,True,True,0.0
+2482100,Burhinus oedicnemus,Eurasian Thick-knee,1402,1369,29,0,Probable,True,True,True,0.020684736091298145
+5229126,Himantopus himantopus,Black-winged Stilt,1233,873,8,0,,True,True,True,0.006488240064882401
+2495708,Streptopelia turtur,European Turtle-Dove,1166,1141,19,4,,True,True,True,0.016295025728987993
+8000602,Mareca penelope,Eurasian Wigeon,1164,1096,2,0,,True,True,True,0.001718213058419244
+2481047,Falco peregrinus,Peregrine Falcon,1146,628,5,3,,True,True,True,0.004363001745200698
+2490255,Anthus spinoletta,Water Pipit,1088,988,1,1,,True,True,True,0.0009191176470588235
+2480327,Pluvialis squatarola,Black-bellied Plover,1039,749,2,0,,True,True,True,0.0019249278152069298
+2490669,Galerida cristata,Crested Lark,1014,822,25,4,Confirmed,True,True,True,0.02465483234714004
+9362027,Mareca strepera,Gadwall,891,646,0,0,,True,True,True,0.0
+2498247,Melanitta nigra,Common Scoter,856,855,1,0,Unverified,True,True,True,0.0011682242990654205
+5231240,Oenanthe oenanthe,Northern Wheatear,789,657,15,0,,True,True,True,0.019011406844106463
+9413670,Larus michahellis,Yellow-legged Gull,770,764,5,1,,True,True,True,0.006493506493506494
+2481236,Hydroprogne caspia,Caspian Tern,732,309,2,0,Possible,True,True,True,0.00273224043715847
+2481776,Arenaria interpres,Ruddy Turnstone,730,503,0,0,,True,True,True,0.0
+9752617,Ardea alba,Great Egret,724,172,1,1,,True,True,True,0.0013812154696132596
+2480876,Egretta garzetta,Little Egret/Western Reef-Heron,717,569,4,1,Unverified,True,True,True,0.005578800557880056
+2495414,Columba livia,Rock Pigeon,715,427,8,1,Possible,True,True,True,0.011188811188811189
+2489160,Riparia riparia,Bank Swallow,655,472,0,0,,True,True,True,0.0
+2482054,Podiceps cristatus,Great Crested Grebe,625,590,2,0,,True,True,True,0.0032
+2486147,Pycnonotus barbatus,Common Bulbul,621,10,185,21,Confirmed,True,True,True,0.29790660225442833
+2498326,Bucephala clangula,Common Goldeneye,616,403,0,0,,True,True,True,0.0
+5228695,Apus pallidus,Pallid Swift,578,539,9,0,,True,True,True,0.015570934256055362
+2480934,Ardea purpurea,Purple Heron,573,473,3,0,Unverified,True,True,True,0.005235602094240838
+2489104,Sturnus unicolor,Spotless Starling,565,530,33,10,Unverified,True,True,True,0.0584070796460177
+5229167,Milvus migrans,Black Kite,564,367,1,0,,True,True,True,0.0017730496453900709
+2492350,Petronia petronia,Rock Petronia,553,465,31,0,Unverified,True,True,True,0.05605786618444846
+10700636,Curruca iberiae,Western Subalpine Warbler,547,513,22,4,,True,True,True,0.04021937842778794
+2490613,Melanocorypha calandra,Calandra Lark,506,484,16,2,,True,True,True,0.03162055335968379
+2481174,Larus fuscus,Lesser Black-backed Gull,501,426,0,0,,True,True,True,0.0
+9444556,Lanius excubitor,Great Gray Shrike,496,375,44,10,,True,True,True,0.08870967741935484
+2477411,Tachymarptis melba,Alpine Swift,487,458,8,0,,True,True,True,0.01642710472279261
+2490681,Calandrella brachydactyla,Greater Short-toed Lark,480,341,18,0,,True,True,True,0.0375
+2481748,Calidris alba,Sanderling,472,297,0,0,,True,True,True,0.0
+2480482,Circus aeruginosus,Eurasian Marsh-Harrier,470,449,0,0,,True,True,True,0.0
+4352332,Phoenicopterus roseus,Greater Flamingo,468,395,3,0,Unverified,True,True,True,0.00641025641025641
+5739361,Iduna pallida,Eastern Olivaceous Warbler,459,337,40,0,,True,True,True,0.08714596949891068
+2481119,Chlidonias niger,Black Tern,456,232,0,0,,True,True,True,0.0
+8332393,Spatula clypeata,Northern Shoveler,452,249,0,0,,True,True,True,0.0
+2480830,Bubulcus ibis,Cattle Egret,442,222,6,0,,True,True,True,0.013574660633484163
+2474416,Porphyrio porphyrio,Western Swamphen,440,320,0,0,,True,True,True,0.0
+2481681,Limosa lapponica,Bar-tailed Godwit,421,354,0,0,,True,True,True,0.0
+9330514,Galerida theklae,Thekla's Lark,385,298,71,12,Probable,True,True,True,0.18441558441558442
+6101223,Spilopelia senegalensis,Laughing Dove,383,54,26,3,,True,True,True,0.06788511749347259
+2480311,Charadrius alexandrinus,Kentish Plover,370,257,1,0,,True,True,True,0.002702702702702703
+2490955,Monticola solitarius,Blue Rock-Thrush,360,273,5,1,,True,True,True,0.013888888888888888
+9537647,Mergus merganser,Common Merganser,349,181,0,0,,True,True,True,0.0
+2490682,Calandrella rufescens,lesser short-toed lark,347,255,19,1,,True,True,True,0.05475504322766571
+2481263,Gelochelidon nilotica,Gull-billed Tern,344,214,1,0,,True,True,True,0.0029069767441860465
+5231209,Passer hispaniolensis,Spanish Sparrow,343,289,33,27,Probable,True,True,True,0.09620991253644315
+2473341,Numida meleagris,Helmeted Guineafowl,280,6,1,0,,True,True,True,0.0035714285714285713
+2494394,Bucanetes githagineus,Trumpeter Finch,276,35,225,4,,True,True,True,0.8152173913043478
+2480506,Aquila chrysaetos,Golden Eagle,270,150,0,0,Rejected,True,True,True,0.0
+2481912,Ciconia ciconia,White Stork,266,263,2,0,,True,True,True,0.007518796992481203
+2492867,Lanius senator,Woodchat Shrike,265,243,13,1,,True,True,True,0.04905660377358491
+5788860,Erythropygia galactotes,Rufous-tailed Scrub Robin,264,203,20,7,,True,True,True,0.07575757575757576
+9274012,Spatula querquedula,Garganey,260,239,0,0,,True,True,True,0.0
+2492959,Sylvia conspicillata,Spectacled Warbler,248,216,20,3,Possible,True,True,True,0.08064516129032258
+4408796,Ptyonoprogne rupestris,Eurasian Crag-Martin,247,232,3,1,,True,True,True,0.012145748987854251
+2481740,Calidris temminckii,Temminck's Stint,238,167,0,0,,True,True,True,0.0
+2475419,Merops persicus,Blue-cheeked/Blue-tailed Bee-eater,215,25,21,0,,True,True,True,0.09767441860465116
+5739355,Iduna opaca,Western Olivaceous Warbler,207,104,54,6,,True,True,True,0.2608695652173913
+5231235,Oenanthe hispanica,Black-eared Wheatear,203,191,8,1,,True,True,True,0.03940886699507389
+6065810,Chroicocephalus genei,Slender-billed Gull,201,179,2,0,Rejected,True,True,True,0.009950248756218905
+5228662,Apus affinis,Little Swift,183,17,3,0,,True,True,True,0.01639344262295082
+2498255,Aythya ferina,Common Pochard,178,173,2,0,,True,True,True,0.011235955056179775
+2480495,Circus pygargus,Montagu's Harrier,150,150,0,0,,True,True,True,0.0
+2480666,Circaetus gallicus,Short-toed Snake-Eagle,136,123,1,0,,True,True,True,0.007352941176470588
+2480204,Pterocles alchata,Pin-tailed Sandgrouse,128,106,5,0,,True,True,True,0.0390625
+2480906,Ardeola ralloides,Squacco Heron,120,53,0,0,,True,True,True,0.0
+2480685,Hieraaetus pennatus,Booted Eagle,116,97,3,2,,True,True,True,0.02586206896551724
+6100800,Emberiza sahari,House Bunting,113,1,111,12,,True,False,True,0.9823008849557522
+2490659,Alaemon alaudipes,Greater Hoopoe-Lark,107,2,61,5,,True,True,True,0.5700934579439252
+5231236,Oenanthe leucura,Black Wheatear,107,66,41,11,,True,True,True,0.38317757009345793
+2490641,Ammomanes deserti,Desert Lark,103,2,48,7,,True,True,True,0.46601941747572817
+5231244,Oenanthe deserti,Desert Wheatear,101,16,33,5,,True,True,True,0.32673267326732675
+2480801,Platalea leucorodia,Eurasian Spoonbill,96,83,0,0,Unverified,True,True,True,0.0
+9691034,Phoenicopterus ruber,American Flamingo,92,2,0,0,,True,True,True,0.0
+2482479,Corvus ruficollis,Brown-necked Raven,92,7,28,7,,True,True,True,0.30434782608695654
+5231253,Oenanthe leucopyga,White-crowned Wheatear,84,4,63,2,,True,True,True,0.75
+2480193,Pterocles orientalis,Black-bellied Sandgrouse,84,67,12,0,Possible,True,True,True,0.14285714285714285
+5959134,Bubo ascalaphus,Pharaoh Eagle-Owl,79,0,30,0,,False,True,True,0.379746835443038
+7340809,Ammomanes cinctura,Bar-tailed Lark,71,4,31,4,,True,True,True,0.43661971830985913
+5231221,Phoenicurus moussieri,Moussier's Redstart,70,3,67,4,,True,True,True,0.9571428571428572
+2492951,Sylvia deserticola,Tristram's Warbler,65,1,64,12,,False,True,True,0.9846153846153847
+2474045,Alectoris barbara,Barbary Partridge,54,37,17,3,,True,True,True,0.3148148148148148
+2492963,Sylvia nana,Asian Desert Warbler,54,19,0,0,,False,True,True,0.0
+5231247,Oenanthe moesta,Red-rumped Wheatear,48,0,48,3,,False,True,True,1.0
+2495150,Struthio camelus,Common Ostrich,44,0,0,0,,False,True,True,0.0
+5230984,Eremophila bilopha,Temminck's Lark,44,3,30,0,,False,True,True,0.6818181818181818
+8014966,Falco biarmicus,Lanner Falcon,44,3,3,0,,False,True,True,0.06818181818181818
+2490651,Ramphocoris clotbey,Thick-billed Lark,43,0,37,1,,False,True,True,0.8604651162790697
+7340566,Turdoides fulva,Fulvous Chatterer,43,0,40,2,,False,True,True,0.9302325581395349
+2498285,Mergellus albellus,Smew,39,27,0,0,,True,True,True,0.0
+2480740,Cursorius cursor,Cream-colored Courser,33,4,11,1,,False,True,True,0.3333333333333333
+10676018,Pica mauritanica,Maghreb Magpie,22,0,22,3,,False,True,True,1.0
+2480564,Buteo rufinus,Long-legged Buzzard,22,15,5,1,,False,True,True,0.22727272727272727
+5231246,Oenanthe lugens,Mourning Wheatear,21,3,13,0,,False,True,True,0.6190476190476191
+5844449,Aquila fasciata,Bonelli's Eagle,17,9,0,0,,False,True,True,0.0
+2498390,Marmaronetta angustirostris,Marbled Teal,11,9,2,0,,False,True,True,0.18181818181818182
+12217905,Fringilla spodiogenys,African Chaffinch,6,1,5,0,,False,True,True,0.8333333333333334

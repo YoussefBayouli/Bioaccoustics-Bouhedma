@@ -1,0 +1,594 @@
+{
+ "10676018": {
+  "name": "Pica mauritanica",
+  "vernacular": "Maghreb Magpie"
+ },
+ "10700636": {
+  "name": "Curruca iberiae",
+  "vernacular": "Western Subalpine Warbler"
+ },
+ "12217905": {
+  "name": "Fringilla spodiogenys",
+  "vernacular": "African Chaffinch"
+ },
+ "2473341": {
+  "name": "Numida meleagris",
+  "vernacular": "Helmeted Guineafowl"
+ },
+ "2474045": {
+  "name": "Alectoris barbara",
+  "vernacular": "Barbary Partridge"
+ },
+ "2474156": {
+  "name": "Coturnix coturnix",
+  "vernacular": "Common Quail"
+ },
+ "2474377": {
+  "name": "Fulica atra",
+  "vernacular": "Eurasian Coot"
+ },
+ "2474416": {
+  "name": "Porphyrio porphyrio",
+  "vernacular": "Western Swamphen"
+ },
+ "2475419": {
+  "name": "Merops persicus",
+  "vernacular": "Blue-cheeked/Blue-tailed Bee-eater"
+ },
+ "2475443": {
+  "name": "Merops apiaster",
+  "vernacular": "European Bee-eater"
+ },
+ "2475532": {
+  "name": "Alcedo atthis",
+  "vernacular": "Common Kingfisher"
+ },
+ "2477411": {
+  "name": "Tachymarptis melba",
+  "vernacular": "Alpine Swift"
+ },
+ "2480193": {
+  "name": "Pterocles orientalis",
+  "vernacular": "Black-bellied Sandgrouse"
+ },
+ "2480204": {
+  "name": "Pterocles alchata",
+  "vernacular": "Pin-tailed Sandgrouse"
+ },
+ "2480311": {
+  "name": "Charadrius alexandrinus",
+  "vernacular": "Kentish Plover"
+ },
+ "2480327": {
+  "name": "Pluvialis squatarola",
+  "vernacular": "Black-bellied Plover"
+ },
+ "2480482": {
+  "name": "Circus aeruginosus",
+  "vernacular": "Eurasian Marsh-Harrier"
+ },
+ "2480495": {
+  "name": "Circus pygargus",
+  "vernacular": "Montagu's Harrier"
+ },
+ "2480506": {
+  "name": "Aquila chrysaetos",
+  "vernacular": "Golden Eagle"
+ },
+ "2480564": {
+  "name": "Buteo rufinus",
+  "vernacular": "Long-legged Buzzard"
+ },
+ "2480666": {
+  "name": "Circaetus gallicus",
+  "vernacular": "Short-toed Snake-Eagle"
+ },
+ "2480685": {
+  "name": "Hieraaetus pennatus",
+  "vernacular": "Booted Eagle"
+ },
+ "2480726": {
+  "name": "Pandion haliaetus",
+  "vernacular": "Osprey"
+ },
+ "2480740": {
+  "name": "Cursorius cursor",
+  "vernacular": "Cream-colored Courser"
+ },
+ "2480801": {
+  "name": "Platalea leucorodia",
+  "vernacular": "Eurasian Spoonbill"
+ },
+ "2480830": {
+  "name": "Bubulcus ibis",
+  "vernacular": "Cattle Egret"
+ },
+ "2480876": {
+  "name": "Egretta garzetta",
+  "vernacular": "Little Egret/Western Reef-Heron"
+ },
+ "2480906": {
+  "name": "Ardeola ralloides",
+  "vernacular": "Squacco Heron"
+ },
+ "2480934": {
+  "name": "Ardea purpurea",
+  "vernacular": "Purple Heron"
+ },
+ "2481047": {
+  "name": "Falco peregrinus",
+  "vernacular": "Peregrine Falcon"
+ },
+ "2481119": {
+  "name": "Chlidonias niger",
+  "vernacular": "Black Tern"
+ },
+ "2481174": {
+  "name": "Larus fuscus",
+  "vernacular": "Lesser Black-backed Gull"
+ },
+ "2481236": {
+  "name": "Hydroprogne caspia",
+  "vernacular": "Caspian Tern"
+ },
+ "2481263": {
+  "name": "Gelochelidon nilotica",
+  "vernacular": "Gull-billed Tern"
+ },
+ "2481681": {
+  "name": "Limosa lapponica",
+  "vernacular": "Bar-tailed Godwit"
+ },
+ "2481714": {
+  "name": "Tringa totanus",
+  "vernacular": "Common Redshank"
+ },
+ "2481726": {
+  "name": "Tringa nebularia",
+  "vernacular": "Common Greenshank"
+ },
+ "2481728": {
+  "name": "Tringa ochropus",
+  "vernacular": "Green Sandpiper"
+ },
+ "2481740": {
+  "name": "Calidris temminckii",
+  "vernacular": "Temminck's Stint"
+ },
+ "2481748": {
+  "name": "Calidris alba",
+  "vernacular": "Sanderling"
+ },
+ "2481759": {
+  "name": "Calidris alpina",
+  "vernacular": "Dunlin"
+ },
+ "2481776": {
+  "name": "Arenaria interpres",
+  "vernacular": "Ruddy Turnstone"
+ },
+ "2481792": {
+  "name": "Numenius arquata",
+  "vernacular": "Eurasian Curlew"
+ },
+ "2481800": {
+  "name": "Actitis hypoleucos",
+  "vernacular": "Common Sandpiper"
+ },
+ "2481912": {
+  "name": "Ciconia ciconia",
+  "vernacular": "White Stork"
+ },
+ "2482048": {
+  "name": "Tachybaptus ruficollis",
+  "vernacular": "Little Grebe"
+ },
+ "2482054": {
+  "name": "Podiceps cristatus",
+  "vernacular": "Great Crested Grebe"
+ },
+ "2482100": {
+  "name": "Burhinus oedicnemus",
+  "vernacular": "Eurasian Thick-knee"
+ },
+ "2482479": {
+  "name": "Corvus ruficollis",
+  "vernacular": "Brown-necked Raven"
+ },
+ "2482492": {
+  "name": "Corvus corax",
+  "vernacular": "Common Raven"
+ },
+ "2486147": {
+  "name": "Pycnonotus barbatus",
+  "vernacular": "Common Bulbul"
+ },
+ "2489104": {
+  "name": "Sturnus unicolor",
+  "vernacular": "Spotless Starling"
+ },
+ "2489160": {
+  "name": "Riparia riparia",
+  "vernacular": "Bank Swallow"
+ },
+ "2490255": {
+  "name": "Anthus spinoletta",
+  "vernacular": "Water Pipit"
+ },
+ "2490613": {
+  "name": "Melanocorypha calandra",
+  "vernacular": "Calandra Lark"
+ },
+ "2490641": {
+  "name": "Ammomanes deserti",
+  "vernacular": "Desert Lark"
+ },
+ "2490651": {
+  "name": "Ramphocoris clotbey",
+  "vernacular": "Thick-billed Lark"
+ },
+ "2490659": {
+  "name": "Alaemon alaudipes",
+  "vernacular": "Greater Hoopoe-Lark"
+ },
+ "2490669": {
+  "name": "Galerida cristata",
+  "vernacular": "Crested Lark"
+ },
+ "2490681": {
+  "name": "Calandrella brachydactyla",
+  "vernacular": "Greater Short-toed Lark"
+ },
+ "2490682": {
+  "name": "Calandrella rufescens",
+  "vernacular": "lesser short-toed lark"
+ },
+ "2490719": {
+  "name": "Turdus merula",
+  "vernacular": "Eurasian Blackbird"
+ },
+ "2490774": {
+  "name": "Turdus viscivorus",
+  "vernacular": "Mistle Thrush"
+ },
+ "2490955": {
+  "name": "Monticola solitarius",
+  "vernacular": "Blue Rock-Thrush"
+ },
+ "2492350": {
+  "name": "Petronia petronia",
+  "vernacular": "Rock Petronia"
+ },
+ "2492462": {
+  "name": "Erithacus rubecula",
+  "vernacular": "European Robin"
+ },
+ "2492576": {
+  "name": "Muscicapa striata",
+  "vernacular": "Spotted Flycatcher"
+ },
+ "2492822": {
+  "name": "Cisticola juncidis",
+  "vernacular": "Zitting Cisticola"
+ },
+ "2492867": {
+  "name": "Lanius senator",
+  "vernacular": "Woodchat Shrike"
+ },
+ "2492942": {
+  "name": "Sylvia borin",
+  "vernacular": "Garden Warbler"
+ },
+ "2492951": {
+  "name": "Sylvia deserticola",
+  "vernacular": "Tristram's Warbler"
+ },
+ "2492959": {
+  "name": "Sylvia conspicillata",
+  "vernacular": "Spectacled Warbler"
+ },
+ "2492962": {
+  "name": "Sylvia melanocephala",
+  "vernacular": "Sardinian Warbler"
+ },
+ "2492963": {
+  "name": "Sylvia nana",
+  "vernacular": "Asian Desert Warbler"
+ },
+ "2493091": {
+  "name": "Phylloscopus collybita",
+  "vernacular": "Common Chiffchaff"
+ },
+ "2493118": {
+  "name": "Acrocephalus scirpaceus",
+  "vernacular": "Eurasian Reed Warbler"
+ },
+ "2494200": {
+  "name": "Serinus serinus",
+  "vernacular": "European Serin"
+ },
+ "2494394": {
+  "name": "Bucanetes githagineus",
+  "vernacular": "Trumpeter Finch"
+ },
+ "2494422": {
+  "name": "Fringilla coelebs",
+  "vernacular": "Common Chaffinch"
+ },
+ "2494441": {
+  "name": "Fringilla montifringilla",
+  "vernacular": "Brambling"
+ },
+ "2495149": {
+  "name": "Struthio molybdophanes",
+  "vernacular": "Somali Ostrich"
+ },
+ "2495150": {
+  "name": "Struthio camelus",
+  "vernacular": "Common Ostrich"
+ },
+ "2495414": {
+  "name": "Columba livia",
+  "vernacular": "Rock Pigeon"
+ },
+ "2495455": {
+  "name": "Columba palumbus",
+  "vernacular": "Common Wood-Pigeon"
+ },
+ "2495696": {
+  "name": "Streptopelia decaocto",
+  "vernacular": "Eurasian Collared-Dove"
+ },
+ "2495708": {
+  "name": "Streptopelia turtur",
+  "vernacular": "European Turtle-Dove"
+ },
+ "2497266": {
+  "name": "Athene noctua",
+  "vernacular": "Little Owl"
+ },
+ "2498247": {
+  "name": "Melanitta nigra",
+  "vernacular": "Common Scoter"
+ },
+ "2498255": {
+  "name": "Aythya ferina",
+  "vernacular": "Common Pochard"
+ },
+ "2498285": {
+  "name": "Mergellus albellus",
+  "vernacular": "Smew"
+ },
+ "2498326": {
+  "name": "Bucephala clangula",
+  "vernacular": "Common Goldeneye"
+ },
+ "2498390": {
+  "name": "Marmaronetta angustirostris",
+  "vernacular": "Marbled Teal"
+ },
+ "2498415": {
+  "name": "Upupa epops",
+  "vernacular": "Eurasian Hoopoe"
+ },
+ "4352332": {
+  "name": "Phoenicopterus roseus",
+  "vernacular": "Greater Flamingo"
+ },
+ "4408796": {
+  "name": "Ptyonoprogne rupestris",
+  "vernacular": "Eurasian Crag-Martin"
+ },
+ "5228662": {
+  "name": "Apus affinis",
+  "vernacular": "Little Swift"
+ },
+ "5228676": {
+  "name": "Apus apus",
+  "vernacular": "Common Swift"
+ },
+ "5228695": {
+  "name": "Apus pallidus",
+  "vernacular": "Pallid Swift"
+ },
+ "5229126": {
+  "name": "Himantopus himantopus",
+  "vernacular": "Black-winged Stilt"
+ },
+ "5229167": {
+  "name": "Milvus migrans",
+  "vernacular": "Black Kite"
+ },
+ "5230984": {
+  "name": "Eremophila bilopha",
+  "vernacular": "Temminck's Lark"
+ },
+ "5231190": {
+  "name": "Passer domesticus",
+  "vernacular": "House Sparrow"
+ },
+ "5231209": {
+  "name": "Passer hispaniolensis",
+  "vernacular": "Spanish Sparrow"
+ },
+ "5231221": {
+  "name": "Phoenicurus moussieri",
+  "vernacular": "Moussier's Redstart"
+ },
+ "5231235": {
+  "name": "Oenanthe hispanica",
+  "vernacular": "Black-eared Wheatear"
+ },
+ "5231236": {
+  "name": "Oenanthe leucura",
+  "vernacular": "Black Wheatear"
+ },
+ "5231240": {
+  "name": "Oenanthe oenanthe",
+  "vernacular": "Northern Wheatear"
+ },
+ "5231244": {
+  "name": "Oenanthe deserti",
+  "vernacular": "Desert Wheatear"
+ },
+ "5231246": {
+  "name": "Oenanthe lugens",
+  "vernacular": "Mourning Wheatear"
+ },
+ "5231247": {
+  "name": "Oenanthe moesta",
+  "vernacular": "Red-rumped Wheatear"
+ },
+ "5231253": {
+  "name": "Oenanthe leucopyga",
+  "vernacular": "White-crowned Wheatear"
+ },
+ "5739317": {
+  "name": "Phoenicurus phoenicurus",
+  "vernacular": "Common Redstart"
+ },
+ "5739355": {
+  "name": "Iduna opaca",
+  "vernacular": "Western Olivaceous Warbler"
+ },
+ "5739361": {
+  "name": "Iduna pallida",
+  "vernacular": "Eastern Olivaceous Warbler"
+ },
+ "5788860": {
+  "name": "Erythropygia galactotes",
+  "vernacular": "Rufous-tailed Scrub Robin"
+ },
+ "5844449": {
+  "name": "Aquila fasciata",
+  "vernacular": "Bonelli's Eagle"
+ },
+ "5845582": {
+  "name": "Chloris chloris",
+  "vernacular": "European Greenfinch"
+ },
+ "5959134": {
+  "name": "Bubo ascalaphus",
+  "vernacular": "Pharaoh Eagle-Owl"
+ },
+ "6065810": {
+  "name": "Chroicocephalus genei",
+  "vernacular": "Slender-billed Gull"
+ },
+ "6065824": {
+  "name": "Chroicocephalus ridibundus",
+  "vernacular": "Black-headed Gull"
+ },
+ "6100800": {
+  "name": "Emberiza sahari",
+  "vernacular": "House Bunting"
+ },
+ "6101223": {
+  "name": "Spilopelia senegalensis",
+  "vernacular": "Laughing Dove"
+ },
+ "7340566": {
+  "name": "Turdoides fulva",
+  "vernacular": "Fulvous Chatterer"
+ },
+ "7340809": {
+  "name": "Ammomanes cinctura",
+  "vernacular": "Bar-tailed Lark"
+ },
+ "7788295": {
+  "name": "Haematopus ostralegus",
+  "vernacular": "Eurasian Oystercatcher"
+ },
+ "8000602": {
+  "name": "Mareca penelope",
+  "vernacular": "Eurasian Wigeon"
+ },
+ "8014966": {
+  "name": "Falco biarmicus",
+  "vernacular": "Lanner Falcon"
+ },
+ "8104397": {
+  "name": "Linaria cannabina",
+  "vernacular": "Eurasian Linnet"
+ },
+ "8214667": {
+  "name": "Anas crecca",
+  "vernacular": "Green-winged Teal"
+ },
+ "8332393": {
+  "name": "Spatula clypeata",
+  "vernacular": "Northern Shoveler"
+ },
+ "9274012": {
+  "name": "Spatula querquedula",
+  "vernacular": "Garganey"
+ },
+ "9330514": {
+  "name": "Galerida theklae",
+  "vernacular": "Thekla's Lark"
+ },
+ "9362027": {
+  "name": "Mareca strepera",
+  "vernacular": "Gadwall"
+ },
+ "9367409": {
+  "name": "Sterna hirundo",
+  "vernacular": "Common Tern"
+ },
+ "9413670": {
+  "name": "Larus michahellis",
+  "vernacular": "Yellow-legged Gull"
+ },
+ "9444556": {
+  "name": "Lanius excubitor",
+  "vernacular": "Great Gray Shrike"
+ },
+ "9515886": {
+  "name": "Hirundo rustica",
+  "vernacular": "Barn Swallow"
+ },
+ "9537647": {
+  "name": "Mergus merganser",
+  "vernacular": "Common Merganser"
+ },
+ "9566659": {
+  "name": "Charadrius hiaticula",
+  "vernacular": "Common Ringed Plover"
+ },
+ "9616058": {
+  "name": "Falco tinnunculus",
+  "vernacular": "Eurasian Kestrel"
+ },
+ "9687165": {
+  "name": "Motacilla alba",
+  "vernacular": "White Wagtail"
+ },
+ "9691034": {
+  "name": "Phoenicopterus ruber",
+  "vernacular": "American Flamingo"
+ },
+ "9701857": {
+  "name": "Motacilla flava",
+  "vernacular": "Western Yellow Wagtail"
+ },
+ "9752617": {
+  "name": "Ardea alba",
+  "vernacular": "Great Egret"
+ },
+ "9761484": {
+  "name": "Anas platyrhynchos",
+  "vernacular": "Mallard"
+ },
+ "9797180": {
+  "name": "Ardea cinerea",
+  "vernacular": "Gray/Purple Heron"
+ },
+ "9809229": {
+  "name": "Sturnus vulgaris",
+  "vernacular": "European Starling"
+ },
+ "9990095": {
+  "name": "Curruca melanocephala",
+  "vernacular": "Sardinian Warbler"
+ }
+}

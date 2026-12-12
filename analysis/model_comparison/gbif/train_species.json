@@ -1,0 +1,3258 @@
+[
+ {
+  "key": 10676018,
+  "name": "Pica mauritanica",
+  "xeno-canto": {
+   "total": 20,
+   "europe": 0,
+   "nafrica": 20,
+   "tunisia": 3
+  },
+  "Macaulay Library": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 2,
+   "europe": 0,
+   "nafrica": 2,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 10700636,
+  "name": "Curruca iberiae",
+  "xeno-canto": {
+   "total": 461,
+   "europe": 427,
+   "nafrica": 22,
+   "tunisia": 4
+  },
+  "Macaulay Library": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 86,
+   "europe": 86,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 12217905,
+  "name": "Fringilla spodiogenys",
+  "xeno-canto": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 6,
+   "europe": 1,
+   "nafrica": 5,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2473341,
+  "name": "Numida meleagris",
+  "xeno-canto": {
+   "total": 165,
+   "europe": 5,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 33,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 82,
+   "europe": 1,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2474045,
+  "name": "Alectoris barbara",
+  "xeno-canto": {
+   "total": 44,
+   "europe": 29,
+   "nafrica": 15,
+   "tunisia": 3
+  },
+  "Macaulay Library": {
+   "total": 1,
+   "europe": 0,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 9,
+   "europe": 8,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2474156,
+  "name": "Coturnix communis",
+  "xeno-canto": {
+   "total": 1932,
+   "europe": 1890,
+   "nafrica": 11,
+   "tunisia": 1
+  },
+  "Macaulay Library": {
+   "total": 14,
+   "europe": 2,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1177,
+   "europe": 1143,
+   "nafrica": 4,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2474377,
+  "name": "Fulica atra",
+  "xeno-canto": {
+   "total": 2740,
+   "europe": 2655,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 15,
+   "europe": 9,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 867,
+   "europe": 815,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2474416,
+  "name": "Fulica porphyrio",
+  "xeno-canto": {
+   "total": 413,
+   "europe": 307,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 6,
+   "europe": 1,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 21,
+   "europe": 12,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2475419,
+  "name": "Merops persicus",
+  "xeno-canto": {
+   "total": 201,
+   "europe": 25,
+   "nafrica": 18,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 6,
+   "europe": 0,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 8,
+   "europe": 0,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2475443,
+  "name": "Merops apiaster",
+  "xeno-canto": {
+   "total": 834,
+   "europe": 747,
+   "nafrica": 11,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 12,
+   "europe": 2,
+   "nafrica": 3,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1021,
+   "europe": 995,
+   "nafrica": 8,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2475532,
+  "name": "Alcedo atthis",
+  "xeno-canto": {
+   "total": 1073,
+   "europe": 925,
+   "nafrica": 4,
+   "tunisia": 3
+  },
+  "Macaulay Library": {
+   "total": 27,
+   "europe": 23,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 498,
+   "europe": 467,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2477411,
+  "name": "Apus melba",
+  "xeno-canto": {
+   "total": 257,
+   "europe": 235,
+   "nafrica": 4,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 1,
+   "europe": 0,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 229,
+   "europe": 223,
+   "nafrica": 3,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2480193,
+  "name": "Pterocles orientalis",
+  "xeno-canto": {
+   "total": 80,
+   "europe": 66,
+   "nafrica": 10,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 3,
+   "europe": 0,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1,
+   "europe": 1,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2480204,
+  "name": "Pterocles alchata",
+  "xeno-canto": {
+   "total": 125,
+   "europe": 103,
+   "nafrica": 5,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 1,
+   "europe": 1,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 2,
+   "europe": 2,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2480311,
+  "name": "Anarhynchus alexandrinus",
+  "xeno-canto": {
+   "total": 366,
+   "europe": 254,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 4,
+   "europe": 3,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2480327,
+  "name": "Charadarius squatarola",
+  "xeno-canto": {
+   "total": 859,
+   "europe": 721,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 104,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 76,
+   "europe": 28,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2480482,
+  "name": "Circus aeruginosus",
+  "xeno-canto": {
+   "total": 405,
+   "europe": 385,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 3,
+   "europe": 2,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 62,
+   "europe": 62,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2480495,
+  "name": "Circus ater",
+  "xeno-canto": {
+   "total": 144,
+   "europe": 144,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 1,
+   "europe": 1,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 5,
+   "europe": 5,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2480506,
+  "name": "Aquila chrysaetos",
+  "xeno-canto": {
+   "total": 162,
+   "europe": 144,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 94,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 14,
+   "europe": 6,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2480564,
+  "name": "Buteo ferox",
+  "xeno-canto": {
+   "total": 20,
+   "europe": 15,
+   "nafrica": 4,
+   "tunisia": 1
+  },
+  "Macaulay Library": {
+   "total": 1,
+   "europe": 0,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2480666,
+  "name": "Accipiter ferox",
+  "xeno-canto": {
+   "total": 101,
+   "europe": 90,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 2,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 33,
+   "europe": 33,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2480685,
+  "name": "Aquila pennata",
+  "xeno-canto": {
+   "total": 80,
+   "europe": 66,
+   "nafrica": 2,
+   "tunisia": 2
+  },
+  "Macaulay Library": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 36,
+   "europe": 31,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2480726,
+  "name": "Falco haliaetus",
+  "xeno-canto": {
+   "total": 334,
+   "europe": 99,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 128,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1108,
+   "europe": 28,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2480740,
+  "name": "Chardarius cursor",
+  "xeno-canto": {
+   "total": 27,
+   "europe": 3,
+   "nafrica": 7,
+   "tunisia": 1
+  },
+  "Macaulay Library": {
+   "total": 5,
+   "europe": 0,
+   "nafrica": 4,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1,
+   "europe": 1,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2480801,
+  "name": "Platalea leucordia",
+  "xeno-canto": {
+   "total": 91,
+   "europe": 78,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 1,
+   "europe": 1,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 4,
+   "europe": 4,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2480830,
+  "name": "Ardea bubulcus",
+  "xeno-canto": {
+   "total": 356,
+   "europe": 216,
+   "nafrica": 5,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 59,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 27,
+   "europe": 6,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2480876,
+  "name": "Ardea garzetta",
+  "xeno-canto": {
+   "total": 665,
+   "europe": 549,
+   "nafrica": 3,
+   "tunisia": 1
+  },
+  "Macaulay Library": {
+   "total": 19,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 33,
+   "europe": 20,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2480906,
+  "name": "Ardea comata",
+  "xeno-canto": {
+   "total": 111,
+   "europe": 52,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 8,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1,
+   "europe": 1,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2480934,
+  "name": "Ardea purpurea",
+  "xeno-canto": {
+   "total": 545,
+   "europe": 461,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 8,
+   "europe": 0,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 20,
+   "europe": 12,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2481047,
+  "name": "Falco peregrinus",
+  "xeno-canto": {
+   "total": 563,
+   "europe": 441,
+   "nafrica": 5,
+   "tunisia": 3
+  },
+  "Macaulay Library": {
+   "total": 82,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 501,
+   "europe": 187,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2481119,
+  "name": "Childonias niger",
+  "xeno-canto": {
+   "total": 289,
+   "europe": 201,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 97,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 70,
+   "europe": 31,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2481174,
+  "name": "Larus fuscus",
+  "xeno-canto": {
+   "total": 402,
+   "europe": 381,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 55,
+   "europe": 3,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 44,
+   "europe": 42,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2481236,
+  "name": "Hydrochelidon tschegrava",
+  "xeno-canto": {
+   "total": 491,
+   "europe": 296,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 134,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 107,
+   "europe": 13,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2481263,
+  "name": "Gelochelidon nilotica",
+  "xeno-canto": {
+   "total": 308,
+   "europe": 201,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 16,
+   "europe": 0,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 20,
+   "europe": 13,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2481681,
+  "name": "Limosa lapponica",
+  "xeno-canto": {
+   "total": 375,
+   "europe": 342,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 35,
+   "europe": 7,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 11,
+   "europe": 5,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2481714,
+  "name": "Totanus calidris",
+  "xeno-canto": {
+   "total": 1913,
+   "europe": 1773,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 10,
+   "europe": 10,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 305,
+   "europe": 294,
+   "nafrica": 2,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2481726,
+  "name": "Glottis nebularia",
+  "xeno-canto": {
+   "total": 1463,
+   "europe": 1275,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 30,
+   "europe": 14,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 249,
+   "europe": 233,
+   "nafrica": 2,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2481728,
+  "name": "Helodromus ochropus",
+  "xeno-canto": {
+   "total": 1734,
+   "europe": 1642,
+   "nafrica": 3,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 7,
+   "europe": 1,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 474,
+   "europe": 464,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2481740,
+  "name": "Calidris temminckii",
+  "xeno-canto": {
+   "total": 231,
+   "europe": 162,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 7,
+   "europe": 5,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2481748,
+  "name": "Calidris alba",
+  "xeno-canto": {
+   "total": 345,
+   "europe": 291,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 106,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 21,
+   "europe": 6,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2481759,
+  "name": "Calidris alpina",
+  "xeno-canto": {
+   "total": 1497,
+   "europe": 1371,
+   "nafrica": 3,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 199,
+   "europe": 1,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 55,
+   "europe": 35,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2481776,
+  "name": "Arenaria interpres",
+  "xeno-canto": {
+   "total": 556,
+   "europe": 482,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 138,
+   "europe": 6,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 36,
+   "europe": 15,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2481792,
+  "name": "Numenius arquata",
+  "xeno-canto": {
+   "total": 2227,
+   "europe": 2169,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 14,
+   "europe": 14,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 403,
+   "europe": 400,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2481800,
+  "name": "Actites hypoleucos",
+  "xeno-canto": {
+   "total": 2295,
+   "europe": 2156,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 5,
+   "europe": 3,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 498,
+   "europe": 481,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2481912,
+  "name": "Ardea ciconia",
+  "xeno-canto": {
+   "total": 207,
+   "europe": 206,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 1,
+   "europe": 1,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 58,
+   "europe": 56,
+   "nafrica": 2,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2482048,
+  "name": "Colymbus ruficollis",
+  "xeno-canto": {
+   "total": 2046,
+   "europe": 1792,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 14,
+   "europe": 0,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 316,
+   "europe": 290,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2482054,
+  "name": "Podiceps cristatus",
+  "xeno-canto": {
+   "total": 433,
+   "europe": 407,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 12,
+   "europe": 11,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 180,
+   "europe": 172,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2482100,
+  "name": "Burhinus oedicnemus",
+  "xeno-canto": {
+   "total": 1232,
+   "europe": 1206,
+   "nafrica": 23,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 2,
+   "europe": 2,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 168,
+   "europe": 161,
+   "nafrica": 6,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2482479,
+  "name": "Corvus ruficollis",
+  "xeno-canto": {
+   "total": 85,
+   "europe": 7,
+   "nafrica": 26,
+   "tunisia": 7
+  },
+  "Macaulay Library": {
+   "total": 3,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 4,
+   "europe": 0,
+   "nafrica": 2,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2482492,
+  "name": "Corvus corax",
+  "xeno-canto": {
+   "total": 2654,
+   "europe": 1852,
+   "nafrica": 16,
+   "tunisia": 9
+  },
+  "Macaulay Library": {
+   "total": 200,
+   "europe": 7,
+   "nafrica": 5,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 7001,
+   "europe": 2741,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2486147,
+  "name": "Pycnonotus barbatus",
+  "xeno-canto": {
+   "total": 340,
+   "europe": 9,
+   "nafrica": 112,
+   "tunisia": 19
+  },
+  "Macaulay Library": {
+   "total": 81,
+   "europe": 0,
+   "nafrica": 11,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 200,
+   "europe": 1,
+   "nafrica": 62,
+   "tunisia": 2
+  }
+ },
+ {
+  "key": 2489104,
+  "name": "Sturnus unicolor",
+  "xeno-canto": {
+   "total": 398,
+   "europe": 376,
+   "nafrica": 22,
+   "tunisia": 9
+  },
+  "Macaulay Library": {
+   "total": 3,
+   "europe": 1,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 164,
+   "europe": 153,
+   "nafrica": 9,
+   "tunisia": 1
+  }
+ },
+ {
+  "key": 2489160,
+  "name": "Hirundo riparia",
+  "xeno-canto": {
+   "total": 440,
+   "europe": 362,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 60,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 155,
+   "europe": 110,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2490255,
+  "name": "Alauda spec",
+  "xeno-canto": {
+   "total": 943,
+   "europe": 844,
+   "nafrica": 1,
+   "tunisia": 1
+  },
+  "Macaulay Library": {
+   "total": 2,
+   "europe": 2,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 143,
+   "europe": 142,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2490613,
+  "name": "Alauda calandra",
+  "xeno-canto": {
+   "total": 464,
+   "europe": 443,
+   "nafrica": 15,
+   "tunisia": 2
+  },
+  "Macaulay Library": {
+   "total": 10,
+   "europe": 9,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 32,
+   "europe": 32,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2490641,
+  "name": "Alauda deserti",
+  "xeno-canto": {
+   "total": 100,
+   "europe": 2,
+   "nafrica": 46,
+   "tunisia": 7
+  },
+  "Macaulay Library": {
+   "total": 2,
+   "europe": 0,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1,
+   "europe": 0,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2490651,
+  "name": "? clotbey",
+  "xeno-canto": {
+   "total": 40,
+   "europe": 0,
+   "nafrica": 35,
+   "tunisia": 1
+  },
+  "Macaulay Library": {
+   "total": 3,
+   "europe": 0,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2490659,
+  "name": "Alaemon alaudipes",
+  "xeno-canto": {
+   "total": 98,
+   "europe": 2,
+   "nafrica": 53,
+   "tunisia": 5
+  },
+  "Macaulay Library": {
+   "total": 5,
+   "europe": 0,
+   "nafrica": 4,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 4,
+   "europe": 0,
+   "nafrica": 4,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2490669,
+  "name": "Alauda cristata",
+  "xeno-canto": {
+   "total": 779,
+   "europe": 608,
+   "nafrica": 21,
+   "tunisia": 3
+  },
+  "Macaulay Library": {
+   "total": 11,
+   "europe": 3,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 224,
+   "europe": 211,
+   "nafrica": 2,
+   "tunisia": 1
+  }
+ },
+ {
+  "key": 2490681,
+  "name": "Alauda brachydactila",
+  "xeno-canto": {
+   "total": 457,
+   "europe": 324,
+   "nafrica": 12,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 5,
+   "europe": 0,
+   "nafrica": 5,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 18,
+   "europe": 17,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2490682,
+  "name": "Alauda pispoletta",
+  "xeno-canto": {
+   "total": 337,
+   "europe": 248,
+   "nafrica": 17,
+   "tunisia": 1
+  },
+  "Macaulay Library": {
+   "total": 5,
+   "europe": 2,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 5,
+   "europe": 5,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2490719,
+  "name": "Turdus merula",
+  "xeno-canto": {
+   "total": 9085,
+   "europe": 8907,
+   "nafrica": 39,
+   "tunisia": 17
+  },
+  "Macaulay Library": {
+   "total": 41,
+   "europe": 30,
+   "nafrica": 4,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 12811,
+   "europe": 11728,
+   "nafrica": 11,
+   "tunisia": 2
+  }
+ },
+ {
+  "key": 2490774,
+  "name": "Turdus viscivorus",
+  "xeno-canto": {
+   "total": 1569,
+   "europe": 1545,
+   "nafrica": 9,
+   "tunisia": 5
+  },
+  "Macaulay Library": {
+   "total": 12,
+   "europe": 11,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1207,
+   "europe": 1205,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2490955,
+  "name": "Monticola solitarius",
+  "xeno-canto": {
+   "total": 271,
+   "europe": 224,
+   "nafrica": 4,
+   "tunisia": 1
+  },
+  "Macaulay Library": {
+   "total": 7,
+   "europe": 2,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 82,
+   "europe": 47,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2492350,
+  "name": "Fringilla petronia",
+  "xeno-canto": {
+   "total": 452,
+   "europe": 370,
+   "nafrica": 27,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 1,
+   "europe": 0,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 100,
+   "europe": 95,
+   "nafrica": 3,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2492462,
+  "name": "Erithacus dandalus sardus",
+  "xeno-canto": {
+   "total": 7738,
+   "europe": 7617,
+   "nafrica": 34,
+   "tunisia": 24
+  },
+  "Macaulay Library": {
+   "total": 45,
+   "europe": 43,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 12402,
+   "europe": 12391,
+   "nafrica": 2,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2492576,
+  "name": "Motacilla striata",
+  "xeno-canto": {
+   "total": 1857,
+   "europe": 1796,
+   "nafrica": 1,
+   "tunisia": 1
+  },
+  "Macaulay Library": {
+   "total": 5,
+   "europe": 1,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 660,
+   "europe": 656,
+   "nafrica": 3,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2492822,
+  "name": "Cisticola juncidis",
+  "xeno-canto": {
+   "total": 1198,
+   "europe": 894,
+   "nafrica": 38,
+   "tunisia": 4
+  },
+  "Macaulay Library": {
+   "total": 27,
+   "europe": 5,
+   "nafrica": 7,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 614,
+   "europe": 531,
+   "nafrica": 3,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2492867,
+  "name": "Lanius pomeranus",
+  "xeno-canto": {
+   "total": 236,
+   "europe": 220,
+   "nafrica": 7,
+   "tunisia": 1
+  },
+  "Macaulay Library": {
+   "total": 3,
+   "europe": 1,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 26,
+   "europe": 22,
+   "nafrica": 4,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2492942,
+  "name": "Motacilla borin",
+  "xeno-canto": {
+   "total": 1941,
+   "europe": 1905,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 10,
+   "europe": 6,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1670,
+   "europe": 1668,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2492951,
+  "name": "Curruca deserticola",
+  "xeno-canto": {
+   "total": 62,
+   "europe": 1,
+   "nafrica": 61,
+   "tunisia": 12
+  },
+  "Macaulay Library": {
+   "total": 2,
+   "europe": 0,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1,
+   "europe": 0,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2492959,
+  "name": "Curruca conspicillata",
+  "xeno-canto": {
+   "total": 233,
+   "europe": 204,
+   "nafrica": 18,
+   "tunisia": 3
+  },
+  "Macaulay Library": {
+   "total": 4,
+   "europe": 2,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 11,
+   "europe": 10,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2492962,
+  "name": "Montacilla melanocephala",
+  "xeno-canto": {
+   "total": 11,
+   "europe": 6,
+   "nafrica": 5,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 8,
+   "europe": 4,
+   "nafrica": 3,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2492963,
+  "name": "Curruca nana",
+  "xeno-canto": {
+   "total": 52,
+   "europe": 19,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 1,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2493091,
+  "name": "Phylloscopus collybita",
+  "xeno-canto": {
+   "total": 8567,
+   "europe": 8405,
+   "nafrica": 19,
+   "tunisia": 13
+  },
+  "Macaulay Library": {
+   "total": 17,
+   "europe": 12,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 11263,
+   "europe": 11256,
+   "nafrica": 3,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2493118,
+  "name": "Acrocephalus scirpaceus",
+  "xeno-canto": {
+   "total": 2144,
+   "europe": 2040,
+   "nafrica": 6,
+   "tunisia": 5
+  },
+  "Macaulay Library": {
+   "total": 8,
+   "europe": 4,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1885,
+   "europe": 1871,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2494200,
+  "name": "Carduelis serinus",
+  "xeno-canto": {
+   "total": 1433,
+   "europe": 1411,
+   "nafrica": 22,
+   "tunisia": 9
+  },
+  "Macaulay Library": {
+   "total": 11,
+   "europe": 6,
+   "nafrica": 5,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 2302,
+   "europe": 2292,
+   "nafrica": 6,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2494394,
+  "name": "Bucanetes githagineus",
+  "xeno-canto": {
+   "total": 270,
+   "europe": 33,
+   "nafrica": 221,
+   "tunisia": 4
+  },
+  "Macaulay Library": {
+   "total": 2,
+   "europe": 0,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 4,
+   "europe": 2,
+   "nafrica": 2,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2494422,
+  "name": "Fringilla coelebs",
+  "xeno-canto": {
+   "total": 8183,
+   "europe": 7858,
+   "nafrica": 114,
+   "tunisia": 58
+  },
+  "Macaulay Library": {
+   "total": 44,
+   "europe": 33,
+   "nafrica": 7,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 11075,
+   "europe": 10795,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2494441,
+  "name": "Fringilla montifringilla",
+  "xeno-canto": {
+   "total": 1070,
+   "europe": 1041,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 16,
+   "europe": 2,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 379,
+   "europe": 373,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2495149,
+  "name": "Struthio molybdophanes",
+  "xeno-canto": {
+   "total": 1,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 3,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2495150,
+  "name": "Struthio camelus",
+  "xeno-canto": {
+   "total": 41,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 3,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2495414,
+  "name": "Columba livia",
+  "xeno-canto": {
+   "total": 270,
+   "europe": 169,
+   "nafrica": 4,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 16,
+   "europe": 1,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 429,
+   "europe": 257,
+   "nafrica": 3,
+   "tunisia": 1
+  }
+ },
+ {
+  "key": 2495455,
+  "name": "Columba palumbus",
+  "xeno-canto": {
+   "total": 1331,
+   "europe": 1318,
+   "nafrica": 2,
+   "tunisia": 2
+  },
+  "Macaulay Library": {
+   "total": 5,
+   "europe": 3,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 2514,
+   "europe": 2511,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2495696,
+  "name": "Columba decaocto",
+  "xeno-canto": {
+   "total": 1226,
+   "europe": 1018,
+   "nafrica": 20,
+   "tunisia": 6
+  },
+  "Macaulay Library": {
+   "total": 24,
+   "europe": 4,
+   "nafrica": 3,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 2086,
+   "europe": 1442,
+   "nafrica": 6,
+   "tunisia": 1
+  }
+ },
+ {
+  "key": 2495708,
+  "name": "Columba spec",
+  "xeno-canto": {
+   "total": 540,
+   "europe": 527,
+   "nafrica": 9,
+   "tunisia": 4
+  },
+  "Macaulay Library": {
+   "total": 10,
+   "europe": 2,
+   "nafrica": 6,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 616,
+   "europe": 612,
+   "nafrica": 4,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2497266,
+  "name": "Athene noctua",
+  "xeno-canto": {
+   "total": 1751,
+   "europe": 1716,
+   "nafrica": 10,
+   "tunisia": 2
+  },
+  "Macaulay Library": {
+   "total": 4,
+   "europe": 3,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1472,
+   "europe": 1356,
+   "nafrica": 8,
+   "tunisia": 1
+  }
+ },
+ {
+  "key": 2498247,
+  "name": "Anas nigra",
+  "xeno-canto": {
+   "total": 849,
+   "europe": 848,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 7,
+   "europe": 7,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2498255,
+  "name": "Anas ferina",
+  "xeno-canto": {
+   "total": 163,
+   "europe": 158,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 8,
+   "europe": 8,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 7,
+   "europe": 7,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2498285,
+  "name": "Mergellus albellus",
+  "xeno-canto": {
+   "total": 26,
+   "europe": 26,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 13,
+   "europe": 1,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2498326,
+  "name": "Anas glaucion",
+  "xeno-canto": {
+   "total": 386,
+   "europe": 353,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 163,
+   "europe": 2,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 67,
+   "europe": 48,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2498390,
+  "name": "Anas angustirostris",
+  "xeno-canto": {
+   "total": 10,
+   "europe": 8,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 1,
+   "europe": 1,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 2498415,
+  "name": "Upupa epops",
+  "xeno-canto": {
+   "total": 762,
+   "europe": 599,
+   "nafrica": 9,
+   "tunisia": 3
+  },
+  "Macaulay Library": {
+   "total": 28,
+   "europe": 3,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 851,
+   "europe": 788,
+   "nafrica": 4,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 4352332,
+  "name": "Phoenicopterus antiquorum",
+  "xeno-canto": {
+   "total": 422,
+   "europe": 356,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 5,
+   "europe": 1,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 41,
+   "europe": 38,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 4408796,
+  "name": "Hirundo rupestris",
+  "xeno-canto": {
+   "total": 211,
+   "europe": 196,
+   "nafrica": 3,
+   "tunisia": 1
+  },
+  "Macaulay Library": {
+   "total": 1,
+   "europe": 1,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 35,
+   "europe": 35,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5228662,
+  "name": "Apus affinis",
+  "xeno-canto": {
+   "total": 115,
+   "europe": 15,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 15,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 53,
+   "europe": 2,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5228676,
+  "name": "Apus apus",
+  "xeno-canto": {
+   "total": 889,
+   "europe": 872,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 3,
+   "europe": 1,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1602,
+   "europe": 1597,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5228695,
+  "name": "Apus pallidus",
+  "xeno-canto": {
+   "total": 435,
+   "europe": 403,
+   "nafrica": 5,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 2,
+   "europe": 0,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 141,
+   "europe": 136,
+   "nafrica": 2,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5229126,
+  "name": "Charadrius himantopus",
+  "xeno-canto": {
+   "total": 1012,
+   "europe": 742,
+   "nafrica": 5,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 19,
+   "europe": 2,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 202,
+   "europe": 129,
+   "nafrica": 2,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5229167,
+  "name": "Accipiter korschun",
+  "xeno-canto": {
+   "total": 306,
+   "europe": 199,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 10,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 248,
+   "europe": 168,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5230984,
+  "name": "Alauda bilopha",
+  "xeno-canto": {
+   "total": 41,
+   "europe": 3,
+   "nafrica": 27,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 2,
+   "europe": 0,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1,
+   "europe": 0,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5231190,
+  "name": "Fringilla domestica",
+  "xeno-canto": {
+   "total": 3231,
+   "europe": 2630,
+   "nafrica": 47,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 87,
+   "europe": 10,
+   "nafrica": 8,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 9063,
+   "europe": 3325,
+   "nafrica": 20,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5231209,
+  "name": "Fringilla hispaniolensis",
+  "xeno-canto": {
+   "total": 309,
+   "europe": 260,
+   "nafrica": 31,
+   "tunisia": 27
+  },
+  "Macaulay Library": {
+   "total": 5,
+   "europe": 3,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 29,
+   "europe": 26,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5231221,
+  "name": "Erithacus moussieri",
+  "xeno-canto": {
+   "total": 62,
+   "europe": 3,
+   "nafrica": 59,
+   "tunisia": 4
+  },
+  "Macaulay Library": {
+   "total": 2,
+   "europe": 0,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 6,
+   "europe": 0,
+   "nafrica": 6,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5231235,
+  "name": "Motacilla hispanica",
+  "xeno-canto": {
+   "total": 186,
+   "europe": 176,
+   "nafrica": 6,
+   "tunisia": 1
+  },
+  "Macaulay Library": {
+   "total": 6,
+   "europe": 4,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 11,
+   "europe": 11,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5231236,
+  "name": "Oenanthe leucura",
+  "xeno-canto": {
+   "total": 103,
+   "europe": 62,
+   "nafrica": 41,
+   "tunisia": 11
+  },
+  "Macaulay Library": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 4,
+   "europe": 4,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5231240,
+  "name": "Motacilla oeanthe",
+  "xeno-canto": {
+   "total": 630,
+   "europe": 565,
+   "nafrica": 12,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 70,
+   "europe": 6,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 89,
+   "europe": 86,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5231244,
+  "name": "Oenanthe deserti",
+  "xeno-canto": {
+   "total": 92,
+   "europe": 14,
+   "nafrica": 28,
+   "tunisia": 5
+  },
+  "Macaulay Library": {
+   "total": 5,
+   "europe": 0,
+   "nafrica": 3,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 4,
+   "europe": 2,
+   "nafrica": 2,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5231246,
+  "name": "Oenanthe lugens",
+  "xeno-canto": {
+   "total": 19,
+   "europe": 3,
+   "nafrica": 11,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 2,
+   "europe": 0,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5231247,
+  "name": "Oenanthe moesta",
+  "xeno-canto": {
+   "total": 46,
+   "europe": 0,
+   "nafrica": 46,
+   "tunisia": 3
+  },
+  "Macaulay Library": {
+   "total": 2,
+   "europe": 0,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5231253,
+  "name": "Oenanthe leucopyga",
+  "xeno-canto": {
+   "total": 78,
+   "europe": 4,
+   "nafrica": 57,
+   "tunisia": 2
+  },
+  "Macaulay Library": {
+   "total": 3,
+   "europe": 0,
+   "nafrica": 3,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 3,
+   "europe": 0,
+   "nafrica": 3,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5739317,
+  "name": "Motacilla phoenicurus",
+  "xeno-canto": {
+   "total": 1801,
+   "europe": 1722,
+   "nafrica": 39,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 13,
+   "europe": 12,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1877,
+   "europe": 1873,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5739355,
+  "name": "Hippolais opaca",
+  "xeno-canto": {
+   "total": 190,
+   "europe": 100,
+   "nafrica": 43,
+   "tunisia": 6
+  },
+  "Macaulay Library": {
+   "total": 8,
+   "europe": 0,
+   "nafrica": 8,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 9,
+   "europe": 4,
+   "nafrica": 3,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5739361,
+  "name": "Curruca pallida",
+  "xeno-canto": {
+   "total": 359,
+   "europe": 246,
+   "nafrica": 36,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 8,
+   "europe": 7,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 92,
+   "europe": 84,
+   "nafrica": 4,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5788860,
+  "name": "Aedon galactodes",
+  "xeno-canto": {
+   "total": 242,
+   "europe": 192,
+   "nafrica": 13,
+   "tunisia": 7
+  },
+  "Macaulay Library": {
+   "total": 9,
+   "europe": 4,
+   "nafrica": 4,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 13,
+   "europe": 7,
+   "nafrica": 3,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5844449,
+  "name": "Aquila fasciata",
+  "xeno-canto": {
+   "total": 17,
+   "europe": 9,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 5845582,
+  "name": "Carduelis chloris",
+  "xeno-canto": {
+   "total": 2266,
+   "europe": 2227,
+   "nafrica": 13,
+   "tunisia": 13
+  },
+  "Macaulay Library": {
+   "total": 18,
+   "europe": 13,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 5512,
+   "europe": 5332,
+   "nafrica": 8,
+   "tunisia": 1
+  }
+ },
+ {
+  "key": 5959134,
+  "name": "Bubo ascalaphus",
+  "xeno-canto": {
+   "total": 78,
+   "europe": 0,
+   "nafrica": 29,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1,
+   "europe": 0,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 6065810,
+  "name": "Chroicocephalus genei",
+  "xeno-canto": {
+   "total": 201,
+   "europe": 179,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 6065824,
+  "name": "Chroicocephalus ridibundus",
+  "xeno-canto": {
+   "total": 1598,
+   "europe": 1577,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 46,
+   "europe": 45,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 623,
+   "europe": 612,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 6100800,
+  "name": "Emberiza sahari",
+  "xeno-canto": {
+   "total": 105,
+   "europe": 1,
+   "nafrica": 103,
+   "tunisia": 12
+  },
+  "Macaulay Library": {
+   "total": 8,
+   "europe": 0,
+   "nafrica": 8,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 6101223,
+  "name": "Columba senegalensis",
+  "xeno-canto": {
+   "total": 241,
+   "europe": 32,
+   "nafrica": 13,
+   "tunisia": 2
+  },
+  "Macaulay Library": {
+   "total": 19,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 123,
+   "europe": 22,
+   "nafrica": 13,
+   "tunisia": 1
+  }
+ },
+ {
+  "key": 7340566,
+  "name": "? fulva",
+  "xeno-canto": {
+   "total": 38,
+   "europe": 0,
+   "nafrica": 36,
+   "tunisia": 2
+  },
+  "Macaulay Library": {
+   "total": 2,
+   "europe": 0,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 3,
+   "europe": 0,
+   "nafrica": 2,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 7340809,
+  "name": "Ammomanes cinctura",
+  "xeno-canto": {
+   "total": 71,
+   "europe": 4,
+   "nafrica": 31,
+   "tunisia": 4
+  },
+  "Macaulay Library": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 7788295,
+  "name": "Haematopus ostralegus",
+  "xeno-canto": {
+   "total": 1565,
+   "europe": 1546,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 14,
+   "europe": 11,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 445,
+   "europe": 432,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 8000602,
+  "name": "Anas penelope",
+  "xeno-canto": {
+   "total": 1006,
+   "europe": 966,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 31,
+   "europe": 11,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 127,
+   "europe": 119,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 8014966,
+  "name": "Falco biarmicus",
+  "xeno-canto": {
+   "total": 10,
+   "europe": 3,
+   "nafrica": 3,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 33,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 8104397,
+  "name": "Acanthis cannabina",
+  "xeno-canto": {
+   "total": 2101,
+   "europe": 2080,
+   "nafrica": 18,
+   "tunisia": 11
+  },
+  "Macaulay Library": {
+   "total": 5,
+   "europe": 2,
+   "nafrica": 2,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1221,
+   "europe": 1213,
+   "nafrica": 5,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 8214667,
+  "name": "Anas circia",
+  "xeno-canto": {
+   "total": 1199,
+   "europe": 1185,
+   "nafrica": 2,
+   "tunisia": 1
+  },
+  "Macaulay Library": {
+   "total": 54,
+   "europe": 9,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 239,
+   "europe": 161,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 8332393,
+  "name": "Anas clypeata",
+  "xeno-canto": {
+   "total": 312,
+   "europe": 242,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 115,
+   "europe": 3,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 25,
+   "europe": 4,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 9274012,
+  "name": "Anas querquedula",
+  "xeno-canto": {
+   "total": 236,
+   "europe": 215,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 1,
+   "europe": 1,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 23,
+   "europe": 23,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 9330514,
+  "name": "Alauda thaklae",
+  "xeno-canto": {
+   "total": 341,
+   "europe": 264,
+   "nafrica": 61,
+   "tunisia": 12
+  },
+  "Macaulay Library": {
+   "total": 4,
+   "europe": 1,
+   "nafrica": 3,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 40,
+   "europe": 33,
+   "nafrica": 7,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 9362027,
+  "name": "Mareca strepera",
+  "xeno-canto": {
+   "total": 693,
+   "europe": 586,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 66,
+   "europe": 2,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 132,
+   "europe": 58,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 9367409,
+  "name": "Sterna fluviatilis",
+  "xeno-canto": {
+   "total": 997,
+   "europe": 850,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 191,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 239,
+   "europe": 179,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 9413670,
+  "name": "Larus argentatus michaellis",
+  "xeno-canto": {
+   "total": 636,
+   "europe": 632,
+   "nafrica": 3,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 134,
+   "europe": 132,
+   "nafrica": 2,
+   "tunisia": 1
+  }
+ },
+ {
+  "key": 9444556,
+  "name": "Lamira excubitor",
+  "xeno-canto": {
+   "total": 403,
+   "europe": 314,
+   "nafrica": 40,
+   "tunisia": 10
+  },
+  "Macaulay Library": {
+   "total": 27,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 66,
+   "europe": 61,
+   "nafrica": 4,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 9515886,
+  "name": "Chelidon rustica",
+  "xeno-canto": {
+   "total": 2008,
+   "europe": 1649,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 82,
+   "europe": 3,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1912,
+   "europe": 1261,
+   "nafrica": 3,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 9537647,
+  "name": "Mergus castor",
+  "xeno-canto": {
+   "total": 199,
+   "europe": 165,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 104,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 46,
+   "europe": 16,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 9566659,
+  "name": "Charadrius hiaticula",
+  "xeno-canto": {
+   "total": 1350,
+   "europe": 1317,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 5,
+   "europe": 3,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 64,
+   "europe": 61,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 9616058,
+  "name": "Cerchneis tinnunculus",
+  "xeno-canto": {
+   "total": 797,
+   "europe": 705,
+   "nafrica": 5,
+   "tunisia": 1
+  },
+  "Macaulay Library": {
+   "total": 5,
+   "europe": 1,
+   "nafrica": 1,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 841,
+   "europe": 830,
+   "nafrica": 4,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 9687165,
+  "name": "Motacilla alba",
+  "xeno-canto": {
+   "total": 1719,
+   "europe": 1406,
+   "nafrica": 18,
+   "tunisia": 1
+  },
+  "Macaulay Library": {
+   "total": 13,
+   "europe": 4,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1018,
+   "europe": 968,
+   "nafrica": 2,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 9691034,
+  "name": "Phoenicopterus ruber",
+  "xeno-canto": {
+   "total": 32,
+   "europe": 2,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 57,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 3,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 9701857,
+  "name": "Budytes flavus",
+  "xeno-canto": {
+   "total": 3142,
+   "europe": 2882,
+   "nafrica": 23,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 16,
+   "europe": 5,
+   "nafrica": 4,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 373,
+   "europe": 366,
+   "nafrica": 4,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 9752617,
+  "name": "Ardea alba",
+  "xeno-canto": {
+   "total": 390,
+   "europe": 148,
+   "nafrica": 1,
+   "tunisia": 1
+  },
+  "Macaulay Library": {
+   "total": 242,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 92,
+   "europe": 24,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 9761484,
+  "name": "Anas boschas",
+  "xeno-canto": {
+   "total": 1446,
+   "europe": 1265,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 255,
+   "europe": 4,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 1298,
+   "europe": 757,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 9797180,
+  "name": "Ardea cinerea",
+  "xeno-canto": {
+   "total": 2042,
+   "europe": 1946,
+   "nafrica": 3,
+   "tunisia": 2
+  },
+  "Macaulay Library": {
+   "total": 8,
+   "europe": 2,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 471,
+   "europe": 451,
+   "nafrica": 1,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 9809229,
+  "name": "Sturnus vulgaris",
+  "xeno-canto": {
+   "total": 2281,
+   "europe": 2064,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "Macaulay Library": {
+   "total": 106,
+   "europe": 12,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 4449,
+   "europe": 2207,
+   "nafrica": 0,
+   "tunisia": 0
+  }
+ },
+ {
+  "key": 9990095,
+  "name": "Curruca melanocephala",
+  "xeno-canto": {
+   "total": 1532,
+   "europe": 1474,
+   "nafrica": 53,
+   "tunisia": 29
+  },
+  "Macaulay Library": {
+   "total": 0,
+   "europe": 0,
+   "nafrica": 0,
+   "tunisia": 0
+  },
+  "iNaturalist (sounds)": {
+   "total": 611,
+   "europe": 607,
+   "nafrica": 4,
+   "tunisia": 0
+  }
+ }
+]

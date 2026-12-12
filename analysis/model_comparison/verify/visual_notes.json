@@ -1,0 +1,131 @@
+{
+ "_about": "Claude's visual spectrogram review (not listening). verdict: match / plausible / inconclusive / mismatch. Round 1 = BirdNET top clips vs xeno-canto reference.",
+ "Merops apiaster": [
+  "match",
+  "repeated short 2-3 kHz 'prruip' notes, same shape as the Moroccan reference"
+ ],
+ "Pycnonotus barbatus": [
+  "match",
+  "bubbly modulated phrases 2-4 kHz like the Tunisian reference"
+ ],
+ "Galerida cristata": [
+  "match",
+  "liquid descending whistles 3.5-4.5 kHz like the reference; Crested vs Thekla not separable by eye"
+ ],
+ "Galerida theklae": [
+  "plausible",
+  "lark whistles 2.5-6 kHz; Galerida sp. (Crested/Thekla) safer"
+ ],
+ "Curruca melanocephala": [
+  "match",
+  "dry rattle 3-7 kHz then scratchy song, typical Sardinian Warbler alarm"
+ ],
+ "Curruca conspicillata": [
+  "inconclusive",
+  "short rattle only; reference is a warble; Sardinian Warbler rattles alike"
+ ],
+ "Passer domesticus": [
+  "plausible",
+  "sparrow chirps 3-6 kHz; House vs Spanish Sparrow not separable: Passer sp."
+ ],
+ "Passer hispaniolensis": [
+  "plausible",
+  "sparrow chirps 3-6 kHz; Passer sp."
+ ],
+ "Burhinus oedicnemus": [
+  "plausible",
+  "arched wailing whistle 2.5-4.8 kHz with harmonic at 05:29, typical pre-dawn timing"
+ ],
+ "Streptopelia decaocto": [
+  "match",
+  "low flat 0.5-0.6 kHz coo notes in series, same as the Moroccan reference; plus a nasal flight call"
+ ],
+ "Turdus merula": [
+  "match",
+  "repeated sharp 'chink' notes 4.5-6 kHz with a 2.5 kHz component, same as the Tunisian reference (alarm call)"
+ ],
+ "Upupa epops": [
+  "mismatch",
+  "Perch 20:46: pulsed insect band at 8.6 kHz; BirdNET 3.0 07:30: noise bursts; only BirdNET 2.4 00:41 shows 0.5 kHz dashes (dove coos sit there too)"
+ ],
+ "Coturnix coturnix": [
+  "inconclusive",
+  "Perch 04:21: nothing visible; BirdNET 3.0 06:44: three 3.5-4 kHz notes, not the low 'wet-my-lips'"
+ ],
+ "Corvus corax": [
+  "inconclusive",
+  "only faint 1 kHz traces (Perch 22:34, BirdNET 05:21); ravens rarely call at night"
+ ],
+ "Athene noctua": [
+  "plausible",
+  "flat 3.2 kHz notes of 0.5 s at 05:14, same shape and band as the 2.5-3 kHz notes of the Moroccan reference"
+ ],
+ "Cisticola juncidis": [
+  "mismatch",
+  "night clips: insect tone at 8.6 kHz and clicks / 1-2 kHz blobs, not the sharp 'zit'"
+ ],
+ "Pterocles orientalis": [
+  "inconclusive",
+  "rising notes 1.5-4.5 kHz; some resemblance to the Spanish reference, weak"
+ ],
+ "Aquila chrysaetos": [
+  "mismatch",
+  "22:35 at night, nothing but the insect tone"
+ ],
+ "Anas platyrhynchos": [
+  "mismatch",
+  "faint 1.5-3 kHz blobs (Perch 05:06, BirdNET 22:31) inside the frog chorus; no harmonic quack"
+ ],
+ "Chroicocephalus genei": [
+  "mismatch",
+  "background noise only"
+ ],
+ "Turdus viscivorus": [
+  "inconclusive",
+  "rattle 3-6 kHz at 07:19; Sardinian Warbler rattles look the same"
+ ],
+ "Tachybaptus ruficollis": [
+  "mismatch",
+  "nothing visible in either clip"
+ ],
+ "Sturnus vulgaris": [
+  "inconclusive",
+  "weak mixed notes; Spotless Starling (the local one) is not separable by eye"
+ ],
+ "Troglodytes troglodytes": [
+  "mismatch",
+  "Perch 07:03: dry rattles 3-7 kHz like the Sardinian Warbler's, not a wren's high trill"
+ ],
+ "Muscicapa striata": [
+  "plausible",
+  "thin short notes 5-7 kHz (05:38, 06:44), like the reference 'tsee' calls; a September migrant"
+ ],
+ "Hydroprogne caspia": [
+  "inconclusive",
+  "noisy 2 kHz bursts at 06:10, no clear harsh 'kraa'"
+ ],
+ "Chloris chloris": [
+  "plausible",
+  "buzzy 0.6 s notes at 3.5-4 kHz at 06:53 (both BirdNET models), like a Greenfinch 'dzweee'"
+ ],
+ "Ardea cinerea": [
+  "inconclusive",
+  "faint blobs only"
+ ],
+ "Calidris alpina": [
+  "inconclusive",
+  "short flat 3.5 kHz notes; not clearly a Dunlin 'treer'"
+ ],
+ "Acrocephalus scirpaceus": [
+  "mismatch",
+  "dry rattles like the Sardinian Warbler's"
+ ],
+ "Numenius arquata": [
+  "inconclusive",
+  "faint rising 1.5-2.5 kHz line at 06:26 mixed with rattles"
+ ],
+ "Columba livia": [
+  "inconclusive",
+  "weak harmonic notes near 4 kHz"
+ ]
+}

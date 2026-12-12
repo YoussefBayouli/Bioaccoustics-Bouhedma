@@ -1,0 +1,903 @@
+{
+ "models": [
+  "bn24",
+  "bn30",
+  "perch"
+ ],
+ "neg_control": {
+  "bn24": [
+   {
+    "thr": 0.05,
+    "n": 44501,
+    "out_of_region": 0.7987460955933574,
+    "species_all": 1364,
+    "species_strict": 80,
+    "n_strict": 4918
+   },
+   {
+    "thr": 0.1,
+    "n": 18375,
+    "out_of_region": 0.7477006802721089,
+    "species_all": 808,
+    "species_strict": 59,
+    "n_strict": 2839
+   },
+   {
+    "thr": 0.15,
+    "n": 10551,
+    "out_of_region": 0.6952895460145958,
+    "species_all": 574,
+    "species_strict": 46,
+    "n_strict": 2169
+   },
+   {
+    "thr": 0.2,
+    "n": 6995,
+    "out_of_region": 0.6484631879914224,
+    "species_all": 437,
+    "species_strict": 43,
+    "n_strict": 1785
+   },
+   {
+    "thr": 0.25,
+    "n": 5083,
+    "out_of_region": 0.599252409994098,
+    "species_all": 350,
+    "species_strict": 39,
+    "n_strict": 1576
+   },
+   {
+    "thr": 0.3,
+    "n": 3902,
+    "out_of_region": 0.5553562275756022,
+    "species_all": 289,
+    "species_strict": 35,
+    "n_strict": 1405
+   },
+   {
+    "thr": 0.4,
+    "n": 2551,
+    "out_of_region": 0.4751078008624069,
+    "species_all": 214,
+    "species_strict": 29,
+    "n_strict": 1147
+   },
+   {
+    "thr": 0.5,
+    "n": 1732,
+    "out_of_region": 0.3972286374133949,
+    "species_all": 159,
+    "species_strict": 24,
+    "n_strict": 947
+   },
+   {
+    "thr": 0.6,
+    "n": 1225,
+    "out_of_region": 0.3314285714285714,
+    "species_all": 104,
+    "species_strict": 17,
+    "n_strict": 775
+   },
+   {
+    "thr": 0.7,
+    "n": 873,
+    "out_of_region": 0.2554410080183276,
+    "species_all": 68,
+    "species_strict": 9,
+    "n_strict": 630
+   },
+   {
+    "thr": 0.8,
+    "n": 564,
+    "out_of_region": 0.16666666666666666,
+    "species_all": 39,
+    "species_strict": 8,
+    "n_strict": 465
+   },
+   {
+    "thr": 0.9,
+    "n": 274,
+    "out_of_region": 0.07664233576642336,
+    "species_all": 17,
+    "species_strict": 6,
+    "n_strict": 253
+   },
+   {
+    "thr": 0.95,
+    "n": 158,
+    "out_of_region": 0.05063291139240506,
+    "species_all": 10,
+    "species_strict": 6,
+    "n_strict": 150
+   }
+  ],
+  "bn30": [
+   {
+    "thr": 0.05,
+    "n": 36054,
+    "out_of_region": 0.6296666111943197,
+    "species_all": 1461,
+    "species_strict": 94,
+    "n_strict": 9127
+   },
+   {
+    "thr": 0.1,
+    "n": 18251,
+    "out_of_region": 0.5334502219056491,
+    "species_all": 946,
+    "species_strict": 73,
+    "n_strict": 6281
+   },
+   {
+    "thr": 0.15,
+    "n": 12943,
+    "out_of_region": 0.47693734064745424,
+    "species_all": 713,
+    "species_strict": 62,
+    "n_strict": 5137
+   },
+   {
+    "thr": 0.2,
+    "n": 10413,
+    "out_of_region": 0.4398348218572938,
+    "species_all": 596,
+    "species_strict": 55,
+    "n_strict": 4499
+   },
+   {
+    "thr": 0.25,
+    "n": 8801,
+    "out_of_region": 0.409953414384729,
+    "species_all": 492,
+    "species_strict": 50,
+    "n_strict": 4051
+   },
+   {
+    "thr": 0.3,
+    "n": 7615,
+    "out_of_region": 0.38581746552856205,
+    "species_all": 426,
+    "species_strict": 45,
+    "n_strict": 3661
+   },
+   {
+    "thr": 0.4,
+    "n": 5937,
+    "out_of_region": 0.3388916961428331,
+    "species_all": 322,
+    "species_strict": 41,
+    "n_strict": 3094
+   },
+   {
+    "thr": 0.5,
+    "n": 4701,
+    "out_of_region": 0.2931291214635184,
+    "species_all": 245,
+    "species_strict": 31,
+    "n_strict": 2613
+   },
+   {
+    "thr": 0.6,
+    "n": 3661,
+    "out_of_region": 0.24255667850314122,
+    "species_all": 162,
+    "species_strict": 27,
+    "n_strict": 2167
+   },
+   {
+    "thr": 0.7,
+    "n": 2640,
+    "out_of_region": 0.16704545454545455,
+    "species_all": 99,
+    "species_strict": 19,
+    "n_strict": 1698
+   },
+   {
+    "thr": 0.8,
+    "n": 1607,
+    "out_of_region": 0.07716241443683883,
+    "species_all": 57,
+    "species_strict": 14,
+    "n_strict": 1088
+   },
+   {
+    "thr": 0.9,
+    "n": 532,
+    "out_of_region": 0.04887218045112782,
+    "species_all": 19,
+    "species_strict": 6,
+    "n_strict": 268
+   },
+   {
+    "thr": 0.95,
+    "n": 139,
+    "out_of_region": 0.007194244604316547,
+    "species_all": 7,
+    "species_strict": 3,
+    "n_strict": 16
+   }
+  ],
+  "perch": [
+   {
+    "thr": 0.05,
+    "n": 15219,
+    "out_of_region": 0.5112031013864249,
+    "species_all": 529,
+    "species_strict": 75,
+    "n_strict": 4463
+   },
+   {
+    "thr": 0.1,
+    "n": 6483,
+    "out_of_region": 0.4086071263304026,
+    "species_all": 316,
+    "species_strict": 59,
+    "n_strict": 2453
+   },
+   {
+    "thr": 0.15,
+    "n": 3983,
+    "out_of_region": 0.3231232739141351,
+    "species_all": 217,
+    "species_strict": 46,
+    "n_strict": 1800
+   },
+   {
+    "thr": 0.2,
+    "n": 2841,
+    "out_of_region": 0.2653995072157691,
+    "species_all": 152,
+    "species_strict": 34,
+    "n_strict": 1428
+   },
+   {
+    "thr": 0.25,
+    "n": 2181,
+    "out_of_region": 0.21182943603851445,
+    "species_all": 111,
+    "species_strict": 28,
+    "n_strict": 1200
+   },
+   {
+    "thr": 0.3,
+    "n": 1725,
+    "out_of_region": 0.16753623188405797,
+    "species_all": 91,
+    "species_strict": 24,
+    "n_strict": 1017
+   },
+   {
+    "thr": 0.4,
+    "n": 1138,
+    "out_of_region": 0.09578207381370826,
+    "species_all": 59,
+    "species_strict": 18,
+    "n_strict": 759
+   },
+   {
+    "thr": 0.5,
+    "n": 788,
+    "out_of_region": 0.050761421319796954,
+    "species_all": 44,
+    "species_strict": 16,
+    "n_strict": 579
+   },
+   {
+    "thr": 0.6,
+    "n": 526,
+    "out_of_region": 0.028517110266159697,
+    "species_all": 32,
+    "species_strict": 14,
+    "n_strict": 408
+   },
+   {
+    "thr": 0.7,
+    "n": 326,
+    "out_of_region": 0.018404907975460124,
+    "species_all": 21,
+    "species_strict": 12,
+    "n_strict": 265
+   },
+   {
+    "thr": 0.8,
+    "n": 178,
+    "out_of_region": 0.0056179775280898875,
+    "species_all": 12,
+    "species_strict": 9,
+    "n_strict": 155
+   },
+   {
+    "thr": 0.9,
+    "n": 53,
+    "out_of_region": 0.018867924528301886,
+    "species_all": 6,
+    "species_strict": 5,
+    "n_strict": 52
+   },
+   {
+    "thr": 0.95,
+    "n": 14,
+    "out_of_region": 0.0,
+    "species_all": 2,
+    "species_strict": 2,
+    "n_strict": 14
+   }
+  ]
+ },
+ "sensitivity": {
+  "bn24": [
+   {
+    "sens": 0.75,
+    "thr": 0.25,
+    "n": 556,
+    "out_of_region": 0.16366906474820145,
+    "species_strict": 8
+   },
+   {
+    "sens": 0.75,
+    "thr": 0.5,
+    "n": 218,
+    "out_of_region": 0.06422018348623854,
+    "species_strict": 6
+   },
+   {
+    "sens": 0.75,
+    "thr": 0.7,
+    "n": 107,
+    "out_of_region": 0.018691588785046728,
+    "species_strict": 5
+   },
+   {
+    "sens": 0.9,
+    "thr": 0.25,
+    "n": 1893,
+    "out_of_region": 0.41679873217115687,
+    "species_strict": 25
+   },
+   {
+    "sens": 0.9,
+    "thr": 0.5,
+    "n": 768,
+    "out_of_region": 0.22005208333333334,
+    "species_strict": 8
+   },
+   {
+    "sens": 0.9,
+    "thr": 0.7,
+    "n": 396,
+    "out_of_region": 0.11868686868686869,
+    "species_strict": 7
+   },
+   {
+    "sens": 1.0,
+    "thr": 0.25,
+    "n": 5083,
+    "out_of_region": 0.599252409994098,
+    "species_strict": 39
+   },
+   {
+    "sens": 1.0,
+    "thr": 0.5,
+    "n": 1732,
+    "out_of_region": 0.3972286374133949,
+    "species_strict": 24
+   },
+   {
+    "sens": 1.0,
+    "thr": 0.7,
+    "n": 873,
+    "out_of_region": 0.2554410080183276,
+    "species_strict": 9
+   },
+   {
+    "sens": 1.1,
+    "thr": 0.25,
+    "n": 16247,
+    "out_of_region": 0.7386594448205822,
+    "species_strict": 58
+   },
+   {
+    "sens": 1.1,
+    "thr": 0.5,
+    "n": 4565,
+    "out_of_region": 0.5853231106243154,
+    "species_strict": 36
+   },
+   {
+    "sens": 1.1,
+    "thr": 0.7,
+    "n": 1990,
+    "out_of_region": 0.4291457286432161,
+    "species_strict": 25
+   },
+   {
+    "sens": 1.25,
+    "thr": 0.25,
+    "n": 95727,
+    "out_of_region": 0.8266737702006748,
+    "species_strict": 100
+   },
+   {
+    "sens": 1.25,
+    "thr": 0.5,
+    "n": 26436,
+    "out_of_region": 0.7723558783477077,
+    "species_strict": 69
+   },
+   {
+    "sens": 1.25,
+    "thr": 0.7,
+    "n": 9532,
+    "out_of_region": 0.6848510281158204,
+    "species_strict": 45
+   },
+   {
+    "sens": 1.5,
+    "thr": 0.25,
+    "n": 786902,
+    "out_of_region": 0.8764280685523738,
+    "species_strict": 126
+   },
+   {
+    "sens": 1.5,
+    "thr": 0.5,
+    "n": 444535,
+    "out_of_region": 0.8634775664458366,
+    "species_strict": 122
+   },
+   {
+    "sens": 1.5,
+    "thr": 0.7,
+    "n": 180459,
+    "out_of_region": 0.8436043644262685,
+    "species_strict": 112
+   }
+  ],
+  "bn30": [
+   {
+    "sens": 0.75,
+    "thr": 0.25,
+    "n": 1593,
+    "out_of_region": 0.07721280602636535,
+    "species_strict": 14
+   },
+   {
+    "sens": 0.75,
+    "thr": 0.5,
+    "n": 309,
+    "out_of_region": 0.03559870550161812,
+    "species_strict": 5
+   },
+   {
+    "sens": 0.75,
+    "thr": 0.7,
+    "n": 71,
+    "out_of_region": 0.0,
+    "species_strict": 1
+   },
+   {
+    "sens": 0.9,
+    "thr": 0.25,
+    "n": 4962,
+    "out_of_region": 0.301894397420395,
+    "species_strict": 34
+   },
+   {
+    "sens": 0.9,
+    "thr": 0.5,
+    "n": 2322,
+    "out_of_region": 0.13608957795004306,
+    "species_strict": 19
+   },
+   {
+    "sens": 0.9,
+    "thr": 0.7,
+    "n": 924,
+    "out_of_region": 0.047619047619047616,
+    "species_strict": 10
+   },
+   {
+    "sens": 1.0,
+    "thr": 0.25,
+    "n": 8801,
+    "out_of_region": 0.409953414384729,
+    "species_strict": 50
+   },
+   {
+    "sens": 1.0,
+    "thr": 0.5,
+    "n": 4701,
+    "out_of_region": 0.2931291214635184,
+    "species_strict": 31
+   },
+   {
+    "sens": 1.0,
+    "thr": 0.7,
+    "n": 2640,
+    "out_of_region": 0.16704545454545455,
+    "species_strict": 19
+   },
+   {
+    "sens": 1.1,
+    "thr": 0.25,
+    "n": 16919,
+    "out_of_region": 0.5209527749867013,
+    "species_strict": 71
+   },
+   {
+    "sens": 1.1,
+    "thr": 0.5,
+    "n": 8328,
+    "out_of_region": 0.39817483189241115,
+    "species_strict": 50
+   },
+   {
+    "sens": 1.1,
+    "thr": 0.7,
+    "n": 5107,
+    "out_of_region": 0.309183473663599,
+    "species_strict": 34
+   },
+   {
+    "sens": 1.25,
+    "thr": 0.25,
+    "n": 76308,
+    "out_of_region": 0.6907794726634167,
+    "species_strict": 113
+   },
+   {
+    "sens": 1.25,
+    "thr": 0.5,
+    "n": 23450,
+    "out_of_region": 0.571727078891258,
+    "species_strict": 81
+   },
+   {
+    "sens": 1.25,
+    "thr": 0.7,
+    "n": 12307,
+    "out_of_region": 0.46778256276915575,
+    "species_strict": 61
+   },
+   {
+    "sens": 1.5,
+    "thr": 0.25,
+    "n": 693898,
+    "out_of_region": 0.6695940901976948,
+    "species_strict": 135
+   },
+   {
+    "sens": 1.5,
+    "thr": 0.5,
+    "n": 490491,
+    "out_of_region": 0.6998864403220446,
+    "species_strict": 134
+   },
+   {
+    "sens": 1.5,
+    "thr": 0.7,
+    "n": 159994,
+    "out_of_region": 0.7131204920184507,
+    "species_strict": 126
+   }
+  ]
+ },
+ "overlap": {
+  "bn24": [
+   {
+    "overlap": 0,
+    "thr": 0.25,
+    "windows": 521,
+    "species": 30,
+    "minutes_with_detection": 142,
+    "species_minutes": 200
+   },
+   {
+    "overlap": 0,
+    "thr": 0.5,
+    "windows": 318,
+    "species": 17,
+    "minutes_with_detection": 85,
+    "species_minutes": 117
+   },
+   {
+    "overlap": 1,
+    "thr": 0.25,
+    "windows": 808,
+    "species": 32,
+    "minutes_with_detection": 172,
+    "species_minutes": 247
+   },
+   {
+    "overlap": 1,
+    "thr": 0.5,
+    "windows": 478,
+    "species": 19,
+    "minutes_with_detection": 89,
+    "species_minutes": 125
+   },
+   {
+    "overlap": 2,
+    "thr": 0.25,
+    "windows": 1576,
+    "species": 39,
+    "minutes_with_detection": 209,
+    "species_minutes": 318
+   },
+   {
+    "overlap": 2,
+    "thr": 0.5,
+    "windows": 947,
+    "species": 24,
+    "minutes_with_detection": 110,
+    "species_minutes": 156
+   }
+  ],
+  "bn30": [
+   {
+    "overlap": 0,
+    "thr": 0.25,
+    "windows": 1385,
+    "species": 44,
+    "minutes_with_detection": 229,
+    "species_minutes": 474
+   },
+   {
+    "overlap": 0,
+    "thr": 0.5,
+    "windows": 890,
+    "species": 27,
+    "minutes_with_detection": 148,
+    "species_minutes": 256
+   },
+   {
+    "overlap": 1,
+    "thr": 0.25,
+    "windows": 2034,
+    "species": 45,
+    "minutes_with_detection": 258,
+    "species_minutes": 526
+   },
+   {
+    "overlap": 1,
+    "thr": 0.5,
+    "windows": 1303,
+    "species": 28,
+    "minutes_with_detection": 152,
+    "species_minutes": 277
+   },
+   {
+    "overlap": 2,
+    "thr": 0.25,
+    "windows": 4051,
+    "species": 50,
+    "minutes_with_detection": 295,
+    "species_minutes": 651
+   },
+   {
+    "overlap": 2,
+    "thr": 0.5,
+    "windows": 2613,
+    "species": 31,
+    "minutes_with_detection": 168,
+    "species_minutes": 318
+   }
+  ],
+  "perch": [
+   {
+    "overlap": 0,
+    "thr": 0.25,
+    "windows": 614,
+    "species": 23,
+    "minutes_with_detection": 202,
+    "species_minutes": 293
+   },
+   {
+    "overlap": 0,
+    "thr": 0.5,
+    "windows": 295,
+    "species": 14,
+    "minutes_with_detection": 113,
+    "species_minutes": 146
+   },
+   {
+    "overlap": 2.5,
+    "thr": 0.25,
+    "windows": 1200,
+    "species": 28,
+    "minutes_with_detection": 237,
+    "species_minutes": 360
+   },
+   {
+    "overlap": 2.5,
+    "thr": 0.5,
+    "windows": 579,
+    "species": 16,
+    "minutes_with_detection": 128,
+    "species_minutes": 171
+   }
+  ]
+ },
+ "filters": {
+  "bn24": [
+   {
+    "filter": "none",
+    "thr": 0.25,
+    "n": 5083,
+    "species": 350,
+    "strict_species": 39
+   },
+   {
+    "filter": "geo",
+    "thr": 0.25,
+    "n": 1954,
+    "species": 75,
+    "strict_species": 39
+   },
+   {
+    "filter": "broad",
+    "thr": 0.25,
+    "n": 2037,
+    "species": 60,
+    "strict_species": 39
+   },
+   {
+    "filter": "strict",
+    "thr": 0.25,
+    "n": 1576,
+    "species": 39,
+    "strict_species": 39
+   },
+   {
+    "filter": "none",
+    "thr": 0.5,
+    "n": 1732,
+    "species": 159,
+    "strict_species": 24
+   },
+   {
+    "filter": "geo",
+    "thr": 0.5,
+    "n": 1030,
+    "species": 43,
+    "strict_species": 24
+   },
+   {
+    "filter": "broad",
+    "thr": 0.5,
+    "n": 1044,
+    "species": 37,
+    "strict_species": 24
+   },
+   {
+    "filter": "strict",
+    "thr": 0.5,
+    "n": 947,
+    "species": 24,
+    "strict_species": 24
+   }
+  ],
+  "bn30": [
+   {
+    "filter": "none",
+    "thr": 0.25,
+    "n": 8801,
+    "species": 492,
+    "strict_species": 50
+   },
+   {
+    "filter": "geo",
+    "thr": 0.25,
+    "n": 1808,
+    "species": 14,
+    "strict_species": 13
+   },
+   {
+    "filter": "broad",
+    "thr": 0.25,
+    "n": 5193,
+    "species": 86,
+    "strict_species": 50
+   },
+   {
+    "filter": "strict",
+    "thr": 0.25,
+    "n": 4051,
+    "species": 50,
+    "strict_species": 50
+   },
+   {
+    "filter": "none",
+    "thr": 0.5,
+    "n": 4701,
+    "species": 245,
+    "strict_species": 31
+   },
+   {
+    "filter": "geo",
+    "thr": 0.5,
+    "n": 1191,
+    "species": 11,
+    "strict_species": 10
+   },
+   {
+    "filter": "broad",
+    "thr": 0.5,
+    "n": 3323,
+    "species": 53,
+    "strict_species": 31
+   },
+   {
+    "filter": "strict",
+    "thr": 0.5,
+    "n": 2613,
+    "species": 31,
+    "strict_species": 31
+   }
+  ],
+  "perch": [
+   {
+    "filter": "none",
+    "thr": 0.25,
+    "n": 2181,
+    "species": 111,
+    "strict_species": 28
+   },
+   {
+    "filter": "broad",
+    "thr": 0.25,
+    "n": 1719,
+    "species": 55,
+    "strict_species": 28
+   },
+   {
+    "filter": "strict",
+    "thr": 0.25,
+    "n": 1200,
+    "species": 28,
+    "strict_species": 28
+   },
+   {
+    "filter": "none",
+    "thr": 0.5,
+    "n": 788,
+    "species": 44,
+    "strict_species": 16
+   },
+   {
+    "filter": "broad",
+    "thr": 0.5,
+    "n": 748,
+    "species": 26,
+    "strict_species": 16
+   },
+   {
+    "filter": "strict",
+    "thr": 0.5,
+    "n": 579,
+    "species": 16,
+    "strict_species": 16
+   }
+  ]
+ },
+ "coverage": {
+  "bn24": {
+   "strict": 130,
+   "broad": 243,
+   "geo": 316
+  },
+  "bn30": {
+   "strict": 145,
+   "broad": 264,
+   "geo": 36
+  },
+  "perch": {
+   "strict": 147,
+   "broad": 268
+  },
+  "n_keys": {
+   "strict": 148,
+   "broad": 273
+  }
+ }
+}

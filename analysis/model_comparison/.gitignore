@@ -1,0 +1,8 @@
+# large or re-downloadable outputs
+runs/
+refs/
+refs_wav/
+review/
+figs/
+verify/*.npz
+.venv/

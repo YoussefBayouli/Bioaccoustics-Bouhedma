@@ -1,0 +1,2802 @@
+{
+ "keys": {
+  "strict": [
+   "10676018",
+   "10700636",
+   "12217905",
+   "2473341",
+   "2474045",
+   "2474156",
+   "2474377",
+   "2474416",
+   "2475419",
+   "2475443",
+   "2475532",
+   "2477411",
+   "2480193",
+   "2480204",
+   "2480311",
+   "2480327",
+   "2480482",
+   "2480495",
+   "2480506",
+   "2480564",
+   "2480666",
+   "2480685",
+   "2480726",
+   "2480740",
+   "2480801",
+   "2480830",
+   "2480876",
+   "2480906",
+   "2480934",
+   "2481047",
+   "2481119",
+   "2481174",
+   "2481236",
+   "2481263",
+   "2481681",
+   "2481714",
+   "2481726",
+   "2481728",
+   "2481740",
+   "2481748",
+   "2481759",
+   "2481776",
+   "2481792",
+   "2481800",
+   "2481912",
+   "2482048",
+   "2482054",
+   "2482100",
+   "2482479",
+   "2482492",
+   "2486147",
+   "2489104",
+   "2489160",
+   "2490255",
+   "2490613",
+   "2490641",
+   "2490651",
+   "2490659",
+   "2490669",
+   "2490681",
+   "2490682",
+   "2490719",
+   "2490774",
+   "2490955",
+   "2492350",
+   "2492462",
+   "2492576",
+   "2492822",
+   "2492867",
+   "2492942",
+   "2492951",
+   "2492959",
+   "2492962",
+   "2492963",
+   "2493091",
+   "2493118",
+   "2494200",
+   "2494394",
+   "2494422",
+   "2494441",
+   "2495149",
+   "2495150",
+   "2495414",
+   "2495455",
+   "2495696",
+   "2495708",
+   "2497266",
+   "2498247",
+   "2498255",
+   "2498285",
+   "2498326",
+   "2498390",
+   "2498415",
+   "4352332",
+   "4408796",
+   "5228662",
+   "5228676",
+   "5228695",
+   "5229126",
+   "5229167",
+   "5230984",
+   "5231190",
+   "5231209",
+   "5231221",
+   "5231235",
+   "5231236",
+   "5231240",
+   "5231244",
+   "5231246",
+   "5231247",
+   "5231253",
+   "5739317",
+   "5739355",
+   "5739361",
+   "5788860",
+   "5844449",
+   "5845582",
+   "5959134",
+   "6065810",
+   "6065824",
+   "6100800",
+   "6101223",
+   "7340566",
+   "7340809",
+   "7788295",
+   "8000602",
+   "8014966",
+   "8104397",
+   "8214667",
+   "8332393",
+   "9274012",
+   "9330514",
+   "9362027",
+   "9367409",
+   "9413670",
+   "9444556",
+   "9515886",
+   "9537647",
+   "9566659",
+   "9616058",
+   "9687165",
+   "9691034",
+   "9701857",
+   "9752617",
+   "9761484",
+   "9797180",
+   "9809229",
+   "9990095"
+  ],
+  "broad": [
+   "10676018",
+   "10700636",
+   "12217905",
+   "2473341",
+   "2474045",
+   "2474156",
+   "2474377",
+   "2474416",
+   "2474950",
+   "2475365",
+   "2475419",
+   "2475443",
+   "2475532",
+   "2477411",
+   "2477968",
+   "2478547",
+   "2480193",
+   "2480194",
+   "2480204",
+   "2480205",
+   "2480242",
+   "2480259",
+   "2480281",
+   "2480311",
+   "2480327",
+   "2480372",
+   "2480482",
+   "2480487",
+   "2480491",
+   "2480495",
+   "2480506",
+   "2480537",
+   "2480564",
+   "2480637",
+   "2480666",
+   "2480685",
+   "2480696",
+   "2480726",
+   "2480740",
+   "2480757",
+   "2480801",
+   "2480830",
+   "2480863",
+   "2480876",
+   "2480906",
+   "2480910",
+   "2480934",
+   "2480964",
+   "2481035",
+   "2481047",
+   "2481062",
+   "2481119",
+   "2481121",
+   "2481172",
+   "2481174",
+   "2481181",
+   "2481236",
+   "2481240",
+   "2481263",
+   "2481621",
+   "2481681",
+   "2481685",
+   "2481713",
+   "2481714",
+   "2481719",
+   "2481725",
+   "2481726",
+   "2481728",
+   "2481740",
+   "2481741",
+   "2481748",
+   "2481749",
+   "2481759",
+   "2481765",
+   "2481776",
+   "2481784",
+   "2481792",
+   "2481800",
+   "2481819",
+   "2481861",
+   "2481890",
+   "2481909",
+   "2481912",
+   "2482048",
+   "2482054",
+   "2482065",
+   "2482100",
+   "2482479",
+   "2482492",
+   "2486147",
+   "2487871",
+   "2488949",
+   "2489104",
+   "2489160",
+   "2489214",
+   "2490246",
+   "2490255",
+   "2490266",
+   "2490274",
+   "2490283",
+   "2490310",
+   "2490604",
+   "2490613",
+   "2490641",
+   "2490651",
+   "2490659",
+   "2490669",
+   "2490681",
+   "2490682",
+   "2490719",
+   "2490774",
+   "2490781",
+   "2490955",
+   "2490956",
+   "2491469",
+   "2491482",
+   "2491498",
+   "2491557",
+   "2491585",
+   "2492350",
+   "2492462",
+   "2492521",
+   "2492576",
+   "2492601",
+   "2492606",
+   "2492732",
+   "2492822",
+   "2492867",
+   "2492942",
+   "2492943",
+   "2492944",
+   "2492950",
+   "2492951",
+   "2492956",
+   "2492959",
+   "2492960",
+   "2492962",
+   "2492963",
+   "2492965",
+   "2493052",
+   "2493070",
+   "2493091",
+   "2493114",
+   "2493118",
+   "2493124",
+   "2493128",
+   "2493129",
+   "2493214",
+   "2494200",
+   "2494394",
+   "2494422",
+   "2494441",
+   "2494686",
+   "2495149",
+   "2495150",
+   "2495414",
+   "2495455",
+   "2495696",
+   "2495708",
+   "2496885",
+   "2497266",
+   "2497306",
+   "2497701",
+   "2497921",
+   "2498009",
+   "2498015",
+   "2498017",
+   "2498036",
+   "2498112",
+   "2498247",
+   "2498255",
+   "2498285",
+   "2498302",
+   "2498326",
+   "2498390",
+   "2498415",
+   "4352332",
+   "4408759",
+   "4408796",
+   "5228199",
+   "5228662",
+   "5228676",
+   "5228695",
+   "5229126",
+   "5229167",
+   "5230984",
+   "5231190",
+   "5231205",
+   "5231209",
+   "5231221",
+   "5231235",
+   "5231236",
+   "5231240",
+   "5231244",
+   "5231245",
+   "5231246",
+   "5231247",
+   "5231253",
+   "5231438",
+   "5231918",
+   "5739290",
+   "5739315",
+   "5739317",
+   "5739355",
+   "5739361",
+   "5788860",
+   "5789279",
+   "5844449",
+   "5845310",
+   "5845386",
+   "5845582",
+   "5959092",
+   "5959134",
+   "6065810",
+   "6065824",
+   "6065833",
+   "6092830",
+   "6093527",
+   "6093943",
+   "6100800",
+   "6101223",
+   "7340566",
+   "7340809",
+   "7341500",
+   "7341849",
+   "7406504",
+   "7626513",
+   "7634625",
+   "7660710",
+   "7788295",
+   "7806848",
+   "7865305",
+   "7901064",
+   "7937336",
+   "8000602",
+   "8012314",
+   "8014966",
+   "8077224",
+   "8104397",
+   "8109681",
+   "8151548",
+   "8214667",
+   "8250742",
+   "8332393",
+   "9274012",
+   "9317615",
+   "9330514",
+   "9362027",
+   "9367409",
+   "9411857",
+   "9413670",
+   "9444556",
+   "9451184",
+   "9478399",
+   "9515886",
+   "9537647",
+   "9566659",
+   "9568608",
+   "9584698",
+   "9606290",
+   "9616058",
+   "9629160",
+   "9687165",
+   "9691034",
+   "9701857",
+   "9705453",
+   "9751099",
+   "9752617",
+   "9761484",
+   "9797180",
+   "9809229",
+   "9813242",
+   "9990095"
+  ]
+ },
+ "match": {
+  "bn24": {
+   "10700636": "Curruca iberiae_Western Subalpine Warbler",
+   "2473341": "Numida meleagris_Helmeted Guineafowl",
+   "2474045": "Alectoris barbara_Barbary Partridge",
+   "2474156": "Coturnix coturnix_Common Quail",
+   "2474377": "Fulica atra_Eurasian Coot",
+   "2474416": "Porphyrio porphyrio_Western Swamphen",
+   "2474950": "Grus grus_Common Crane",
+   "2475365": "Coracias garrulus_European Roller",
+   "2475419": "Merops persicus_Blue-cheeked Bee-eater",
+   "2475443": "Merops apiaster_European Bee-eater",
+   "2475532": "Alcedo atthis_Common Kingfisher",
+   "2477411": "Apus melba_Alpine Swift",
+   "2477968": "Dendrocopos major_Great Spotted Woodpecker",
+   "2478547": "Picus vaillantii_Levaillant's Woodpecker",
+   "2480193": "Pterocles orientalis_Black-bellied Sandgrouse",
+   "2480194": "Pterocles senegallus_Spotted Sandgrouse",
+   "2480204": "Pterocles alchata_Pin-tailed Sandgrouse",
+   "2480242": "Vanellus vanellus_Northern Lapwing",
+   "2480259": "Recurvirostra avosetta_Pied Avocet",
+   "2480281": "Charadrius morinellus_Eurasian Dotterel",
+   "2480311": "Charadrius alexandrinus_Kentish Plover",
+   "2480327": "Pluvialis squatarola_Black-bellied Plover",
+   "2480372": "Elanus caeruleus_Black-winged Kite",
+   "2480482": "Circus aeruginosus_Eurasian Marsh-Harrier",
+   "2480487": "Circus cyaneus_Hen Harrier",
+   "2480491": "Circus macrourus_Pallid Harrier",
+   "2480495": "Circus pygargus_Montagu's Harrier",
+   "2480506": "Aquila chrysaetos_Golden Eagle",
+   "2480537": "Buteo buteo_Common Buzzard",
+   "2480637": "Accipiter nisus_Eurasian Sparrowhawk",
+   "2480666": "Circaetus gallicus_Short-toed Snake-Eagle",
+   "2480685": "Hieraaetus pennatus_Booted Eagle",
+   "2480726": "Pandion haliaetus_Osprey",
+   "2480757": "Glareola pratincola_Collared Pratincole",
+   "2480801": "Platalea leucorodia_Eurasian Spoonbill",
+   "2480830": "Bubulcus ibis_Cattle Egret",
+   "2480863": "Nycticorax nycticorax_Black-crowned Night-Heron",
+   "2480876": "Egretta garzetta_Little Egret",
+   "2480906": "Ardeola ralloides_Squacco Heron",
+   "2480910": "Botaurus stellaris_Great Bittern",
+   "2480934": "Ardea purpurea_Purple Heron",
+   "2480964": "Morus bassanus_Northern Gannet",
+   "2481035": "Falco subbuteo_Eurasian Hobby",
+   "2481047": "Falco peregrinus_Peregrine Falcon",
+   "2481062": "Falco vespertinus_Red-footed Falcon",
+   "2481119": "Chlidonias niger_Black Tern",
+   "2481121": "Chlidonias hybrida_Whiskered Tern",
+   "2481172": "Larus marinus_Great Black-backed Gull",
+   "2481174": "Larus fuscus_Lesser Black-backed Gull",
+   "2481181": "Larus cachinnans_Caspian Gull",
+   "2481236": "Hydroprogne caspia_Caspian Tern",
+   "2481240": "Thalasseus sandvicensis_Sandwich Tern",
+   "2481263": "Gelochelidon nilotica_Gull-billed Tern",
+   "2481621": "Stercorarius parasiticus_Parasitic Jaeger",
+   "2481681": "Limosa lapponica_Bar-tailed Godwit",
+   "2481685": "Limosa limosa_Black-tailed Godwit",
+   "2481713": "Tringa glareola_Wood Sandpiper",
+   "2481714": "Tringa totanus_Common Redshank",
+   "2481719": "Tringa stagnatilis_Marsh Sandpiper",
+   "2481725": "Tringa erythropus_Spotted Redshank",
+   "2481726": "Tringa nebularia_Common Greenshank",
+   "2481728": "Tringa ochropus_Green Sandpiper",
+   "2481740": "Calidris temminckii_Temminck's Stint",
+   "2481741": "Calidris ferruginea_Curlew Sandpiper",
+   "2481748": "Calidris alba_Sanderling",
+   "2481749": "Calidris minuta_Little Stint",
+   "2481759": "Calidris alpina_Dunlin",
+   "2481765": "Calidris canutus_Red Knot",
+   "2481776": "Arenaria interpres_Ruddy Turnstone",
+   "2481784": "Numenius phaeopus_Whimbrel",
+   "2481792": "Numenius arquata_Eurasian Curlew",
+   "2481800": "Actitis hypoleucos_Common Sandpiper",
+   "2481819": "Gallinago gallinago_Common Snipe",
+   "2481890": "Phalacrocorax carbo_Great Cormorant",
+   "2481909": "Ciconia nigra_Black Stork",
+   "2481912": "Ciconia ciconia_White Stork",
+   "2482048": "Tachybaptus ruficollis_Little Grebe",
+   "2482054": "Podiceps cristatus_Great Crested Grebe",
+   "2482065": "Podiceps nigricollis_Eared Grebe",
+   "2482100": "Burhinus oedicnemus_Eurasian Thick-knee",
+   "2482479": "Corvus ruficollis_Brown-necked Raven",
+   "2482492": "Corvus corax_Common Raven",
+   "2486147": "Pycnonotus barbatus_Common Bulbul",
+   "2487871": "Periparus ater_Coal Tit",
+   "2488949": "Oriolus oriolus_Eurasian Golden Oriole",
+   "2489104": "Sturnus unicolor_Spotless Starling",
+   "2489160": "Riparia riparia_Bank Swallow",
+   "2489214": "Delichon urbicum_Common House-Martin",
+   "2490246": "Anthus trivialis_Tree Pipit",
+   "2490255": "Anthus spinoletta_Water Pipit",
+   "2490266": "Anthus pratensis_Meadow Pipit",
+   "2490274": "Anthus campestris_Tawny Pipit",
+   "2490283": "Anthus cervinus_Red-throated Pipit",
+   "2490310": "Motacilla cinerea_Gray Wagtail",
+   "2490604": "Lullula arborea_Wood Lark",
+   "2490613": "Melanocorypha calandra_Calandra Lark",
+   "2490641": "Ammomanes deserti_Desert Lark",
+   "2490659": "Alaemon alaudipes_Greater Hoopoe-Lark",
+   "2490669": "Galerida cristata_Crested Lark",
+   "2490681": "Calandrella brachydactyla_Greater Short-toed Lark",
+   "2490682": "Alaudala rufescens_Mediterranean Short-toed Lark",
+   "2490719": "Turdus merula_Eurasian Blackbird",
+   "2490774": "Turdus viscivorus_Mistle Thrush",
+   "2490781": "Turdus iliacus_Redwing",
+   "2490955": "Monticola solitarius_Blue Rock-Thrush",
+   "2490956": "Monticola saxatilis_Rufous-tailed Rock-Thrush",
+   "2491469": "Emberiza cineracea_Cinereous Bunting",
+   "2491482": "Emberiza hortulana_Ortolan Bunting",
+   "2491498": "Emberiza cia_Rock Bunting",
+   "2491557": "Emberiza schoeniclus_Reed Bunting",
+   "2491585": "Emberiza striolata_Striolated Bunting",
+   "2492350": "Petronia petronia_Rock Sparrow",
+   "2492462": "Erithacus rubecula_European Robin",
+   "2492521": "Saxicola rubetra_Whinchat",
+   "2492576": "Muscicapa striata_Spotted Flycatcher",
+   "2492601": "Ficedula albicollis_Collared Flycatcher",
+   "2492606": "Ficedula hypoleuca_European Pied Flycatcher",
+   "2492732": "Scotocerca inquieta_Scrub Warbler",
+   "2492822": "Cisticola juncidis_Zitting Cisticola",
+   "2492867": "Lanius senator_Woodchat Shrike",
+   "2492942": "Sylvia borin_Garden Warbler",
+   "2492943": "Curruca communis_Greater Whitethroat",
+   "2492944": "Curruca hortensis_Western Orphean Warbler",
+   "2492956": "Sylvia atricapilla_Eurasian Blackcap",
+   "2492959": "Curruca conspicillata_Spectacled Warbler",
+   "2492960": "Curruca curruca_Lesser Whitethroat",
+   "2493052": "Phylloscopus trochilus_Willow Warbler",
+   "2493070": "Phylloscopus bonelli_Western Bonelli's Warbler",
+   "2493091": "Phylloscopus collybita_Common Chiffchaff",
+   "2493114": "Acrocephalus paludicola_Aquatic Warbler",
+   "2493118": "Acrocephalus scirpaceus_Eurasian Reed Warbler",
+   "2493124": "Acrocephalus melanopogon_Moustached Warbler",
+   "2493128": "Acrocephalus arundinaceus_Great Reed Warbler",
+   "2493129": "Acrocephalus schoenobaenus_Sedge Warbler",
+   "2493214": "Hippolais polyglotta_Melodious Warbler",
+   "2494200": "Serinus serinus_European Serin",
+   "2494394": "Bucanetes githagineus_Trumpeter Finch",
+   "2494422": "Fringilla coelebs_Common Chaffinch",
+   "2494441": "Fringilla montifringilla_Brambling",
+   "2494686": "Carduelis carduelis_European Goldfinch",
+   "2495414": "Columba livia_Rock Pigeon",
+   "2495455": "Columba palumbus_Common Wood-Pigeon",
+   "2495696": "Streptopelia decaocto_Eurasian Collared-Dove",
+   "2495708": "Streptopelia turtur_European Turtle-Dove",
+   "2497266": "Athene noctua_Little Owl",
+   "2497306": "Asio otus_Long-eared Owl",
+   "2497701": "Otus scops_Eurasian Scops-Owl",
+   "2497921": "Tyto alba_Barn Owl",
+   "2498009": "Tadorna tadorna_Common Shelduck",
+   "2498015": "Tadorna ferruginea_Ruddy Shelduck",
+   "2498017": "Anser albifrons_Greater White-fronted Goose",
+   "2498036": "Anser anser_Graylag Goose",
+   "2498112": "Anas acuta_Northern Pintail",
+   "2498247": "Melanitta nigra_Common Scoter",
+   "2498255": "Aythya ferina_Common Pochard",
+   "2498285": "Mergellus albellus_Smew",
+   "2498326": "Bucephala clangula_Common Goldeneye",
+   "2498415": "Upupa epops_Eurasian Hoopoe",
+   "4352332": "Phoenicopterus roseus_Greater Flamingo",
+   "4408759": "Saxicola rubicola_European Stonechat",
+   "4408796": "Ptyonoprogne rupestris_Eurasian Crag-Martin",
+   "5228199": "Gallinula chloropus_Eurasian Moorhen",
+   "5228662": "Apus affinis_Little Swift",
+   "5228676": "Apus apus_Common Swift",
+   "5228695": "Apus pallidus_Pallid Swift",
+   "5229126": "Himantopus himantopus_Black-winged Stilt",
+   "5229167": "Milvus migrans_Black Kite",
+   "5231190": "Passer domesticus_House Sparrow",
+   "5231205": "Passer simplex_Desert Sparrow",
+   "5231209": "Passer hispaniolensis_Spanish Sparrow",
+   "5231221": "Phoenicurus moussieri_Moussier's Redstart",
+   "5231235": "Oenanthe hispanica_Western Black-eared Wheatear",
+   "5231236": "Oenanthe leucura_Black Wheatear",
+   "5231240": "Oenanthe oenanthe_Northern Wheatear",
+   "5231244": "Oenanthe deserti_Desert Wheatear",
+   "5231245": "Oenanthe isabellina_Isabelline Wheatear",
+   "5231253": "Oenanthe leucopyga_White-crowned Wheatear",
+   "5231438": "Troglodytes troglodytes_Eurasian Wren",
+   "5231918": "Cuculus canorus_Common Cuckoo",
+   "5739290": "Phalaropus lobatus_Red-necked Phalarope",
+   "5739315": "Phoenicurus ochruros_Black Redstart",
+   "5739317": "Phoenicurus phoenicurus_Common Redstart",
+   "5739355": "Iduna opaca_Western Olivaceous Warbler",
+   "5739361": "Iduna pallida_Eastern Olivaceous Warbler",
+   "5788860": "Cercotrichas galactotes_Rufous-tailed Scrub-Robin",
+   "5789279": "Sternula albifrons_Little Tern",
+   "5845386": "Pastor roseus_Rosy Starling",
+   "5845582": "Chloris chloris_European Greenfinch",
+   "5959092": "Bubo bubo_Eurasian Eagle-Owl",
+   "6065810": "Chroicocephalus genei_Slender-billed Gull",
+   "6065824": "Chroicocephalus ridibundus_Black-headed Gull",
+   "6065833": "Thalasseus bengalensis_Lesser Crested Tern",
+   "6092830": "Spinus spinus_Eurasian Siskin",
+   "6093527": "Regulus ignicapilla_Common Firecrest",
+   "6100800": "Emberiza sahari_House Bunting",
+   "6101223": "Streptopelia senegalensis_Laughing Dove",
+   "7340809": "Ammomanes cinctura_Bar-tailed Lark",
+   "7341500": "Lanius meridionalis_Iberian Gray Shrike",
+   "7341849": "Cyanistes teneriffae_African Blue Tit",
+   "7406504": "Ichthyaetus audouinii_Audouin's Gull",
+   "7626513": "Emberiza cirlus_Cirl Bunting",
+   "7634625": "Emberiza calandra_Corn Bunting",
+   "7660710": "Luscinia megarhynchos_Common Nightingale",
+   "7788295": "Haematopus ostralegus_Eurasian Oystercatcher",
+   "7806848": "Certhia brachydactyla_Short-toed Treecreeper",
+   "7865305": "Turdus torquatus_Ring Ouzel",
+   "7901064": "Turdus philomelos_Song Thrush",
+   "7937336": "Charadrius dubius_Little Ringed Plover",
+   "8000602": "Mareca penelope_Eurasian Wigeon",
+   "8012314": "Jynx torquilla_Eurasian Wryneck",
+   "8077224": "Alauda arvensis_Eurasian Skylark",
+   "8104397": "Linaria cannabina_Eurasian Linnet",
+   "8109681": "Caprimulgus europaeus_Eurasian Nightjar",
+   "8151548": "Ichthyaetus melanocephalus_Mediterranean Gull",
+   "8214667": "Anas crecca_Green-winged Teal",
+   "8250742": "Calidris pugnax_Ruff",
+   "8332393": "Spatula clypeata_Northern Shoveler",
+   "9274012": "Spatula querquedula_Garganey",
+   "9330514": "Galerida theklae_Thekla's Lark",
+   "9362027": "Mareca strepera_Gadwall",
+   "9367409": "Sterna hirundo_Common Tern",
+   "9411857": "Caprimulgus ruficollis_Red-necked Nightjar",
+   "9413670": "Larus michahellis_Yellow-legged Gull",
+   "9444556": "Lanius excubitor_Great Gray Shrike",
+   "9451184": "Pavo cristatus_Indian Peafowl",
+   "9515886": "Hirundo rustica_Barn Swallow",
+   "9537647": "Mergus merganser_Common Merganser",
+   "9566659": "Charadrius hiaticula_Common Ringed Plover",
+   "9584698": "Falco naumanni_Lesser Kestrel",
+   "9606290": "Meleagris gallopavo_Wild Turkey",
+   "9616058": "Falco tinnunculus_Eurasian Kestrel",
+   "9629160": "Loxia curvirostra_Red Crossbill",
+   "9687165": "Motacilla alba_White Wagtail",
+   "9691034": "Phoenicopterus ruber_American Flamingo",
+   "9701857": "Motacilla flava_Western Yellow Wagtail",
+   "9705453": "Parus major_Great Tit",
+   "9751099": "Cairina moschata_Muscovy Duck",
+   "9752617": "Ardea alba_Great Egret",
+   "9761484": "Anas platyrhynchos_Mallard",
+   "9797180": "Ardea cinerea_Gray Heron",
+   "9809229": "Sturnus vulgaris_European Starling",
+   "9813242": "Falco columbarius_Merlin",
+   "9990095": "Curruca melanocephala_Sardinian Warbler"
+  },
+  "bn30": {
+   "10676018": "Pica mauritanica_Maghreb Magpie",
+   "10700636": "Curruca iberiae_Western Subalpine Warbler",
+   "12217905": "Fringilla spodiogenys_African Chaffinch",
+   "2473341": "Numida meleagris_Helmeted Guineafowl",
+   "2474045": "Alectoris barbara_Barbary Partridge",
+   "2474156": "Coturnix coturnix_Common Quail",
+   "2474377": "Fulica atra_Eurasian Coot",
+   "2474416": "Porphyrio porphyrio_Purple Swamphen",
+   "2474950": "Grus grus_Common Crane",
+   "2475365": "Coracias garrulus_European Roller",
+   "2475419": "Merops persicus_Blue-cheeked Bee-eater",
+   "2475443": "Merops apiaster_European Bee-eater",
+   "2475532": "Alcedo atthis_Common Kingfisher",
+   "2477411": "Tachymarptis melba_Alpine Swift",
+   "2477968": "Dendrocopos major_Great Spotted Woodpecker",
+   "2478547": "Picus vaillantii_Levaillant's Woodpecker",
+   "2480193": "Pterocles orientalis_Black-bellied Sandgrouse",
+   "2480194": "Pterocles senegallus_Spotted Sandgrouse",
+   "2480204": "Pterocles alchata_Pin-tailed Sandgrouse",
+   "2480205": "Pterocles coronatus_Crowned Sandgrouse",
+   "2480242": "Vanellus vanellus_Northern Lapwing",
+   "2480259": "Recurvirostra avosetta_Pied Avocet",
+   "2480281": "Eudromias morinellus_Eurasian Dotterel",
+   "2480311": "Anarhynchus alexandrinus_Kentish Plover",
+   "2480327": "Pluvialis squatarola_Grey Plover",
+   "2480372": "Elanus caeruleus_Black-winged Kite",
+   "2480482": "Circus aeruginosus_Western Marsh Harrier",
+   "2480487": "Circus cyaneus_Hen Harrier",
+   "2480491": "Circus macrourus_Pallid Harrier",
+   "2480495": "Circus pygargus_Montagu's Harrier",
+   "2480506": "Aquila chrysaetos_Golden Eagle",
+   "2480537": "Buteo buteo_Common Buzzard",
+   "2480564": "Buteo rufinus_Long-legged Buzzard",
+   "2480637": "Accipiter nisus_Eurasian Sparrowhawk",
+   "2480666": "Circaetus gallicus_Short-toed Snake Eagle",
+   "2480685": "Hieraaetus pennatus_Booted Eagle",
+   "2480696": "Neophron percnopterus_Egyptian Vulture",
+   "2480726": "Pandion haliaetus_Osprey",
+   "2480740": "Cursorius cursor_Cream-colored Courser",
+   "2480757": "Glareola pratincola_Collared Pratincole",
+   "2480801": "Platalea leucorodia_Eurasian Spoonbill",
+   "2480830": "Ardea ibis_Western Cattle Egret",
+   "2480863": "Nycticorax nycticorax_Black-crowned Night Heron",
+   "2480876": "Egretta garzetta_Little Egret",
+   "2480906": "Ardeola ralloides_Squacco Heron",
+   "2480910": "Botaurus stellaris_Eurasian Bittern",
+   "2480934": "Ardea purpurea_Purple Heron",
+   "2480964": "Morus bassanus_Northern Gannet",
+   "2481035": "Falco subbuteo_Eurasian Hobby",
+   "2481047": "Falco peregrinus_Peregrine Falcon",
+   "2481062": "Falco vespertinus_Red-footed Falcon",
+   "2481119": "Chlidonias niger_Black Tern",
+   "2481121": "Chlidonias hybrida_Whiskered Tern",
+   "2481172": "Larus marinus_Great Black-backed Gull",
+   "2481174": "Larus fuscus_Lesser Black-backed Gull",
+   "2481181": "Larus cachinnans_Caspian Gull",
+   "2481236": "Hydroprogne caspia_Caspian Tern",
+   "2481240": "Thalasseus sandvicensis_Sandwich Tern",
+   "2481263": "Gelochelidon nilotica_Gull-billed Tern",
+   "2481621": "Stercorarius parasiticus_Parasitic Jaeger",
+   "2481681": "Limosa lapponica_Bar-tailed Godwit",
+   "2481685": "Limosa limosa_Black-tailed Godwit",
+   "2481713": "Tringa glareola_Wood Sandpiper",
+   "2481714": "Tringa totanus_Common Redshank",
+   "2481719": "Tringa stagnatilis_Marsh Sandpiper",
+   "2481725": "Tringa erythropus_Spotted Redshank",
+   "2481726": "Tringa nebularia_Common Greenshank",
+   "2481728": "Tringa ochropus_Green Sandpiper",
+   "2481740": "Calidris temminckii_Temminck's Stint",
+   "2481741": "Calidris ferruginea_Curlew Sandpiper",
+   "2481748": "Calidris alba_Sanderling",
+   "2481749": "Calidris minuta_Little Stint",
+   "2481759": "Calidris alpina_Dunlin",
+   "2481765": "Calidris canutus_Red Knot",
+   "2481776": "Arenaria interpres_Ruddy Turnstone",
+   "2481784": "Numenius phaeopus_Eurasian Whimbrel",
+   "2481792": "Numenius arquata_Eurasian Curlew",
+   "2481800": "Actitis hypoleucos_Common Sandpiper",
+   "2481819": "Gallinago gallinago_Common Snipe",
+   "2481861": "Gulosus aristotelis_European Shag",
+   "2481890": "Phalacrocorax carbo_Great Cormorant",
+   "2481909": "Ciconia nigra_Black Stork",
+   "2481912": "Ciconia ciconia_White Stork",
+   "2482048": "Tachybaptus ruficollis_Little Grebe",
+   "2482054": "Podiceps cristatus_Great Crested Grebe",
+   "2482065": "Podiceps nigricollis_Black-necked Grebe",
+   "2482100": "Burhinus oedicnemus_Eurasian Stone-curlew",
+   "2482479": "Corvus ruficollis_Brown-necked Raven",
+   "2482492": "Corvus corax_Northern Raven",
+   "2486147": "Pycnonotus barbatus_Common Bulbul",
+   "2487871": "Periparus ater_Coal Tit",
+   "2488949": "Oriolus oriolus_Eurasian Golden Oriole",
+   "2489104": "Sturnus unicolor_Spotless Starling",
+   "2489160": "Riparia riparia_Sand Martin",
+   "2489214": "Delichon urbicum_Western House Martin",
+   "2490246": "Anthus trivialis_Tree Pipit",
+   "2490255": "Anthus spinoletta_Water Pipit",
+   "2490266": "Anthus pratensis_Meadow Pipit",
+   "2490274": "Anthus campestris_Tawny Pipit",
+   "2490283": "Anthus cervinus_Red-throated Pipit",
+   "2490310": "Motacilla cinerea_Grey Wagtail",
+   "2490604": "Lullula arborea_Woodlark",
+   "2490613": "Melanocorypha calandra_Calandra Lark",
+   "2490641": "Ammomanes deserti_Desert Lark",
+   "2490651": "Ramphocoris clotbey_Thick-billed Lark",
+   "2490659": "Alaemon alaudipes_Greater Hoopoe-Lark",
+   "2490669": "Galerida cristata_Crested Lark",
+   "2490681": "Calandrella brachydactyla_Greater Short-toed Lark",
+   "2490682": "Alaudala rufescens_Mediterranean Short-toed Lark",
+   "2490719": "Turdus merula_Common Blackbird",
+   "2490774": "Turdus viscivorus_Mistle Thrush",
+   "2490781": "Turdus iliacus_Redwing",
+   "2490955": "Monticola solitarius_Blue Rock Thrush",
+   "2490956": "Monticola saxatilis_Common Rock Thrush",
+   "2491469": "Emberiza cineracea_Cinereous Bunting",
+   "2491482": "Emberiza hortulana_Ortolan Bunting",
+   "2491498": "Emberiza cia_Rock Bunting",
+   "2491557": "Schoeniclus schoeniclus_Common Reed Bunting",
+   "2492350": "Petronia petronia_Rock Sparrow",
+   "2492462": "Erithacus rubecula_European Robin",
+   "2492521": "Saxicola rubetra_Whinchat",
+   "2492576": "Muscicapa striata_Spotted Flycatcher",
+   "2492601": "Ficedula albicollis_Collared Flycatcher",
+   "2492606": "Ficedula hypoleuca_European Pied Flycatcher",
+   "2492732": "Scotocerca inquieta_Streaked Scrub Warbler",
+   "2492822": "Cisticola juncidis_Zitting Cisticola",
+   "2492867": "Lanius senator_Woodchat Shrike",
+   "2492942": "Sylvia borin_Garden Warbler",
+   "2492943": "Curruca communis_Common Whitethroat",
+   "2492944": "Curruca hortensis_Western Orphean Warbler",
+   "2492951": "Curruca deserticola_Tristram's Warbler",
+   "2492956": "Sylvia atricapilla_Eurasian Blackcap",
+   "2492959": "Curruca conspicillata_Spectacled Warbler",
+   "2492960": "Curruca curruca_Lesser Whitethroat",
+   "2492963": "Curruca nana_Asian Desert Warbler",
+   "2492965": "Curruca sarda_Marmora's Warbler",
+   "2493052": "Phylloscopus trochilus_Willow Warbler",
+   "2493070": "Phylloscopus bonelli_Western Bonelli's Warbler",
+   "2493091": "Phylloscopus collybita_Common Chiffchaff",
+   "2493114": "Acrocephalus paludicola_Aquatic Warbler",
+   "2493118": "Acrocephalus scirpaceus_Common Reed Warbler",
+   "2493124": "Acrocephalus melanopogon_Moustached Warbler",
+   "2493128": "Acrocephalus arundinaceus_Great Reed Warbler",
+   "2493129": "Acrocephalus schoenobaenus_Sedge Warbler",
+   "2493214": "Hippolais polyglotta_Melodious Warbler",
+   "2494200": "Serinus serinus_European Serin",
+   "2494394": "Bucanetes githagineus_Trumpeter Finch",
+   "2494422": "Fringilla coelebs_Eurasian Chaffinch",
+   "2494441": "Fringilla montifringilla_Brambling",
+   "2494686": "Carduelis carduelis_European Goldfinch",
+   "2495150": "Struthio camelus_Common Ostrich",
+   "2495414": "Columba livia_Rock Dove",
+   "2495455": "Columba palumbus_Common Wood Pigeon",
+   "2495696": "Streptopelia decaocto_Eurasian Collared Dove",
+   "2495708": "Streptopelia turtur_European Turtle Dove",
+   "2496885": "Caprimulgus aegyptius_Egyptian Nightjar",
+   "2497266": "Athene noctua_Little Owl",
+   "2497306": "Asio otus_Long-eared Owl",
+   "2497701": "Otus scops_Eurasian Scops Owl",
+   "2497921": "Tyto alba_Western Barn Owl",
+   "2498009": "Tadorna tadorna_Common Shelduck",
+   "2498015": "Tadorna ferruginea_Ruddy Shelduck",
+   "2498017": "Anser albifrons_Greater White-fronted Goose",
+   "2498036": "Anser anser_Greylag Goose",
+   "2498112": "Anas acuta_Northern Pintail",
+   "2498247": "Melanitta nigra_Common Scoter",
+   "2498255": "Aythya ferina_Common Pochard",
+   "2498285": "Mergellus albellus_Smew",
+   "2498326": "Bucephala clangula_Common Goldeneye",
+   "2498390": "Marmaronetta angustirostris_Marbled Duck",
+   "2498415": "Upupa epops_Common Hoopoe",
+   "4352332": "Phoenicopterus roseus_Greater Flamingo",
+   "4408759": "Saxicola rubicola_European Stonechat",
+   "4408796": "Ptyonoprogne rupestris_Eurasian Crag Martin",
+   "5228199": "Gallinula chloropus_Common Moorhen",
+   "5228662": "Apus affinis_Little Swift",
+   "5228676": "Apus apus_Common Swift",
+   "5228695": "Apus pallidus_Pallid Swift",
+   "5229126": "Himantopus himantopus_Black-winged Stilt",
+   "5229167": "Milvus migrans_Black Kite",
+   "5230984": "Eremophila bilopha_Temminck's Lark",
+   "5231190": "Passer domesticus_House Sparrow",
+   "5231205": "Passer simplex_Desert Sparrow",
+   "5231209": "Passer hispaniolensis_Spanish Sparrow",
+   "5231221": "Phoenicurus moussieri_Moussier's Redstart",
+   "5231235": "Oenanthe hispanica_Western Black-eared Wheatear",
+   "5231236": "Oenanthe leucura_Black Wheatear",
+   "5231240": "Oenanthe oenanthe_Northern Wheatear",
+   "5231244": "Oenanthe deserti_Desert Wheatear",
+   "5231245": "Oenanthe isabellina_Isabelline Wheatear",
+   "5231246": "Oenanthe lugens_Mourning Wheatear",
+   "5231247": "Oenanthe moesta_Red-rumped Wheatear",
+   "5231253": "Oenanthe leucopyga_White-crowned Wheatear",
+   "5231438": "Nannus troglodytes_Eurasian Wren",
+   "5231918": "Cuculus canorus_Common Cuckoo",
+   "5739290": "Phalaropus lobatus_Red-necked Phalarope",
+   "5739315": "Phoenicurus ochruros_Black Redstart",
+   "5739317": "Phoenicurus phoenicurus_Common Redstart",
+   "5739355": "Iduna opaca_Western Olivaceous Warbler",
+   "5739361": "Iduna pallida_Eastern Olivaceous Warbler",
+   "5788860": "Cercotrichas galactotes_Rufous-tailed Scrub Robin",
+   "5789279": "Sternula albifrons_Little Tern",
+   "5844449": "Aquila fasciata_Bonelli's Eagle",
+   "5845386": "Pastor roseus_Rosy Starling",
+   "5845582": "Chloris chloris_European Greenfinch",
+   "5959092": "Bubo bubo_Eurasian Eagle-Owl",
+   "5959134": "Bubo ascalaphus_Pharaoh Eagle-Owl",
+   "6065810": "Chroicocephalus genei_Slender-billed Gull",
+   "6065824": "Chroicocephalus ridibundus_Black-headed Gull",
+   "6065833": "Thalasseus bengalensis_Lesser Crested Tern",
+   "6092830": "Spinus spinus_Eurasian Siskin",
+   "6093527": "Regulus ignicapilla_Common Firecrest",
+   "6093943": "Curruca deserti_African Desert Warbler",
+   "6101223": "Spilopelia senegalensis_Laughing Dove",
+   "7340566": "Argya fulva_Fulvous Babbler",
+   "7340809": "Ammomanes cinctura_Bar-tailed Lark",
+   "7341500": "Lanius meridionalis_Iberian Grey Shrike",
+   "7341849": "Cyanistes teneriffae_African Blue Tit",
+   "7406504": "Ichthyaetus audouinii_Audouin's Gull",
+   "7626513": "Emberiza cirlus_Cirl Bunting",
+   "7634625": "Emberiza calandra_Corn Bunting",
+   "7660710": "Luscinia megarhynchos_Common Nightingale",
+   "7788295": "Haematopus ostralegus_Eurasian Oystercatcher",
+   "7806848": "Certhia brachydactyla_Short-toed Treecreeper",
+   "7865305": "Turdus torquatus_Ring Ouzel",
+   "7901064": "Turdus philomelos_Song Thrush",
+   "8000602": "Mareca penelope_Eurasian Wigeon",
+   "8012314": "Jynx torquilla_Eurasian Wryneck",
+   "8014966": "Falco biarmicus_Lanner Falcon",
+   "8077224": "Alauda arvensis_Eurasian Skylark",
+   "8104397": "Linaria cannabina_Common Linnet",
+   "8109681": "Caprimulgus europaeus_European Nightjar",
+   "8151548": "Ichthyaetus melanocephalus_Mediterranean Gull",
+   "8214667": "Anas crecca_Green-winged Teal",
+   "8250742": "Calidris pugnax_Ruff",
+   "8332393": "Spatula clypeata_Northern Shoveler",
+   "9274012": "Spatula querquedula_Garganey",
+   "9317615": "Curruca cantillans_Eastern Subalpine Warbler",
+   "9330514": "Galerida theklae_Thekla's Lark",
+   "9362027": "Mareca strepera_Gadwall",
+   "9367409": "Sterna hirundo_Common Tern",
+   "9411857": "Caprimulgus ruficollis_Red-necked Nightjar",
+   "9413670": "Larus michahellis_Yellow-legged Gull",
+   "9444556": "Lanius excubitor_Great Grey Shrike",
+   "9451184": "Pavo cristatus_Indian Peafowl",
+   "9478399": "Curruca subalpina_Moltoni's Warbler",
+   "9515886": "Hirundo rustica_Barn Swallow",
+   "9537647": "Mergus merganser_Common Merganser",
+   "9566659": "Charadrius hiaticula_Common Ringed Plover",
+   "9584698": "Falco naumanni_Lesser Kestrel",
+   "9606290": "Meleagris gallopavo_Wild Turkey",
+   "9616058": "Falco tinnunculus_Common Kestrel",
+   "9629160": "Loxia curvirostra_Red Crossbill",
+   "9687165": "Motacilla alba_White Wagtail",
+   "9691034": "Phoenicopterus ruber_American Flamingo",
+   "9701857": "Motacilla flava_Western Yellow Wagtail",
+   "9705453": "Parus major_Great Tit",
+   "9751099": "Cairina moschata_Muscovy Duck",
+   "9752617": "Ardea alba_Great Egret",
+   "9761484": "Anas platyrhynchos_Mallard",
+   "9797180": "Ardea cinerea_Grey Heron",
+   "9809229": "Sturnus vulgaris_Common Starling",
+   "9813242": "Falco columbarius_Merlin",
+   "9990095": "Curruca melanocephala_Sardinian Warbler"
+  },
+  "perch": {
+   "10676018": "Pica mauritanica",
+   "10700636": "Curruca iberiae",
+   "12217905": "Fringilla spodiogenys",
+   "2473341": "Numida meleagris",
+   "2474045": "Alectoris barbara",
+   "2474156": "Coturnix coturnix",
+   "2474377": "Fulica atra",
+   "2474416": "Porphyrio porphyrio",
+   "2474950": "Grus grus",
+   "2475365": "Coracias garrulus",
+   "2475419": "Merops persicus",
+   "2475443": "Merops apiaster",
+   "2475532": "Alcedo atthis",
+   "2477411": "Tachymarptis melba",
+   "2477968": "Dendrocopos major",
+   "2478547": "Picus vaillantii",
+   "2480193": "Pterocles orientalis",
+   "2480194": "Pterocles senegallus",
+   "2480204": "Pterocles alchata",
+   "2480205": "Pterocles coronatus",
+   "2480242": "Vanellus vanellus",
+   "2480259": "Recurvirostra avosetta",
+   "2480281": "Eudromias morinellus",
+   "2480311": "Anarhynchus alexandrinus",
+   "2480327": "Pluvialis squatarola",
+   "2480372": "Elanus caeruleus",
+   "2480482": "Circus aeruginosus",
+   "2480487": "Circus cyaneus",
+   "2480491": "Circus macrourus",
+   "2480495": "Circus pygargus",
+   "2480506": "Aquila chrysaetos",
+   "2480537": "Buteo buteo",
+   "2480564": "Buteo rufinus",
+   "2480637": "Accipiter nisus",
+   "2480666": "Circaetus gallicus",
+   "2480685": "Hieraaetus pennatus",
+   "2480696": "Neophron percnopterus",
+   "2480726": "Pandion haliaetus",
+   "2480740": "Cursorius cursor",
+   "2480757": "Glareola pratincola",
+   "2480801": "Platalea leucorodia",
+   "2480830": "Ardea ibis",
+   "2480863": "Nycticorax nycticorax",
+   "2480876": "Egretta garzetta",
+   "2480906": "Ardeola ralloides",
+   "2480910": "Botaurus stellaris",
+   "2480934": "Ardea purpurea",
+   "2480964": "Morus bassanus",
+   "2481035": "Falco subbuteo",
+   "2481047": "Falco peregrinus",
+   "2481062": "Falco vespertinus",
+   "2481119": "Chlidonias niger",
+   "2481121": "Chlidonias hybrida",
+   "2481172": "Larus marinus",
+   "2481174": "Larus fuscus",
+   "2481181": "Larus cachinnans",
+   "2481236": "Hydroprogne caspia",
+   "2481240": "Thalasseus sandvicensis",
+   "2481263": "Gelochelidon nilotica",
+   "2481621": "Stercorarius parasiticus",
+   "2481681": "Limosa lapponica",
+   "2481685": "Limosa limosa",
+   "2481713": "Tringa glareola",
+   "2481714": "Tringa totanus",
+   "2481719": "Tringa stagnatilis",
+   "2481725": "Tringa erythropus",
+   "2481726": "Tringa nebularia",
+   "2481728": "Tringa ochropus",
+   "2481740": "Calidris temminckii",
+   "2481741": "Calidris ferruginea",
+   "2481748": "Calidris alba",
+   "2481749": "Calidris minuta",
+   "2481759": "Calidris alpina",
+   "2481765": "Calidris canutus",
+   "2481776": "Arenaria interpres",
+   "2481784": "Numenius phaeopus",
+   "2481792": "Numenius arquata",
+   "2481800": "Actitis hypoleucos",
+   "2481819": "Gallinago gallinago",
+   "2481861": "Gulosus aristotelis",
+   "2481890": "Phalacrocorax carbo",
+   "2481909": "Ciconia nigra",
+   "2481912": "Ciconia ciconia",
+   "2482048": "Tachybaptus ruficollis",
+   "2482054": "Podiceps cristatus",
+   "2482065": "Podiceps nigricollis",
+   "2482100": "Burhinus oedicnemus",
+   "2482479": "Corvus ruficollis",
+   "2482492": "Corvus corax",
+   "2486147": "Pycnonotus barbatus",
+   "2487871": "Periparus ater",
+   "2488949": "Oriolus oriolus",
+   "2489104": "Sturnus unicolor",
+   "2489160": "Riparia riparia",
+   "2489214": "Delichon urbicum",
+   "2490246": "Anthus trivialis",
+   "2490255": "Anthus spinoletta",
+   "2490266": "Anthus pratensis",
+   "2490274": "Anthus campestris",
+   "2490283": "Anthus cervinus",
+   "2490310": "Motacilla cinerea",
+   "2490604": "Lullula arborea",
+   "2490613": "Melanocorypha calandra",
+   "2490641": "Ammomanes deserti",
+   "2490651": "Ramphocoris clotbey",
+   "2490659": "Alaemon alaudipes",
+   "2490669": "Galerida cristata",
+   "2490681": "Calandrella brachydactyla",
+   "2490682": "Alaudala rufescens",
+   "2490719": "Turdus merula",
+   "2490774": "Turdus viscivorus",
+   "2490781": "Turdus iliacus",
+   "2490955": "Monticola solitarius",
+   "2490956": "Monticola saxatilis",
+   "2491469": "Emberiza cineracea",
+   "2491482": "Emberiza hortulana",
+   "2491498": "Emberiza cia",
+   "2491557": "Emberiza schoeniclus",
+   "2491585": "Emberiza striolata",
+   "2492350": "Petronia petronia",
+   "2492462": "Erithacus rubecula",
+   "2492521": "Saxicola rubetra",
+   "2492576": "Muscicapa striata",
+   "2492601": "Ficedula albicollis",
+   "2492606": "Ficedula hypoleuca",
+   "2492732": "Scotocerca inquieta",
+   "2492822": "Cisticola juncidis",
+   "2492867": "Lanius senator",
+   "2492942": "Sylvia borin",
+   "2492943": "Curruca communis",
+   "2492944": "Curruca hortensis",
+   "2492951": "Curruca deserticola",
+   "2492956": "Sylvia atricapilla",
+   "2492959": "Curruca conspicillata",
+   "2492960": "Curruca curruca",
+   "2492963": "Curruca nana",
+   "2492965": "Curruca sarda",
+   "2493052": "Phylloscopus trochilus",
+   "2493070": "Phylloscopus bonelli",
+   "2493091": "Phylloscopus collybita",
+   "2493114": "Acrocephalus paludicola",
+   "2493118": "Acrocephalus scirpaceus",
+   "2493124": "Acrocephalus melanopogon",
+   "2493128": "Acrocephalus arundinaceus",
+   "2493129": "Acrocephalus schoenobaenus",
+   "2493214": "Hippolais polyglotta",
+   "2494200": "Serinus serinus",
+   "2494394": "Bucanetes githagineus",
+   "2494422": "Fringilla coelebs",
+   "2494441": "Fringilla montifringilla",
+   "2494686": "Carduelis carduelis",
+   "2495149": "Struthio molybdophanes",
+   "2495150": "Struthio camelus",
+   "2495414": "Columba livia",
+   "2495455": "Columba palumbus",
+   "2495696": "Streptopelia decaocto",
+   "2495708": "Streptopelia turtur",
+   "2496885": "Caprimulgus aegyptius",
+   "2497266": "Athene noctua",
+   "2497306": "Asio otus",
+   "2497701": "Otus scops",
+   "2497921": "Tyto alba",
+   "2498009": "Tadorna tadorna",
+   "2498015": "Tadorna ferruginea",
+   "2498017": "Anser albifrons",
+   "2498036": "Anser anser",
+   "2498112": "Anas acuta",
+   "2498247": "Melanitta nigra",
+   "2498255": "Aythya ferina",
+   "2498285": "Mergellus albellus",
+   "2498302": "Oxyura leucocephala",
+   "2498326": "Bucephala clangula",
+   "2498390": "Marmaronetta angustirostris",
+   "2498415": "Upupa epops",
+   "4352332": "Phoenicopterus roseus",
+   "4408759": "Saxicola rubicola",
+   "4408796": "Ptyonoprogne rupestris",
+   "5228199": "Gallinula chloropus",
+   "5228662": "Apus affinis",
+   "5228676": "Apus apus",
+   "5228695": "Apus pallidus",
+   "5229126": "Himantopus himantopus",
+   "5229167": "Milvus migrans",
+   "5230984": "Eremophila bilopha",
+   "5231190": "Passer domesticus",
+   "5231205": "Passer simplex",
+   "5231209": "Passer hispaniolensis",
+   "5231221": "Phoenicurus moussieri",
+   "5231235": "Oenanthe hispanica",
+   "5231236": "Oenanthe leucura",
+   "5231240": "Oenanthe oenanthe",
+   "5231244": "Oenanthe deserti",
+   "5231245": "Oenanthe isabellina",
+   "5231246": "Oenanthe lugens",
+   "5231247": "Oenanthe moesta",
+   "5231253": "Oenanthe leucopyga",
+   "5231438": "Troglodytes troglodytes",
+   "5231918": "Cuculus canorus",
+   "5739290": "Phalaropus lobatus",
+   "5739315": "Phoenicurus ochruros",
+   "5739317": "Phoenicurus phoenicurus",
+   "5739355": "Iduna opaca",
+   "5739361": "Iduna pallida",
+   "5788860": "Cercotrichas galactotes",
+   "5789279": "Sternula albifrons",
+   "5844449": "Aquila fasciata",
+   "5845386": "Pastor roseus",
+   "5845582": "Chloris chloris",
+   "5959092": "Bubo bubo",
+   "5959134": "Bubo ascalaphus",
+   "6065810": "Chroicocephalus genei",
+   "6065824": "Chroicocephalus ridibundus",
+   "6065833": "Thalasseus bengalensis",
+   "6092830": "Spinus spinus",
+   "6093527": "Regulus ignicapilla",
+   "6093943": "Curruca deserti",
+   "6100800": "Emberiza sahari",
+   "6101223": "Spilopelia senegalensis",
+   "7340566": "Argya fulva",
+   "7340809": "Ammomanes cinctura",
+   "7341500": "Lanius meridionalis",
+   "7341849": "Cyanistes teneriffae",
+   "7406504": "Ichthyaetus audouinii",
+   "7626513": "Emberiza cirlus",
+   "7634625": "Emberiza calandra",
+   "7660710": "Luscinia megarhynchos",
+   "7788295": "Haematopus ostralegus",
+   "7806848": "Certhia brachydactyla",
+   "7865305": "Turdus torquatus",
+   "7901064": "Turdus philomelos",
+   "8000602": "Mareca penelope",
+   "8012314": "Jynx torquilla",
+   "8014966": "Falco biarmicus",
+   "8077224": "Alauda arvensis",
+   "8104397": "Linaria cannabina",
+   "8109681": "Caprimulgus europaeus",
+   "8151548": "Ichthyaetus melanocephalus",
+   "8214667": "Anas crecca",
+   "8250742": "Calidris pugnax",
+   "8332393": "Spatula clypeata",
+   "9274012": "Spatula querquedula",
+   "9317615": "Curruca cantillans",
+   "9330514": "Galerida theklae",
+   "9362027": "Mareca strepera",
+   "9367409": "Sterna hirundo",
+   "9411857": "Caprimulgus ruficollis",
+   "9413670": "Larus michahellis",
+   "9444556": "Lanius excubitor",
+   "9451184": "Pavo cristatus",
+   "9478399": "Curruca subalpina",
+   "9515886": "Hirundo rustica",
+   "9537647": "Mergus merganser",
+   "9566659": "Charadrius hiaticula",
+   "9584698": "Falco naumanni",
+   "9606290": "Meleagris gallopavo",
+   "9616058": "Falco tinnunculus",
+   "9629160": "Loxia curvirostra",
+   "9687165": "Motacilla alba",
+   "9691034": "Phoenicopterus ruber",
+   "9701857": "Motacilla flava",
+   "9705453": "Parus major",
+   "9751099": "Cairina moschata",
+   "9752617": "Ardea alba",
+   "9761484": "Anas platyrhynchos",
+   "9797180": "Ardea cinerea",
+   "9809229": "Sturnus vulgaris",
+   "9813242": "Falco columbarius",
+   "9990095": "Curruca melanocephala"
+  }
+ },
+ "unmatched": {
+  "bn24": [
+   "? cantillans",
+   "? clotbey",
+   "? deserti",
+   "? fulva",
+   "? halophila",
+   "Alauda bilopha",
+   "Anas angustirostris",
+   "Anas leucocephala",
+   "Aquila fasciata",
+   "Bubo ascalaphus",
+   "Buteo ferox",
+   "Caprimulgus aegyptius",
+   "Carbo graculus",
+   "Chardarius cursor",
+   "Curruca deserticola",
+   "Curruca inornata",
+   "Curruca nana",
+   "Curruca sarda",
+   "Curruca subalpina",
+   "Falco biarmicus",
+   "Falco pelegrinoides",
+   "Fringilla spodiogenys",
+   "Montacilla melanocephala",
+   "Neophron percnopterus",
+   "Oenanthe lugens",
+   "Oenanthe moesta",
+   "Pica mauritanica",
+   "Pterocles coronatus",
+   "Struthio camelus",
+   "Struthio molybdophanes"
+  ],
+  "bn30": [
+   "? halophila",
+   "Anas leucocephala",
+   "Argialitis curonica",
+   "Curruca inornata",
+   "Emberiza sahari",
+   "Emberiza striolata",
+   "Falco pelegrinoides",
+   "Montacilla melanocephala",
+   "Struthio molybdophanes"
+  ],
+  "perch": [
+   "? halophila",
+   "Argialitis curonica",
+   "Curruca inornata",
+   "Falco pelegrinoides",
+   "Montacilla melanocephala"
+  ]
+ },
+ "syn": {
+  "10676018": [
+   "Pica mauritanica"
+  ],
+  "10700636": [
+   "Curruca iberiae",
+   "Sylvia cantillans iberiae"
+  ],
+  "12217905": [
+   "Fringilla spodiogenys"
+  ],
+  "2473341": [
+   "Numida meleagris",
+   "Numida ptilorhyncha"
+  ],
+  "2474045": [
+   "Alectoris barbara"
+  ],
+  "2474156": [
+   "Coturnix communis",
+   "Coturnix corturnix",
+   "Coturnix coturnix",
+   "Coturnix vulgaris",
+   "Tetrao spec"
+  ],
+  "2474377": [
+   "Fulica atra",
+   "Fulica prior",
+   "Fulicula atra"
+  ],
+  "2474416": [
+   "Fulica porphyrio",
+   "Gallinula porphyrio",
+   "Porphyrio porphyrio"
+  ],
+  "2474950": [
+   "Ardea grus",
+   "Grus cinereus",
+   "Grus communis",
+   "Grus grus",
+   "Grus lilfordi",
+   "Megalornis grus"
+  ],
+  "2475365": [
+   "Coracias garrulus"
+  ],
+  "2475419": [
+   "Merops persicus"
+  ],
+  "2475443": [
+   "Merops apiaster"
+  ],
+  "2475532": [
+   "Alcedo atthis",
+   "Alcedo atthis corsicana",
+   "Gracula spec"
+  ],
+  "2477411": [
+   "Apus melba",
+   "Cypselus alpinus",
+   "Hirundo melba",
+   "Tachymarptis melba"
+  ],
+  "2477968": [
+   "Dendrocopos anglicus",
+   "Dendrocopos major",
+   "Dryobates major",
+   "Dryocopus major",
+   "Picoides major",
+   "Picus major"
+  ],
+  "2478547": [
+   "Picus vaillantii"
+  ],
+  "2480193": [
+   "Pterocles orientalis",
+   "Tetrao orientalis"
+  ],
+  "2480194": [
+   "Pterocles senegallus",
+   "Tetrao senegallus"
+  ],
+  "2480204": [
+   "Pterocles alchata",
+   "Tetrao alchata"
+  ],
+  "2480205": [
+   "Pterocles coronatus"
+  ],
+  "2480242": [
+   "Tringa vanellus",
+   "Vanellus cristatus",
+   "Vanellus vanellus",
+   "Vanellus vulgaris"
+  ],
+  "2480259": [
+   "Recurvirostra avocetta",
+   "Recurvirostra avosetta"
+  ],
+  "2480281": [
+   "Charadrius morinellus",
+   "Charadrius morinellus morinellus",
+   "Eudromias morinellus"
+  ],
+  "2480311": [
+   "Anarhynchus alexandrinus",
+   "Charadrius alexandrinus"
+  ],
+  "2480327": [
+   "Charadarius squatarola",
+   "Pluvialis squatarola",
+   "Squatarola cinerea",
+   "Squatarola helvetica",
+   "Squatarola squatarola",
+   "Tringa spec",
+   "Vanellus melanogaster"
+  ],
+  "2480372": [
+   "Elanus caeruleus",
+   "Falco caeruleus"
+  ],
+  "2480482": [
+   "Circus aeruginosus",
+   "Circus rufus",
+   "Falco aeruginosus"
+  ],
+  "2480487": [
+   "Circus cyaneus",
+   "Falco cyaneus"
+  ],
+  "2480491": [
+   "Accipiter macrourus",
+   "Circus macrourus"
+  ],
+  "2480495": [
+   "Circus ater",
+   "Circus cineraceus",
+   "Circus montagui",
+   "Circus pygargus",
+   "Falco pygargus"
+  ],
+  "2480506": [
+   "Aquila chrysaetos",
+   "Aquila chrysaetus",
+   "Aquila fulva",
+   "Falco chrysaetos",
+   "Falco fulvus"
+  ],
+  "2480537": [
+   "Buteo buteo",
+   "Buteo vulgaris",
+   "Falco buteo",
+   "Falco vulgaris"
+  ],
+  "2480564": [
+   "Buteo ferox",
+   "Buteo rufinus",
+   "Falco rufinus"
+  ],
+  "2480637": [
+   "Accipiter nisus",
+   "Accipiter wolterstorffi",
+   "Falco nisus"
+  ],
+  "2480666": [
+   "Accipiter ferox",
+   "Circaetus ferox",
+   "Circaetus gallicus",
+   "Falco gallicus"
+  ],
+  "2480685": [
+   "Aquila pennata",
+   "Falco pennatus",
+   "Hieraaetus dubius",
+   "Hieraaetus pennatus"
+  ],
+  "2480696": [
+   "Neophron percnopterus",
+   "Neophron perenopterus",
+   "Vultur percnopterus",
+   "Vultur perenopterus",
+   "Vultur spec"
+  ],
+  "2480726": [
+   "Falco haliaetus",
+   "Falco spec",
+   "Pandion haliaetus"
+  ],
+  "2480740": [
+   "Chardarius cursor",
+   "Cursorius cursor",
+   "Cursorius europaeus",
+   "Cursorius gallicus"
+  ],
+  "2480757": [
+   "Glareola pratincola",
+   "Hirundo spec"
+  ],
+  "2480801": [
+   "Platalea leucordia",
+   "Platalea leucorodia"
+  ],
+  "2480830": [
+   "Ardea bubulcus",
+   "Ardea ibis",
+   "Ardea ibis ibis",
+   "Ardeola ibis",
+   "Ardeola ibis ibis",
+   "Bubulcus ibis",
+   "Bubulcus ibis ibis",
+   "Bulbucus ibis",
+   "Egretta ibis"
+  ],
+  "2480863": [
+   "Ardea nycticorax",
+   "Ardea spec",
+   "Nycticorax gardeni",
+   "Nycticorax nycticorax"
+  ],
+  "2480876": [
+   "Ardea garzetta",
+   "Egretta garzetta"
+  ],
+  "2480906": [
+   "Ardea comata",
+   "Ardea ralloides",
+   "Ardeola ralloides"
+  ],
+  "2480910": [
+   "Ardea stellaris",
+   "Botaurus stellaris"
+  ],
+  "2480934": [
+   "Ardea purpurea",
+   "Phoyx purpurea"
+  ],
+  "2480964": [
+   "Morus bassanus",
+   "Pelecanus bassanus",
+   "Pelecanus spec",
+   "Sula alba",
+   "Sula bassana",
+   "Sula bassana bassana"
+  ],
+  "2481035": [
+   "Falco subbuteo"
+  ],
+  "2481047": [
+   "Falco peregrinus"
+  ],
+  "2481062": [
+   "Falco rufipes",
+   "Falco vespertinus"
+  ],
+  "2481119": [
+   "Childonias niger",
+   "Chilidonias niger",
+   "Chlidonias fissipes",
+   "Chlidonias niger",
+   "Sterna niger"
+  ],
+  "2481121": [
+   "Chlidonias hybrida",
+   "Chlidonias hybridus hybridus",
+   "Hydrochelidon hybrida",
+   "Hydrochelidon leucopareia"
+  ],
+  "2481172": [
+   "Larus marinus",
+   "Larus naevius"
+  ],
+  "2481174": [
+   "Larus fuscus"
+  ],
+  "2481181": [
+   "Larus arg cachinnans",
+   "Larus argentatus cachinnans",
+   "Larus cachinnans",
+   "Larus cachinnans cachinnans"
+  ],
+  "2481236": [
+   "Hydrochelidon tschegrava",
+   "Hydroprogne caspia",
+   "Hydroprogne caspia checklist",
+   "Hydroprogne tschegrava",
+   "Sterna caspia",
+   "Sterna tschegrava"
+  ],
+  "2481240": [
+   "Sterna boysii",
+   "Sterna cantiaca",
+   "Sterna sandvicensis",
+   "Sterna sandvicensis sandvicensis",
+   "Thalasseus sandvicensis",
+   "Thalasseus sandvicensis checklist",
+   "Thalasseus sandvicensis sandvicensis"
+  ],
+  "2481263": [
+   "Gelochelidon nilotica",
+   "Sterna anglica"
+  ],
+  "2481621": [
+   "Larus parasiticus",
+   "Lestris richardsonii",
+   "Stercorarius crepidatus",
+   "Stercorarius parasiticus"
+  ],
+  "2481681": [
+   "Limosa lapponica",
+   "Limosa lapponica anadyrensis",
+   "Limosa rufa"
+  ],
+  "2481685": [
+   "Limosa belgica",
+   "Limosa limosa",
+   "Scolopax spec"
+  ],
+  "2481713": [
+   "Rhyacophilus glareola",
+   "Totanus glareolus",
+   "Tringa glareola"
+  ],
+  "2481714": [
+   "Totanus calidris",
+   "Tringa calidris",
+   "Tringa totanus"
+  ],
+  "2481719": [
+   "Glottis stagnatilis",
+   "Totanus stagnatilis",
+   "Tringa stagnatilis"
+  ],
+  "2481725": [
+   "Erythroscelus erythropus",
+   "Scolopax erythropus",
+   "Scolopax fusca",
+   "Totanus fuscus",
+   "Tringa erythropus",
+   "Tringa fuscus"
+  ],
+  "2481726": [
+   "Glottis nebularia",
+   "Scolopax glottis",
+   "Scolopax nebularia",
+   "Totanus glottis",
+   "Tringa canescens",
+   "Tringa glottis",
+   "Tringa nebularia"
+  ],
+  "2481728": [
+   "Helodromus ochropus",
+   "Rhyacophilus ochropus",
+   "Totanus ochropus",
+   "Tringa ochropus",
+   "Tringa spec"
+  ],
+  "2481740": [
+   "Calidris temminckii",
+   "Erolia temminckii",
+   "Tringa spec",
+   "Tringa temminckii"
+  ],
+  "2481741": [
+   "Calidris ferruginea",
+   "Calidris testacea",
+   "Erolia ferruginea",
+   "Scolopax testacea",
+   "Tringa ferrugineus",
+   "Tringa spec",
+   "Tringa subarquata"
+  ],
+  "2481748": [
+   "Calidris alba",
+   "Calidris arenaria",
+   "Crocethia alba",
+   "Tringa alba"
+  ],
+  "2481749": [
+   "Calidris minuta",
+   "Erolia minuta",
+   "Erolia ruficollis minuta",
+   "Tringa minuta"
+  ],
+  "2481759": [
+   "Calidris alpina",
+   "Calidris variabilis",
+   "Erolia alpina",
+   "Pelidna alpina",
+   "Tringa variabilis"
+  ],
+  "2481765": [
+   "Calidris canutus"
+  ],
+  "2481776": [
+   "Arenaria interpres",
+   "Strepsilas interpres"
+  ],
+  "2481784": [
+   "Numenius phaeopus"
+  ],
+  "2481792": [
+   "Numenius arquata",
+   "Scolopax arcuata",
+   "Scolopax spec",
+   "Tringa arquata"
+  ],
+  "2481800": [
+   "Actites hypoleucos",
+   "Actitis hypoleucos",
+   "Totanus hypoleucos",
+   "Tringa hypoleucos",
+   "Tringa hypoleucos hypoleucos"
+  ],
+  "2481819": [
+   "Capella gallinago",
+   "Gallinago coelestris",
+   "Gallinago gallinago",
+   "Gallinago gallinago faeroeensi",
+   "Gallino gallino"
+  ],
+  "2481861": [
+   "Carbo graculus",
+   "Gulosus aristotelis",
+   "Gulosus aristotelis aristotelis",
+   "Leucocarbo aristotelis",
+   "Pelecanus aristotelis",
+   "Pelecanus graculus",
+   "Pelecanus subtus fuscus",
+   "Phalacrocorax aristotelis",
+   "Phalacrocorax graculus"
+  ],
+  "2481890": [
+   "Australocorax gregorii",
+   "Carbo cormoranus",
+   "Pelecanus carbo",
+   "Pelecanus spec",
+   "Phalacrocorax carbo",
+   "Phalacrocorax gregorii"
+  ],
+  "2481909": [
+   "Ardea nigra",
+   "Ciconia nigra"
+  ],
+  "2481912": [
+   "Ardea ciconia",
+   "Ciconia alba",
+   "Ciconia ciconia"
+  ],
+  "2482048": [
+   "Colymbus ruficollis",
+   "Podiceps minor",
+   "Podiceps ruficollis",
+   "Podicipes fluviatilis",
+   "Tachybaptus ruficollis"
+  ],
+  "2482054": [
+   "Podiceps cristatus",
+   "Podicipes cristatus"
+  ],
+  "2482065": [
+   "Colymbus nigricollis",
+   "Podiceps nigricollis",
+   "Podicipes nigricollis"
+  ],
+  "2482100": [
+   "Burhinus oedicnemus",
+   "Burhinus scolopax",
+   "Oedicnemus crepitans"
+  ],
+  "2482479": [
+   "Corvus ruficollis"
+  ],
+  "2482492": [
+   "Corvus corax"
+  ],
+  "2486147": [
+   "Pycnonotus barbatus",
+   "Turdus barbatus"
+  ],
+  "2487871": [
+   "Parus ater",
+   "Periparus ater",
+   "Periparus melanolophus"
+  ],
+  "2488949": [
+   "Coracias oriolus",
+   "Coracias spec",
+   "Oriolus galbula",
+   "Oriolus oriolus"
+  ],
+  "2489104": [
+   "Sturnus unicolor"
+  ],
+  "2489160": [
+   "Hirundo riparia",
+   "Riparia riparia"
+  ],
+  "2489214": [
+   "Delichon urbica urbica",
+   "Delichon urbicum",
+   "Hirundo urbica"
+  ],
+  "2490246": [
+   "Alauda trivialis",
+   "Anthus arboreus",
+   "Anthus trivialis"
+  ],
+  "2490255": [
+   "Alauda spec",
+   "Alauda spinoletta",
+   "Anthus petrosus spinoletta",
+   "Anthus spinoletta"
+  ],
+  "2490266": [
+   "Alauda pratensis",
+   "Anthus pratensis"
+  ],
+  "2490274": [
+   "Alauda campestris",
+   "Anthus campestris"
+  ],
+  "2490283": [
+   "Anthus cervinus",
+   "Anthus cervinus cervinus",
+   "Anthus cervinus rufogularis",
+   "Anthus rufogularis",
+   "Motacilla cervina"
+  ],
+  "2490310": [
+   "Motacilla boarula",
+   "Motacilla caspica",
+   "Motacilla caspica grisea",
+   "Motacilla cinerea",
+   "Motacilla melanope",
+   "Parus caspicus"
+  ],
+  "2490604": [
+   "Alauda arborea",
+   "Lullula arborea"
+  ],
+  "2490613": [
+   "Alauda calandra",
+   "Melanocorypha calandra"
+  ],
+  "2490641": [
+   "Alauda deserti",
+   "Ammomanes deserti"
+  ],
+  "2490651": [
+   "? clotbey",
+   "Ramphocoris clotbey",
+   "Rhamphocoris clotbey",
+   "Rhamphocorys clotbey clotbey"
+  ],
+  "2490659": [
+   "Alaemon alaudipes",
+   "Upupa alaudipes"
+  ],
+  "2490669": [
+   "Alauda cristata",
+   "Galerida cristata",
+   "Galerida cristata plumata"
+  ],
+  "2490681": [
+   "Alauda brachydactila",
+   "Calandrella brachydactyla"
+  ],
+  "2490682": [
+   "Alauda pispoletta",
+   "Alauda rufescens",
+   "Alaudala rufescens",
+   "Alaudala rufescens heinei",
+   "Alaudala rufescens nicolli",
+   "Alaudala rufescens niethammeri",
+   "Alaudala rufescens persica",
+   "Alaudala rufescens polatzeki",
+   "Alaudala rufescens pseudobaetica",
+   "Alaudala rufescens rufescens",
+   "Calandrella pispoletta",
+   "Calandrella rufescens",
+   "Calandrella rufscens"
+  ],
+  "2490719": [
+   "Turdus merula"
+  ],
+  "2490774": [
+   "Turdus viscivorus",
+   "Turdus viscivorus reiseri"
+  ],
+  "2490781": [
+   "Turdus iliacus",
+   "Turdus musicus"
+  ],
+  "2490955": [
+   "Monticola solitarius",
+   "Turdus solitarius"
+  ],
+  "2490956": [
+   "Monticola saxatilis",
+   "Turdus saxatilis"
+  ],
+  "2491469": [
+   "Emberiza cineracea"
+  ],
+  "2491482": [
+   "Emberiza hortulana"
+  ],
+  "2491498": [
+   "Emberiza cia"
+  ],
+  "2491557": [
+   "Emberiza schoeniclus",
+   "Emberiza schoeniclus turonensis",
+   "Fringilla spec",
+   "Schoeniclus schoeniclus"
+  ],
+  "2491585": [
+   "Emberiza striolata",
+   "Fringilla striolata"
+  ],
+  "2492350": [
+   "Fringilla petronia",
+   "Passer petronia",
+   "Petronia petronia",
+   "Petronia petronia hellmayri"
+  ],
+  "2492462": [
+   "Erithacus dandalus sardus",
+   "Erithacus rubecula",
+   "Erithacus rubecula armoricanus",
+   "Erithacus rubecula sardus",
+   "Motacilla rubecula",
+   "Motacilla spec"
+  ],
+  "2492521": [
+   "Motacilla rubetra",
+   "Saxicola rubetra"
+  ],
+  "2492576": [
+   "Motacilla striata",
+   "Muscicapa grisola",
+   "Muscicapa striata"
+  ],
+  "2492601": [
+   "Ficedula albicollis",
+   "Muscicapa albicollis"
+  ],
+  "2492606": [
+   "Ficedula hypoleuca",
+   "Motacilla hypoleuca",
+   "Muscicapa atricapilla",
+   "Muscicapa hypoleuca"
+  ],
+  "2492732": [
+   "Scotocerca inquieta"
+  ],
+  "2492822": [
+   "Cisticola juncidis",
+   "Cisticola juncidus juncidus",
+   "Sylvia juncidis",
+   "Sylvia spec"
+  ],
+  "2492867": [
+   "Lanius pomeranus",
+   "Lanius rutilus",
+   "Lanius senator"
+  ],
+  "2492942": [
+   "Motacilla borin",
+   "Motacilla spec",
+   "Sylvia borin"
+  ],
+  "2492943": [
+   "Curruca cinerea",
+   "Curruca communis",
+   "Curruca communis communis",
+   "Curruca communis icterops",
+   "Sylvia cinerea",
+   "Sylvia communis"
+  ],
+  "2492944": [
+   "Curruca hortensis",
+   "Curruca hortensis hortensis",
+   "Motacilla hortensis",
+   "Sylvia hortensis",
+   "Sylvia orphea"
+  ],
+  "2492950": [
+   "Curruca inornata",
+   "Motacilla cantillans",
+   "Sylvia cantillans",
+   "Sylvia subalpina inornata"
+  ],
+  "2492951": [
+   "Curruca deserticola",
+   "Curruca deserticola deserticola",
+   "Sylvia deserticola"
+  ],
+  "2492956": [
+   "Motacilla atricapilla",
+   "Sylvia atricapilla"
+  ],
+  "2492959": [
+   "Curruca conspicillata",
+   "Curruca conspicillata conspicillata",
+   "Sylvia conspicillata"
+  ],
+  "2492960": [
+   "Curruca curruca",
+   "Curruca curruca althaea",
+   "Curruca curruca curruca",
+   "Curruca curruca margelanica",
+   "Curruca curruca minula",
+   "Curruca sylviella",
+   "Motacilla curruca",
+   "Sylvia carruca",
+   "Sylvia curruca",
+   "Sylvia curruca althaea",
+   "Sylvia curruca margelanica",
+   "Sylvia curruca minula"
+  ],
+  "2492962": [
+   "Montacilla melanocephala",
+   "Motacilla melanocephala",
+   "Sylvia melanocephala"
+  ],
+  "2492963": [
+   "Curruca nana",
+   "Curruca nana nana",
+   "Sylvia nana",
+   "Sylvia nana nana"
+  ],
+  "2492965": [
+   "Curruca sarda",
+   "Sylvia sarda"
+  ],
+  "2493052": [
+   "Motacilla fitis",
+   "Motacilla trochilus",
+   "Phylloscopus trochilus",
+   "Phylloscopus trochilus fitis"
+  ],
+  "2493070": [
+   "Phylloscopus bonelli",
+   "Rhadina bonelli",
+   "Sylvia bonelli",
+   "Sylvia spec"
+  ],
+  "2493091": [
+   "Phylloscopus collybita",
+   "Sylvia collybita",
+   "Sylvia rufa"
+  ],
+  "2493114": [
+   "Acrocephalus paludicola",
+   "Sylvia palaudicola",
+   "Sylvia paludicola"
+  ],
+  "2493118": [
+   "Acrocephalus scirpaceus",
+   "Acrocephalus scirpeus",
+   "Salicaria strepera",
+   "Turdus scirpaceus"
+  ],
+  "2493124": [
+   "Acrocephalus melanopogon",
+   "Lusciniola melanopogon",
+   "Sylvia melanopogon"
+  ],
+  "2493128": [
+   "Acrocephalus arundinacea",
+   "Acrocephalus arundinaceus",
+   "Acrocephalus turdoides",
+   "Sylvia turdoides",
+   "Turdus arundinaceus"
+  ],
+  "2493129": [
+   "Acrocephalus scheonobaenus",
+   "Acrocephalus schoenobaenus",
+   "Motacilla schoenobaenus",
+   "Salicaria phragmites"
+  ],
+  "2493214": [
+   "Hippolais polyglotta",
+   "Sylvia polyglotta"
+  ],
+  "2494200": [
+   "Carduelis serinus",
+   "Fringilla serinus",
+   "Fringilla spec",
+   "Serinus hortulanus",
+   "Serinus serinus"
+  ],
+  "2494394": [
+   "Bucanetes githagineus",
+   "Fringilla githaginea",
+   "Rhodopechys githaginea",
+   "Rhodopechys githaginea githaginea"
+  ],
+  "2494422": [
+   "Fringilla coelebs"
+  ],
+  "2494441": [
+   "Fringilla montifringilla"
+  ],
+  "2494686": [
+   "Carduelis carduelis",
+   "Carduelis elegans",
+   "Fringilla carduelis"
+  ],
+  "2495149": [
+   "Struthio molybdophanes"
+  ],
+  "2495150": [
+   "Struthio camelus"
+  ],
+  "2495414": [
+   "Columba livia",
+   "Columba livia feral"
+  ],
+  "2495455": [
+   "Columba palumbus"
+  ],
+  "2495696": [
+   "Columba decaocto",
+   "Columba risoria decaocto",
+   "Streptopelia decaocto"
+  ],
+  "2495708": [
+   "Columba spec",
+   "Columba turtur",
+   "Streptopelia turtur",
+   "Stretopelia turtur",
+   "Turtur communis"
+  ],
+  "2496885": [
+   "Caprimulgus aegyptius"
+  ],
+  "2497266": [
+   "Athene noctua",
+   "Noctua passerina",
+   "Strix noctua"
+  ],
+  "2497306": [
+   "Asio otus",
+   "Asio vulgaris",
+   "Strix otus"
+  ],
+  "2497701": [
+   "Otus aldrovandi",
+   "Otus giu",
+   "Otus scops",
+   "Strix scops",
+   "Strix spec"
+  ],
+  "2497921": [
+   "Strix alba",
+   "Strix flammea",
+   "Tyto alba"
+  ],
+  "2498009": [
+   "Anas tadorna",
+   "Tadorna cornuta",
+   "Tadorna tadorna",
+   "Tadorna vulpanser"
+  ],
+  "2498015": [
+   "Anas ferruginea",
+   "Casarca ferruginea",
+   "Casarca rutila",
+   "Tadorna casarca",
+   "Tadorna ferruginea",
+   "Tadorna rutila"
+  ],
+  "2498017": [
+   "Anser albifrons"
+  ],
+  "2498036": [
+   "Anser anser",
+   "Anser cinereus",
+   "Anser ferus"
+  ],
+  "2498112": [
+   "Anas acuta",
+   "Anas acuta acuta",
+   "Dafila acuta"
+  ],
+  "2498247": [
+   "Anas nigra",
+   "Melanitta nigra",
+   "Melanitta nigra nigra",
+   "Oedemia nigra",
+   "Oidemia nigra"
+  ],
+  "2498255": [
+   "Anas ferina",
+   "Athya ferina",
+   "Aythya ferina",
+   "Fuligula ferina",
+   "Netta ferina",
+   "Nyroca ferina"
+  ],
+  "2498285": [
+   "Mergellus albellus",
+   "Mergullus albellus",
+   "Mergus albellus",
+   "Mergus albellus albellus"
+  ],
+  "2498302": [
+   "Anas leucocephala",
+   "Oxyura leucocephala"
+  ],
+  "2498326": [
+   "Anas glaucion",
+   "Bucephala clangula",
+   "Clangula chrysophthalmos",
+   "Clangula glaucion",
+   "Fuligula clangula",
+   "Glaucionetta clangula",
+   "Nyroca clangula"
+  ],
+  "2498390": [
+   "Anas angustirostris",
+   "Marmaronetta angustirostris"
+  ],
+  "2498415": [
+   "Upupa epops"
+  ],
+  "4352332": [
+   "Phoenicopterus antiquorum",
+   "Phoenicopterus roseus",
+   "Phoenicopterus ruber roseus"
+  ],
+  "4408759": [
+   "Motacilla rubicola",
+   "Pratincola rubicola",
+   "Saxicola rubicola",
+   "Saxicola torquata rubicola",
+   "Saxicola torquatus rubicola"
+  ],
+  "4408796": [
+   "Hirundo rupestris",
+   "Ptyonoprogne rupestris",
+   "Ptyonoprogne rupestris rupestris"
+  ],
+  "5228199": [
+   "Fulica chloropus",
+   "Fulica spec",
+   "Gallinula brodkorbi",
+   "Gallinula chloropus",
+   "Gallinula chloropus brodkorbi",
+   "Gallinula ochropus"
+  ],
+  "5228662": [
+   "Apus affinis",
+   "Cypselus affinis"
+  ],
+  "5228676": [
+   "Apus apus",
+   "Cypselus apus",
+   "Cypselus murarius",
+   "Hirundo apus"
+  ],
+  "5228695": [
+   "Apus pallidus",
+   "Cypselus pallidus"
+  ],
+  "5229126": [
+   "Charadrius himantopus",
+   "Charadrius spec",
+   "Himantopus atropterus",
+   "Himantopus candidus",
+   "Himantopus himantopus",
+   "Himantopus himantopus himantopus",
+   "Himantopus melanopterus",
+   "Himantopus rubropterus"
+  ],
+  "5229167": [
+   "Accipiter korschun",
+   "Falco ater",
+   "Falco migrans",
+   "Milvus ater",
+   "Milvus korschun",
+   "Milvus korshun",
+   "Milvus migrans"
+  ],
+  "5230984": [
+   "Alauda bilopha",
+   "Eremophila bilopha"
+  ],
+  "5231190": [
+   "Fringilla domestica",
+   "Passer domesticus"
+  ],
+  "5231205": [
+   "Passer simplex"
+  ],
+  "5231209": [
+   "Fringilla hispaniolensis",
+   "Passer hispaniolensis"
+  ],
+  "5231221": [
+   "Erithacus moussieri",
+   "Erythacus moussieri",
+   "Phoenicurus moussieri"
+  ],
+  "5231235": [
+   "Motacilla hispanica",
+   "Oenanthe hispanica"
+  ],
+  "5231236": [
+   "Oenanthe leucura",
+   "Turdus leucurus"
+  ],
+  "5231240": [
+   "Motacilla oeanthe",
+   "Motacilla oenanthe",
+   "Oenanthe oenanthe",
+   "Oenanthe oenanthe schioleri",
+   "Saxicola oenanthe"
+  ],
+  "5231244": [
+   "Oenanthe deserti",
+   "Saxicola deserti"
+  ],
+  "5231245": [
+   "Oenanthe isabellina",
+   "Saxicola isabellina"
+  ],
+  "5231246": [
+   "Oenanthe lugens",
+   "Saxicola lugens"
+  ],
+  "5231247": [
+   "Oenanthe moesta"
+  ],
+  "5231253": [
+   "Oenanthe leucopyga",
+   "Vitiflora leucopyga"
+  ],
+  "5231438": [
+   "Motacilla troglodytes",
+   "Nannus troglodytes",
+   "Troglodytes parvulus",
+   "Troglodytes troglodytes",
+   "Troglodytes vulgaris"
+  ],
+  "5231918": [
+   "Cuculus canorus",
+   "Cuculus canorus kleinschmidti"
+  ],
+  "5739290": [
+   "Charadrius rubricollis",
+   "Lobipes lobatus",
+   "Lobivanellus lobatus",
+   "Phalaropus hyperboreus",
+   "Phalaropus lobatus",
+   "Thinornis rubricollis",
+   "Tringa lobata",
+   "Tringa tobata"
+  ],
+  "5739315": [
+   "Motacilla ochruros",
+   "Motacilla spec",
+   "Phoenicurus ochruros",
+   "Ruticilla tithys"
+  ],
+  "5739317": [
+   "Motacilla phoenicurus",
+   "Phoenicura ruticilla",
+   "Phoenicurus phoenicurus"
+  ],
+  "5739355": [
+   "Hippolais opaca",
+   "Hypolais opaca",
+   "Iduna opaca"
+  ],
+  "5739361": [
+   "Curruca pallida",
+   "Hippolais pallida",
+   "Iduna pallida"
+  ],
+  "5788860": [
+   "Aedon galactodes",
+   "Agrobates galactotes",
+   "Cercotrichas galactotes",
+   "Erythropygia galactotes",
+   "Sylvia galactotes"
+  ],
+  "5789279": [
+   "Sternula albifrons",
+   "Sternula albifrons checklist"
+  ],
+  "5844449": [
+   "Aquila fasciata",
+   "Hieraaetus fasciatus"
+  ],
+  "5845310": [
+   "? halophila",
+   "Oenanthe halophila",
+   "Oenanthe lugens halophila"
+  ],
+  "5845386": [
+   "Pastor roseus",
+   "Sturnus roseus",
+   "Turdus roseus"
+  ],
+  "5845582": [
+   "Carduelis chloris",
+   "Chloris chloris",
+   "Loxia spec"
+  ],
+  "5959092": [
+   "Bubo bubo",
+   "Bubo maximus",
+   "Strix bubo",
+   "Strix spec"
+  ],
+  "5959134": [
+   "Bubo ascalaphus"
+  ],
+  "6065810": [
+   "Chroicocephalus genei",
+   "Larus genei",
+   "Larus spec"
+  ],
+  "6065824": [
+   "Chroicocephalus ridibundus",
+   "Chroicocephalus ridibundus ridibundus",
+   "Larus ridibundus",
+   "Larus ridibundus ridibundus"
+  ],
+  "6065833": [
+   "Thalasseus bengalensis"
+  ],
+  "6092830": [
+   "Carduelis spinus",
+   "Fringilla spinus",
+   "Spinus spinus"
+  ],
+  "6093527": [
+   "Regulus ignicapilla",
+   "Sylvia ignicapilla"
+  ],
+  "6093943": [
+   "? deserti",
+   "Curruca deserti",
+   "Sylvia deserti"
+  ],
+  "6100800": [
+   "Emberiza sahari"
+  ],
+  "6101223": [
+   "Columba senegalensis",
+   "Spilopelia senegalensis",
+   "Stigmatopelia senegalensis",
+   "Streptopelia senegalensis"
+  ],
+  "7340566": [
+   "? fulva",
+   "Argya fulva",
+   "Argya fulva fulva",
+   "Turdoides fulva"
+  ],
+  "7340809": [
+   "Ammomanes cinctura",
+   "Melanocorypha cinctura"
+  ],
+  "7341500": [
+   "Lanius excubitor meridionalis",
+   "Lanius meridionalis"
+  ],
+  "7341849": [
+   "Cyanistes teneriffae",
+   "Parus teneriffae"
+  ],
+  "7406504": [
+   "Ichthyaetus audouinii",
+   "Larus audouinii"
+  ],
+  "7626513": [
+   "Emberiza cirlus",
+   "Emberiza cirlus cirlus",
+   "Emberiza cirlus nigrostriata"
+  ],
+  "7634625": [
+   "Emberiza calandra",
+   "Emberiza calandra parroti",
+   "Emberiza miliaria",
+   "Miliaria calandra"
+  ],
+  "7660710": [
+   "Erithacus megarhynchos",
+   "Luscinia megarhynchos",
+   "Luscinia megarhynchos corsa"
+  ],
+  "7788295": [
+   "Haematopus ostralegus"
+  ],
+  "7806848": [
+   "Certhia brachydactyla",
+   "Certhia brachydactyla bureaui",
+   "Certhia brachydactyla parisi"
+  ],
+  "7865305": [
+   "Turdus torquatus"
+  ],
+  "7901064": [
+   "Turdus clarkii",
+   "Turdus ericetorum",
+   "Turdus philomelos"
+  ],
+  "7937336": [
+   "Argialitis curonica",
+   "Charadrius dubius",
+   "Charadrius dubius coronicus",
+   "Chardrius dubius"
+  ],
+  "8000602": [
+   "Anas penelope",
+   "Mareca penelope"
+  ],
+  "8012314": [
+   "Jynx torquilla"
+  ],
+  "8014966": [
+   "Falco biarmicus"
+  ],
+  "8077224": [
+   "Alauda arvensis",
+   "Alauda cantarella"
+  ],
+  "8104397": [
+   "Acanthis cannabina",
+   "Acanthis cannabina cannabina",
+   "Carduelis cannabina",
+   "Fringilla cannabina",
+   "Linaria cannabina"
+  ],
+  "8109681": [
+   "Caprimulgus europaeus"
+  ],
+  "8151548": [
+   "Ichthyaetus melanocephalus",
+   "Larus melanocephalus"
+  ],
+  "8214667": [
+   "Anas circia",
+   "Anas crecca",
+   "Anas crecca crecca",
+   "Anas crecca nimia",
+   "Nettion crecca",
+   "Nettium crecca",
+   "Querquedula crecca"
+  ],
+  "8250742": [
+   "Calidris pugnax",
+   "Machetes pugnax",
+   "Philomachus pugnax",
+   "Tringa pugnax"
+  ],
+  "8332393": [
+   "Anas clypeata",
+   "Rhynchaspis clypeata",
+   "Spatula clypeata"
+  ],
+  "9274012": [
+   "Anas querquedula",
+   "Querquedula querquedula",
+   "Spatula querquedula"
+  ],
+  "9317615": [
+   "? cantillans",
+   "Curruca cantillans"
+  ],
+  "9330514": [
+   "Alauda thaklae",
+   "Galerida theclae",
+   "Galerida theklae",
+   "Galerita theklae"
+  ],
+  "9362027": [
+   "Mareca strepera"
+  ],
+  "9367409": [
+   "Sterna fluviatilis",
+   "Sterna hirundo"
+  ],
+  "9411857": [
+   "Caprimulgus ruficollis"
+  ],
+  "9413670": [
+   "Larus argentatus michaellis",
+   "Larus cachinnans michahellis",
+   "Larus michaellis",
+   "Larus michahelles",
+   "Larus michahellis"
+  ],
+  "9444556": [
+   "Lamira excubitor",
+   "Lanius excubitor",
+   "Lanius excubitor galliae",
+   "Lanius excubitor homereyi",
+   "Lanius homeyeri"
+  ],
+  "9451184": [
+   "Pavo cristatus"
+  ],
+  "9478399": [
+   "Curruca subalpina",
+   "Sylvia cantillans moltonii",
+   "Sylvia cantillans subalpina"
+  ],
+  "9515886": [
+   "Chelidon rustica",
+   "Hirundo rustica"
+  ],
+  "9537647": [
+   "Mergus castor",
+   "Mergus merganser"
+  ],
+  "9566659": [
+   "Charadrius hiaticula",
+   "Charadrus hiaticula"
+  ],
+  "9568608": [
+   "Falco pelegrinoides",
+   "Falco pelegrinoides pelegrinoides",
+   "Falco peregrinoides",
+   "Falco peregrinus pelegrinoides"
+  ],
+  "9584698": [
+   "Cerchneis naumanni",
+   "Falco cenchris",
+   "Falco naumanni"
+  ],
+  "9606290": [
+   "Ardea sellardsi",
+   "Meleagris gallopavo"
+  ],
+  "9616058": [
+   "Cerchneis tinnunculus",
+   "Falco tinnunculus"
+  ],
+  "9629160": [
+   "Loxia curvirostra",
+   "Loxia curvirostra reai",
+   "Loxia curvirostra vividior"
+  ],
+  "9687165": [
+   "Motacilla alba"
+  ],
+  "9691034": [
+   "Phoenicopterus ruber",
+   "Phoenicopterus ruber ruber"
+  ],
+  "9701857": [
+   "Budytes flavus",
+   "Budytes rayi",
+   "Motacilla flava",
+   "Motacilla flava rayi",
+   "Motacilla rayi"
+  ],
+  "9705453": [
+   "Parus corsus",
+   "Parus major",
+   "Parus newtoni"
+  ],
+  "9751099": [
+   "Anas moschata",
+   "Cairina moschata",
+   "Cairina muschata"
+  ],
+  "9752617": [
+   "Ardea alba",
+   "Ardea alba checklist",
+   "Casmerodius albus",
+   "Casmerodius albus albus",
+   "Egretta alba"
+  ],
+  "9761484": [
+   "Anas boschas",
+   "Anas oustaleti",
+   "Anas platyrhynchos"
+  ],
+  "9797180": [
+   "Ardea cinerea"
+  ],
+  "9809229": [
+   "Sturnus vulgaris"
+  ],
+  "9813242": [
+   "Falco columbarius"
+  ],
+  "9990095": [
+   "Curruca melanocephala"
+  ]
+ },
+ "documented": {
+  "Aquila fasciata": 5844449,
+  "Aquila chrysaetos": 2480506,
+  "Falco biarmicus": 8014966,
+  "Falco tinnunculus": 9616058,
+  "Alectoris barbara": 2474045,
+  "Coturnix coturnix": 2474156,
+  "Pterocles alchata": 2480204,
+  "Athene noctua": 2497266,
+  "Ramphocoris clotbey": 2490651,
+  "Galerida cristata": 2490669,
+  "Argya fulva": 7340566,
+  "Turdoides fulva": 7340566,
+  "Curruca deserticola": 2492951,
+  "Sylvia deserticola": 2492951,
+  "Curruca melanocephala": 9990095,
+  "Sylvia melanocephala": 2492962,
+  "Curruca conspicillata": 2492959,
+  "Sylvia conspicillata": 2492959,
+  "Phoenicurus moussieri": 5231221,
+  "Sturnus unicolor": 2489104,
+  "Passer hispaniolensis": 5231209,
+  "Spilopelia senegalensis": 6101223,
+  "Streptopelia senegalensis": 6101223,
+  "Struthio camelus": 2495150,
+  "Numida meleagris": 2473341
+ },
+ "expected": {
+  "Galerida theklae": 9330514,
+  "Ammomanes deserti": 2490641,
+  "Ammomanes cinctura": 7340809,
+  "Alaemon alaudipes": 2490659,
+  "Eremophila bilopha": 5230984,
+  "Alaudala rufescens": 2490682,
+  "Calandrella rufescens": 2490682,
+  "Calandrella brachydactyla": 2490681,
+  "Melanocorypha calandra": 2490613,
+  "Lullula arborea": 2490604,
+  "Oenanthe leucopyga": 5231253,
+  "Oenanthe moesta": 5231247,
+  "Oenanthe halophila": 5845310,
+  "Oenanthe lugens": 5231246,
+  "Oenanthe deserti": 5231244,
+  "Oenanthe hispanica": 5231235,
+  "Oenanthe oenanthe": 5231240,
+  "Oenanthe leucura": 5231236,
+  "Cercotrichas galactotes": 5788860,
+  "Monticola solitarius": 2490955,
+  "Saxicola rubetra": 2492521,
+  "Phoenicurus phoenicurus": 5739317,
+  "Phoenicurus ochruros": 5739315,
+  "Luscinia megarhynchos": 7660710,
+  "Muscicapa striata": 2492576,
+  "Ficedula hypoleuca": 2492606,
+  "Lanius excubitor": 9444556,
+  "Lanius meridionalis": 7341500,
+  "Lanius senator": 2492867,
+  "Pycnonotus barbatus": 2486147,
+  "Emberiza sahari": 6100800,
+  "Emberiza striolata": 2491585,
+  "Emberiza hortulana": 2491482,
+  "Emberiza calandra": 7634625,
+  "Bucanetes githagineus": 2494394,
+  "Linaria cannabina": 8104397,
+  "Serinus serinus": 2494200,
+  "Chloris chloris": 5845582,
+  "Carduelis carduelis": 2494686,
+  "Passer domesticus": 5231190,
+  "Petronia petronia": 2492350,
+  "Columba livia": 2495414,
+  "Streptopelia turtur": 2495708,
+  "Streptopelia decaocto": 2495696,
+  "Upupa epops": 2498415,
+  "Merops apiaster": 2475443,
+  "Merops persicus": 2475419,
+  "Coracias garrulus": 2475365,
+  "Cuculus canorus": 5231918,
+  "Caprimulgus ruficollis": 9411857,
+  "Caprimulgus aegyptius": 2496885,
+  "Caprimulgus europaeus": 8109681,
+  "Burhinus oedicnemus": 2482100,
+  "Cursorius cursor": 2480740,
+  "Pterocles orientalis": 2480193,
+  "Pterocles senegallus": 2480194,
+  "Tyto alba": 2497921,
+  "Bubo bubo": 5959092,
+  "Bubo ascalaphus": 5959134,
+  "Otus scops": 2497701,
+  "Asio otus": 2497306,
+  "Corvus corax": 2482492,
+  "Corvus ruficollis": 2482479,
+  "Apus apus": 5228676,
+  "Apus pallidus": 5228695,
+  "Ptyonoprogne rupestris": 4408796,
+  "Hirundo rustica": 9515886,
+  "Delichon urbicum": 2489214,
+  "Riparia riparia": 2489160,
+  "Buteo rufinus": 2480564,
+  "Falco peregrinus": 2481047,
+  "Falco pelegrinoides": 9568608,
+  "Falco naumanni": 9584698,
+  "Neophron percnopterus": 2480696,
+  "Circaetus gallicus": 2480666,
+  "Hieraaetus pennatus": 2480685,
+  "Circus aeruginosus": 2480482,
+  "Circus pygargus": 2480495,
+  "Phylloscopus trochilus": 2493052,
+  "Phylloscopus collybita": 2493091,
+  "Phylloscopus bonelli": 2493070,
+  "Sylvia borin": 2492942,
+  "Sylvia atricapilla": 2492956,
+  "Curruca communis": 2492943,
+  "Sylvia communis": 2492943,
+  "Curruca cantillans": 9317615,
+  "Sylvia cantillans": 2492950,
+  "Curruca iberiae": 10700636,
+  "Curruca subalpina": 9478399,
+  "Curruca hortensis": 2492944,
+  "Sylvia hortensis": 2492944,
+  "Hippolais polyglotta": 2493214,
+  "Iduna opaca": 5739355,
+  "Iduna pallida": 5739361,
+  "Acrocephalus scirpaceus": 2493118,
+  "Acrocephalus schoenobaenus": 2493129,
+  "Acrocephalus arundinaceus": 2493128,
+  "Cisticola juncidis": 2492822,
+  "Scotocerca inquieta": 2492732,
+  "Motacilla flava": 9701857,
+  "Motacilla alba": 9687165,
+  "Anthus campestris": 2490274,
+  "Anthus trivialis": 2490246,
+  "Oriolus oriolus": 2488949,
+  "Actitis hypoleucos": 2481800,
+  "Tringa ochropus": 2481728,
+  "Charadrius dubius": 7937336,
+  "Ardea cinerea": 9797180,
+  "Nycticorax nycticorax": 2480863,
+  "Bubulcus ibis": 2480830,
+  "Ciconia ciconia": 2481912
+ }
+}
