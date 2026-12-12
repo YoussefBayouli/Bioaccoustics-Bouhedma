@@ -216,7 +216,9 @@ For any species claim, require two models in the same minute or a reviewed spect
 
 ## 5. Which birds were there
 
-![Birds detected](figures/14_birds_detected.jpg)
+The picture shows only the six confirmed species.
+
+![Birds confirmed](figures/14_birds_detected.jpg)
 
 Photos come from Wikimedia Commons (credits: [`figures/14_birds_detected_credits.md`](figures/14_birds_detected_credits.md)). They show the species, not the individuals recorded.
 
@@ -248,6 +250,12 @@ Photos come from Wikimedia Commons (credits: [`figures/14_birds_detected_credits
 Black-bellied Sandgrouse, Grey Heron, Common Quail, Caspian Tern, Dunlin, Eurasian Curlew, Northern Raven, Mistle Thrush, European Robin, Common Redstart, Spectacled Warbler and Rock Dove.
 
 Each has one supporting line, and the spectrogram was inconclusive or not reviewed. Several are plausible migrants; they need listening.
+
+The water and shore birds in this group need particular care: Grey Heron, Caspian Tern, Dunlin and Eurasian Curlew.
+- Each was detected in only 1–3 minutes, and none has a convincing spectrogram.
+- The site is inland and arid, about 45 km from the Gulf of Gabès.
+- At most, they would be migrants calling as they flew over at night, which does happen in September.
+- They are not established for this night.
 
 **Rejected (7)**
 

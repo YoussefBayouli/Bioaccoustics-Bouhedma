@@ -27,7 +27,7 @@ uv venv -p 3.11 .venv && uv pip install -p .venv birdnet-analyzer==3.0.0 pyarrow
 | 11. Verdict for each species | `decide.py` | `verify/species_verdicts.csv`, `verify/operating_points.json` |
 | 12. Training-data origin (GBIF sound archives) | `data_bias.py` | `gbif/train_sources.json`, `gbif/train_species.json`, `gbif/key_names.json` |
 | 13. Figures | `make_figures.py [names]`, `fig_method.py <out.png> '<json numbers>'` | `figs/*.png` |
-| 13b. Bird gallery (photos, Wikimedia Commons) | `fetch_bird_photos.py`, then `bird_gallery.py <out.jpg>` | `birdpics/` (not committed), gallery and credits file |
+| 13b. Bird gallery (photos, Wikimedia Commons) | `fetch_bird_photos.py`, then `bird_gallery.py <out.jpg> [verdicts, default Confirmed]` | `birdpics/` (not committed), gallery and credits file |
 
 Two steps need care:
 - **Step 8 and step 4 must not run at the same time** on a 16 GB machine, or the Perch workers are killed for lack of memory.

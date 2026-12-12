@@ -67,7 +67,9 @@ The full report is in [`results/comparison/README.md`](results/comparison/README
 
 Almost all bird activity falls between 05:00 and 07:53.
 
-![Birds detected](results/comparison/figures/14_birds_detected.jpg)
+The six confirmed species:
+
+![Birds confirmed](results/comparison/figures/14_birds_detected.jpg)
 
 Photos come from Wikimedia Commons. Credits: [`14_birds_detected_credits.md`](results/comparison/figures/14_birds_detected_credits.md).
 
@@ -155,7 +157,7 @@ Tunisia has 797 recordings in these archives; Spain has 44,208. Several Maghreb 
 │   │   ├── audit_2026-12-13.md   # full scientific and technical audit of the project
 │   │   ├── audio_quality_report.txt
 │   │   └── claude_project_audit.md, claude_api_diagnostics.txt  # output of audit_with_claude.py
-│   └── comparison/               # model comparison report, 14 figures (incl. bird gallery), evidence sheets, tables
+│   └── comparison/               # model comparison report, 14 figures (incl. picture of the confirmed birds), evidence sheets, tables
 └── data/                         # audio, not in git (see "Getting the audio")
 ```
 
