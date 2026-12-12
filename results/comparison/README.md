@@ -216,6 +216,10 @@ For any species claim, require two models in the same minute or a reviewed spect
 
 ## 5. Which birds were there
 
+![Birds detected](figures/14_birds_detected.jpg)
+
+Photos come from Wikimedia Commons (credits: [`figures/14_birds_detected_credits.md`](figures/14_birds_detected_credits.md)). They show the species, not the individuals recorded.
+
 ![Verdicts](figures/08_species_verdicts.png)
 
 ![Activity by hour](figures/09_activity_by_hour.png)

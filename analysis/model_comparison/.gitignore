@@ -6,3 +6,4 @@ review/
 figs/
 verify/*.npz
 .venv/
+birdpics/
