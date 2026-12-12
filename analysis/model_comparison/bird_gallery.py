@@ -20,7 +20,7 @@ groups = [(v, S[S.verdict == v]) for v in ["Confirmed", "Probable", "Possible"] 
 NC = 3 if len(S) <= 6 else 7
 rows = sum(-(-len(g) // NC) for _, g in groups)
 tile_w, tile_h, head_h = (3.4, 4.3, 0.55) if NC == 3 else (2.25, 3.05, 0.55)
-fig = plt.figure(figsize=(NC * tile_w, rows * tile_h + len(groups) * head_h + 2.5), facecolor="white")
+fig = plt.figure(figsize=(NC * tile_w, rows * tile_h + len(groups) * head_h + 2.0), facecolor="white")
 H = fig.get_figheight(); Wd = fig.get_figwidth()
 fig.text(0.012, 1 - 0.25 / H, "Birds confirmed at Bouhedma, night of 16-17 Sep 2026", fontsize=17, weight="bold", color=TXT, va="top")
 fig.text(0.012, 1 - 0.68 / H, "Only species whose spectrogram matches a reference recording AND have a second line of evidence.\n"
@@ -52,9 +52,6 @@ for v, g in groups:
         cred = f"Photo: {textwrap.shorten(o.get('artist', '?'), 30, placeholder='...')}, {o.get('license', '')}"
         fig.text(cx, (y0 + 0.24) / H, cred, fontsize=6.3, color=SUB, va="top")
     y -= -(-len(g) // NC) * tile_h
-fig.text(0.012, 0.75 / H, "Not shown (less certain): Little Owl, House / Spanish Sparrow and Thekla's Lark (only the genus is sure),\n"
-         "Stone-curlew, Spotted Flycatcher, Greenfinch; and 12 'possible' species, incl. waterbirds detected in 1-3 minutes only.",
-         fontsize=8.5, color=SUB, va="top", linespacing=1.4)
 fig.text(0.012, 0.12 / H, "Photos: Wikimedia Commons (credits in 14_birds_detected_credits.md). They show the species, not the birds recorded.",
          fontsize=8, color=SUB)
 out = Path(sys.argv[1]); fig.savefig(out, dpi=110, facecolor="white", pil_kwargs={"quality": 88} if out.suffix == ".jpg" else {})
